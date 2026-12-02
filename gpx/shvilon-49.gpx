@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="Shvilon" xmlns="http://www.topografix.com/GPX/1/1">
+  <metadata><name>שבילון 49: צומת ציחור - צומת שיזפון</name><copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/1-0/</license></copyright></metadata>
+  <wpt lat="30.285542" lon="35.010539"><name>התחלה: צומת ציחור</name></wpt>
+  <wpt lat="30.063013" lon="35.007636"><name>סיום: צומת שיזפון</name></wpt>
+  <trk><name>שבילון 49: צומת ציחור - צומת שיזפון</name><trkseg>
+    <trkpt lat="30.285542" lon="35.010539"/>
+    <trkpt lat="30.285097" lon="35.010131"/>
+    <trkpt lat="30.284428" lon="35.009265"/>
+    <trkpt lat="30.283217" lon="35.008228"/>
+    <trkpt lat="30.282686" lon="35.007168"/>
+    <trkpt lat="30.282516" lon="35.006349"/>
+    <trkpt lat="30.281910" lon="35.004967"/>
+    <trkpt lat="30.281051" lon="35.004602"/>
+    <trkpt lat="30.280746" lon="35.004194"/>
+    <trkpt lat="30.279658" lon="35.003128"/>
+    <trkpt lat="30.279775" lon="35.002213"/>
+    <trkpt lat="30.280121" lon="35.001699"/>
+    <trkpt lat="30.280670" lon="35.001251"/>
+    <trkpt lat="30.280441" lon="35.000844"/>
+    <trkpt lat="30.280177" lon="35.000837"/>
+    <trkpt lat="30.274971" lon="35.002994"/>
+    <trkpt lat="30.274764" lon="35.003198"/>
+    <trkpt lat="30.274498" lon="35.004001"/>
+    <trkpt lat="30.273953" lon="35.004428"/>
+    <trkpt lat="30.268561" lon="35.007440"/>
+    <trkpt lat="30.264176" lon="35.010062"/>
+    <trkpt lat="30.258697" lon="35.012909"/>
+    <trkpt lat="30.254423" lon="35.012229"/>
+    <trkpt lat="30.243187" lon="35.013849"/>
+    <trkpt lat="30.239800" lon="35.014505"/>
+    <trkpt lat="30.232322" lon="35.014381"/>
+    <trkpt lat="30.219811" lon="35.013204"/>
+    <trkpt lat="30.219276" lon="35.012963"/>
+    <trkpt lat="30.216803" lon="35.011414"/>
+    <trkpt lat="30.216265" lon="35.011201"/>
+    <trkpt lat="30.202220" lon="35.008782"/>
+    <trkpt lat="30.200509" lon="35.008461"/>
+    <trkpt lat="30.199799" lon="35.008186"/>
+    <trkpt lat="30.198452" lon="35.008089"/>
+    <trkpt lat="30.194135" lon="35.007299"/>
+    <trkpt lat="30.193519" lon="35.006849"/>
+    <trkpt lat="30.192873" lon="35.006660"/>
+    <trkpt lat="30.192536" lon="35.006825"/>
+    <trkpt lat="30.192123" lon="35.007271"/>
+    <trkpt lat="30.191860" lon="35.007402"/>
+    <trkpt lat="30.191379" lon="35.007403"/>
+    <trkpt lat="30.190292" lon="35.007740"/>
+    <trkpt lat="30.190050" lon="35.007593"/>
+    <trkpt lat="30.189148" lon="35.007774"/>
+    <trkpt lat="30.188819" lon="35.007614"/>
+    <trkpt lat="30.188243" lon="35.007618"/>
+    <trkpt lat="30.176024" lon="35.008480"/>
+    <trkpt lat="30.173105" lon="35.008503"/>
+    <trkpt lat="30.154070" lon="35.009730"/>
+    <trkpt lat="30.150550" lon="35.009836"/>
+    <trkpt lat="30.146605" lon="35.009783"/>
+    <trkpt lat="30.139406" lon="35.009037"/>
+    <trkpt lat="30.125358" lon="35.007019"/>
+    <trkpt lat="30.115254" lon="35.005386"/>
+    <trkpt lat="30.110111" lon="35.005023"/>
+    <trkpt lat="30.080704" lon="35.004781"/>
+    <trkpt lat="30.076227" lon="35.005083"/>
+    <trkpt lat="30.063013" lon="35.007636"/>
+  </trkseg></trk>
+</gpx>

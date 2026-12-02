@@ -545,7 +545,7 @@ def rebuild_databases(pois: list[dict], maps_manifest: list[dict]):
     for m in maps_manifest:
         cur.execute(
             "INSERT OR REPLACE INTO trail_sections VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?)",
-            (m["section"], m["title"], m["region"], m["lat"], m["lng"], m["full"], m["thumb"], m["width"], m["height"]),
+            (m["section"], m["title"], m["region"], m["lat"], m["lng"], m.get("full", ""), m.get("thumb", ""), m.get("width", 0), m.get("height", 0)),
         )
     conn.commit()
     conn.close()

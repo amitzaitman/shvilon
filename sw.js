@@ -1,11 +1,12 @@
-const APP_CACHE = 'shvil-app-v5';
-const MAPS_CACHE = 'shvil-maps-56-v3';
+const APP_CACHE = 'shvil-app-v6';
 const TILES_CACHE = 'shvil-tiles-v3';
 
 const CORE_ASSETS = [
   './',
   './index.html',
   './app_data.js',
+  './trail_data.js',
+  './gpx/shvilon-all.kml',
   './maps_manifest.json',
   './pois.json',
   './manifest.webmanifest',
@@ -28,7 +29,7 @@ self.addEventListener('install', (event) => {
 });
 
 self.addEventListener('activate', (event) => {
-  const keep = [APP_CACHE, MAPS_CACHE, TILES_CACHE];
+  const keep = [APP_CACHE, TILES_CACHE];
   event.waitUntil(
     caches.keys().then((keys) =>
       Promise.all(keys.filter((k) => !keep.includes(k)).map((k) => caches.delete(k)))
@@ -39,20 +40,6 @@ self.addEventListener('activate', (event) => {
 
 self.addEventListener('fetch', (event) => {
   const url = new URL(event.request.url);
-
-  // 1. Built-in 56 Israel Trail maps
-  if (url.origin === self.location.origin && url.pathname.includes('/maps/')) {
-    event.respondWith(
-      caches.open(MAPS_CACHE).then(async (cache) => {
-        const cached = await cache.match(event.request);
-        if (cached) return cached;
-        const resp = await fetch(event.request);
-        if (resp.ok) cache.put(event.request, resp.clone());
-        return resp;
-      })
-    );
-    return;
-  }
 
   // 2. Local vendor assets or pre-downloaded local tiles
   if (url.origin === self.location.origin && url.pathname.includes('/tiles/')) {

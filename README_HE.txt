@@ -1,23 +1,27 @@
-שבילון (לשעבר שביל אופליין v2) – מפות קוד פתוח + 56 מפות שביל ישראל + עמוד ענן + ITM באופליין
-==============================================================================
+שבילון – מדריך כיס לשביל ישראל, עם Organic Maps
+====================================================
 
-מה חדש בגרסה 2?
-1. מסד נתונים מרחבי מקומי data/pois.sqlite עם אינדוקס R-Tree וחיפוש טקסט מלא בעברית (FTS5)
-   (מתאים לשימוש ישיר גם באפליקציות Flutter / Android / iOS).
-2. כלי סנכרון אופליין (sync_offline_data.py + sync_windows.bat / sync_mac_linux.sh):
-   - שליפת נקודות עניין מאתר עמוד ענן (--amudanan) ומ-OpenStreetMap (--osm)
-   - ייבוא ישיר של קבצי KML / GPX / JSON (כולל יצוא מעמוד ענן) (--import-file)
-   - הורדת אריחי מפה מראש לתיקיית tiles/ (--tiles)
-   - הורדת Leaflet מקומית ל-vendor/leaflet/ לעבודה מנותקת לחלוטין ללא CDN (--vendor)
-3. באפליקציית הווב (index.html):
-   - תמיכה מלאה ברשת ישראל החדשה (ITM / EPSG:2039) + קפיצה ישירה לכל נ.צ.
-   - הורדת אריחי מפה לאזור המוצג ישירות מתוך הדפדפן/הנייד לזיכרון האופליין
-   - סינון לפי מקור (עמוד ענן / OSM / מובנה / אישי), קישור מהיר לדף עמוד ענן וייבוא KML
-   - כל 56 מפות שביל ישראל מובנות בפנים (maps/full/ + maps/thumb/) ללא שום מסך העלאה.
+אתר: https://amitzaitman.github.io/shvilon/
 
-הפעלה מהירה:
-- לחיצה כפולה על index.html לפתיחה מיידית.
-- להפעלה עם Service Worker / אופליין Cache / PWA:
-  Windows: run_windows.bat  |  Mac/Linux: ./run_mac_linux.sh
-- לסנכרון נקודות מעמוד ענן ו-OSM והורדת Leaflet מקומי:
-  Windows: sync_windows.bat |  Mac/Linux: ./sync_mac_linux.sh
+מה יש כאן
+- 56 מקטעי השביל: שם, אורך, נקודות התחלה וסיום.
+- קו המסלול עצמו על מפה חיה (Israel Hiking Map / OpenStreetMap / OpenTopoMap).
+- נקודות עניין (מים, חניוני לילה, תצפיות, הצטיידות) + נקודות אישיות, נ.צ. ברשת ישראל.
+- חיבור ל-Organic Maps: פתיחת כל מקטע או נקודה באפליקציה, וייבוא המסלול אליה.
+
+Organic Maps
+- gpx/shvilon-all.kml  – כל 56 המקטעים כמסלולים + נקודות העניין המובנות (קובץ אחד לייבוא).
+- gpx/shvilon-all.gpx  – אותו תוכן בפורמט GPX.
+- gpx/shvilon-NN.gpx   – מקטע בודד.
+המפות עצמן (אופליין) נמצאות ב-Organic Maps: מתקינים, מורידים את מפת ישראל, ומייבאים את הקובץ.
+
+מקורות ורישוי
+- מסלול השביל: © תורמי OpenStreetMap, רישיון ODbL (relation 282071). https://www.openstreetmap.org/copyright
+- החלוקה ל-56 מקטעים לפי אורכי המקטעים; גבולות המקטעים מקורבים (עד כ-1.5 ק"מ).
+- האתר אינו כולל מפות סרוקות.
+
+קבצים
+- index.html, sw.js, manifest.webmanifest – האפליקציה (PWA).
+- app_data.js, trail_data.js, maps_manifest.json, pois.json – הנתונים.
+- vendor/leaflet – ספריית המפה, מקומית.
+- sync_offline_data.py – סנכרון נקודות מעמוד ענן / OSM (אופציונלי, מהמחשב).

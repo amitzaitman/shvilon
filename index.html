@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
   <meta name="theme-color" content="#0f766e" />
-  <title>שבילון – מפות שביל גם בלי קליטה</title>
+  <title>שבילון – מדריך כיס לשביל, עם Organic Maps</title>
   <link rel="manifest" href="./manifest.webmanifest" />
   <link rel="apple-touch-icon" href="./icons/icon-180.png" />
   <link rel="icon" href="./icons/icon-192.png" />
@@ -155,6 +155,9 @@
     }
 
     .poi-list { display: flex; flex-direction: column; gap: 8px; }
+    .leaflet-container a.btn { color: #e2e8f0; text-decoration: none; }
+    .leaflet-container a.btn-primary { color: #ffffff; }
+    a.btn { text-decoration: none; }
     .poi-card {
       background: var(--panel-2); border: 1px solid var(--border);
       border-radius: 10px; padding: 10px 11px; cursor: pointer;
@@ -312,7 +315,7 @@
           <div class="brand-logo">🧭</div>
           <div>
             <h1>שבילון</h1>
-            <small>56 מפות שביל • עמוד ענן • OSM • רשת ישראל</small>
+            <small>56 מקטעים • Organic Maps • OSM • רשת ישראל</small>
           </div>
         </div>
         <div style="display:flex;align-items:center;gap:6px;">
@@ -322,21 +325,25 @@
       </div>
 
       <nav class="tabs">
-        <button class="tab-btn active" data-tab="maps" onclick="switchTab('maps')">🗺️ מפות (56)</button>
+        <button class="tab-btn active" data-tab="maps" onclick="switchTab('maps')">🥾 מקטעים (56)</button>
         <button class="tab-btn" data-tab="pois" onclick="switchTab('pois')">📍 נקודות (<span id="poiCountBadge">0</span>)</button>
-        <button class="tab-btn" data-tab="tools" onclick="switchTab('tools')">⚙️ אופליין וסנכרון</button>
+        <button class="tab-btn" data-tab="tools" onclick="switchTab('tools')">⚙️ כלים</button>
       </nav>
 
-      <!-- TAB 1: Built-in 56 Israel Trail Maps -->
+      <!-- TAB 1: 56 trail sections, opened in Organic Maps -->
       <section class="tab-body active" id="tab-maps">
         <div class="maps-summary">
-          <div><strong>כל 56 מפות שביל ישראל מובנות בפנים</strong> (איכות גבוהה + סימונים וקטוריים, ללא צורך בהעלאה).</div>
+          <div><strong>המפות עצמן ב-Organic Maps</strong> – חינם, אופליין, על בסיס OpenStreetMap. שבילון נותן את 56 המקטעים, המסלול ונקודות העניין.</div>
+          <ol style="margin:8px 0 0;padding-inline-start:18px;font-size:12px;color:#cbd5e1;line-height:1.6;">
+            <li>התקן Organic Maps והורד בה את מפת ישראל.</li>
+            <li>לחץ "כל השביל" ובחר לפתוח / לייבא ב-Organic Maps.</li>
+          </ol>
           <div class="maps-summary-actions">
-            <button class="btn btn-primary btn-sm" onclick="openNearestSectionMap()">🎯 מפת מקטע קרובה</button>
-            <button class="btn btn-amber btn-sm" onclick="precacheAllMaps()">📥 נעילת 56 מפות לאופליין</button>
+            <button class="btn btn-amber btn-sm" onclick="sendFileToApp('gpx/shvilon-all.kml','shvilon-all.kml','application/vnd.google-earth.kml+xml')">📲 כל השביל ל-Organic Maps</button>
+            <button class="btn btn-primary btn-sm" onclick="openNearestSectionMap()">🎯 מקטע קרוב</button>
+            <a class="btn btn-sm" href="https://omaps.app/get" target="_blank" rel="noopener">התקנת Organic Maps</a>
           </div>
-          <div class="progress-bar" id="cacheProgressBar"><div class="progress-fill" id="cacheProgressFill"></div></div>
-          <div id="cacheProgressText" style="font-size:11px;color:#94a3b8;margin-top:4px;display:none;"></div>
+          <div style="font-size:10.5px;color:#94a3b8;margin-top:8px;">מסלול השביל: © תורמי OpenStreetMap (ODbL). גבולות המקטעים מקורבים.</div>
         </div>
 
         <div class="search-row">
@@ -352,7 +359,7 @@
           <button class="chip" data-region="הרי אילת" onclick="setRegionFilter('הרי אילת')">הרי אילת</button>
         </div>
 
-        <div class="maps-grid" id="mapsGrid"></div>
+        <div class="poi-list" id="mapsGrid"></div>
       </section>
 
       <!-- TAB 2: Offline POIs (Amud Anan + OSM + Built-in + Custom) -->
@@ -442,10 +449,20 @@
         </div>
 
         <div class="tool-card">
+          <h3>📲 Organic Maps</h3>
+          <p>קובץ אחד עם 56 המקטעים כמסלולים ועם כל נקודות העניין המובנות. אחרי הייבוא הכול זמין ב-Organic Maps בלי קליטה.</p>
+          <div style="display:flex;gap:6px;flex-wrap:wrap;">
+            <button class="btn btn-amber" onclick="sendFileToApp('gpx/shvilon-all.kml','shvilon-all.kml','application/vnd.google-earth.kml+xml')">📲 כל השביל (KML)</button>
+            <button class="btn" onclick="sendFileToApp('gpx/shvilon-all.gpx','shvilon-all.gpx','application/gpx+xml')">כל השביל (GPX)</button>
+            <button class="btn" onclick="sendMyPoisToApp()">הנקודות שלי (GPX)</button>
+            <a class="btn" href="https://omaps.app/get" target="_blank" rel="noopener">התקנה</a>
+          </div>
+        </div>
+
+        <div class="tool-card">
           <h3>📦 מצב אחסון אופליין</h3>
           <p id="offlineStatsText">בודק מצב Cache מקומי...</p>
           <div style="display:flex;gap:6px;flex-wrap:wrap;">
-            <button class="btn btn-amber btn-sm" onclick="precacheAllMaps()">📥 נעל 56 מפות</button>
             <button class="btn btn-sm" onclick="refreshOfflineStats()">🔄 רענן</button>
           </div>
         </div>
@@ -456,7 +473,7 @@
     <main class="map-stage">
       <div class="map-top-bar">
         <div class="map-control-group">
-          <button class="btn btn-primary btn-sm mobile-menu-btn" onclick="toggleSidebar(true)">☰ תפריט ומפות</button>
+          <button class="btn btn-primary btn-sm mobile-menu-btn" onclick="toggleSidebar(true)">☰ תפריט ומקטעים</button>
           <select class="layer-select" id="baseLayerSelect" onchange="changeBaseLayer(this.value)">
             <option value="ihm">🥾 Israel Hiking Map (עברית)</option>
             <option value="topo">🏔️ OpenTopoMap (טופוגרפי)</option>
@@ -470,7 +487,7 @@
 
         <div class="map-control-group">
           <button class="btn btn-sm" onclick="locateUser()" title="מיקום GPS חי">📍 GPS</button>
-          <button class="btn btn-sm" onclick="openNearestSectionMap()" title="פתח את מפת המקטע הקרובה">🗺️ מפת מקטע קרובה</button>
+          <button class="btn btn-sm" onclick="openNearestSectionMap()" title="התמקד במקטע הקרוב">🥾 מקטע קרוב</button>
           <button class="btn btn-sm" id="btnMeasure" onclick="toggleMeasureMode()" title="מדידת מרחק">📏 מרחק</button>
           <button class="btn btn-sm" onclick="startAddPoiMode()" title="הוסף נקודה על המפה">➕ נקודה</button>
         </div>
@@ -490,33 +507,6 @@
         <span id="hudMeasure" style="display:none;color:#5eead4;font-weight:700;"></span>
       </div>
     </main>
-  </div>
-
-  <!-- Fullscreen Interactive Viewer for the 56 Bundled Maps -->
-  <div class="viewer-modal" id="viewerModal">
-    <div class="viewer-header">
-      <div class="viewer-title">
-        <span id="viewerSecNum">מקטע 1</span>
-        <strong id="viewerSecTitle"></strong>
-      </div>
-      <div class="viewer-tools">
-        <button class="btn btn-sm" onclick="viewerStep(-1)">➡️ קודם</button>
-        <button class="btn btn-sm" onclick="viewerStep(1)">הבא ⬅️</button>
-        <button class="btn btn-sm" onclick="viewerZoom(1.3)">➕</button>
-        <button class="btn btn-sm" onclick="viewerZoom(1/1.3)">➖</button>
-        <button class="btn btn-sm" onclick="viewerRotate()">🔄 סובב</button>
-        <button class="btn btn-sm" onclick="viewerReset()">⛶ התאם</button>
-        <button class="btn btn-primary btn-sm" onclick="jumpToSectionOnMap()">📍 למפה</button>
-        <button class="btn btn-danger btn-sm" onclick="closeViewer()">✕ סגור</button>
-      </div>
-    </div>
-    <div class="viewer-canvas" id="viewerCanvas">
-      <img id="viewerImg" class="viewer-img" alt="מפת מקטע שביל ישראל" />
-    </div>
-    <div class="viewer-footer">
-      <span>גלגלת / צביטה לזום • גרירה להזזה • לחיצה כפולה להגדלה</span>
-      <span id="viewerZoomLabel">100%</span>
-    </div>
   </div>
 
   <!-- Add / Edit POI Dialog -->
@@ -577,6 +567,7 @@
 
   <!-- Pre-bundled offline data -->
   <script src="./app_data.js"></script>
+  <script src="./trail_data.js"></script>
   <!-- Local-first Leaflet JS with automatic CDN fallback -->
   <script>
     (function loadLeaflet() {
@@ -591,7 +582,7 @@
         cdn.onload = boot;
         cdn.onerror = function() {
           document.getElementById('map').innerHTML =
-            '<div style="padding:32px;text-align:center;color:#fcd34d;"><h3>אין חיבור אינטרנט וספריית Leaflet טרם הורדה מקומית</h3><p>ניתן עדיין לפתוח ולנווט בכל 56 מפות שביל ישראל ונקודות העניין בתפריט הצד. להורדת Leaflet מקומית לעבודה מנותקת לחלוטין, הרץ פעם אחת את <code>sync_windows.bat</code> או <code>python sync_offline_data.py --vendor</code>.</p></div>';
+            '<div style="padding:32px;text-align:center;color:#fcd34d;"><h3>אין חיבור אינטרנט וספריית Leaflet טרם הורדה מקומית</h3><p>רשימת המקטעים, נקודות העניין והפתיחה ב-Organic Maps עדיין זמינות בתפריט הצד. להורדת Leaflet מקומית לעבודה מנותקת לחלוטין, הרץ פעם אחת את <code>sync_windows.bat</code> או <code>python sync_offline_data.py --vendor</code>.</p></div>';
           boot();
         };
         document.head.appendChild(cdn);
@@ -768,7 +759,6 @@
       renderPoiList();
       if (map) renderPoiMarkers();
       refreshOfflineStats();
-      initViewerGestures();
     };
 
     function updateNetStatus() {
@@ -821,29 +811,70 @@
       currentBaseLayer = baseLayers[key].addTo(map);
     }
 
+    const TRAIL = Array.isArray(window.SHVIL_TRAIL) ? window.SHVIL_TRAIL : [];
+    let sectionLines = {}, highlightLine = null;
+
+    function omMapLink(points) {
+      return 'https://omaps.app/map?v=1&' + points.map(p =>
+        `ll=${Number(p.lat).toFixed(5)},${Number(p.lng).toFixed(5)}&n=${encodeURIComponent(p.name)}`).join('&');
+    }
+    function sectionEnds(sec) {
+      const [a, b] = sec.title.split('←').map(s => s.trim());
+      const s = sec.start || [sec.lat, sec.lng], e = sec.end || [sec.lat, sec.lng];
+      return [{ lat: s[0], lng: s[1], name: `${sec.section} התחלה: ${a}` }, { lat: e[0], lng: e[1], name: `${sec.section} סיום: ${b || a}` }];
+    }
+    function sectionActionsHtml(sec, withMapBtn) {
+      const file = `shvilon-${String(sec.section).padStart(2, '0')}.gpx`;
+      return `
+        ${withMapBtn ? `<button class="btn btn-sm" onclick="focusSection(${sec.section})">📍 במפה</button>` : ''}
+        <a class="btn btn-primary btn-sm" href="${omMapLink(sectionEnds(sec))}" target="_blank" rel="noopener">Organic Maps</a>
+        ${sec.gpx ? `<button class="btn btn-sm" onclick="sendFileToApp('${sec.gpx}','${file}','application/gpx+xml')">⬇️ מסלול GPX</button>` : ''}`;
+    }
+
     function drawTrailSectionsOnMap() {
       trailLayerGroup.clearLayers();
+      sectionLines = {};
       if (!MAPS.length) return;
-      const coords = MAPS.map(m => [m.lat, m.lng]);
-      L.polyline(coords, { color: '#ffffff', weight: 5, opacity: 0.7 }).addTo(trailLayerGroup);
-      L.polyline(coords, { color: '#f97316', weight: 3, opacity: 0.95, dashArray: '8, 6' }).addTo(trailLayerGroup);
-
-      MAPS.forEach(sec => {
+      MAPS.forEach((sec, i) => {
+        const coords = TRAIL[i] && TRAIL[i].length ? TRAIL[i] : [[sec.lat, sec.lng]];
+        if (coords.length > 1) {
+          L.polyline(coords, { color: '#ffffff', weight: 6, opacity: 0.75, interactive: false }).addTo(trailLayerGroup);
+          const line = L.polyline(coords, { color: i % 2 ? '#2563eb' : '#f97316', weight: 3.5, opacity: 0.95 }).addTo(trailLayerGroup);
+          sectionLines[sec.section] = line;
+        }
+        const popup = `
+          <div style="min-width:215px;">
+            <div style="font-size:11px;color:#5eead4;font-weight:700;">שביל ישראל • ${sec.region}${sec.length_km ? ` • ${sec.length_km} ק"מ` : ''}</div>
+            <div style="font-size:14px;font-weight:800;margin:3px 0 8px;">מקטע ${sec.section}: ${sec.title}</div>
+            <div style="display:flex;gap:6px;flex-wrap:wrap;">${sectionActionsHtml(sec, false)}</div>
+          </div>`;
+        if (sectionLines[sec.section]) sectionLines[sec.section].bindPopup(popup);
         const icon = L.divIcon({
           className: '',
           html: `<div class="sec-pin" style="width:24px;height:24px;">${sec.section}</div>`,
           iconSize: [24, 24], iconAnchor: [12, 12]
         });
-        const marker = L.marker([sec.lat, sec.lng], { icon }).addTo(trailLayerGroup);
-        marker.bindPopup(`
-          <div style="min-width:205px;">
-            <div style="font-size:11px;color:#5eead4;font-weight:700;">שביל ישראל • ${sec.region}</div>
-            <div style="font-size:14px;font-weight:800;margin:3px 0 6px;">מקטע ${sec.section}: ${sec.title}</div>
-            <img src="./${sec.thumb}" style="width:100%;border-radius:8px;margin-bottom:8px;cursor:pointer;border:1px solid #334155;" onclick="openViewer(${sec.section})" />
-            <button class="btn btn-primary btn-sm btn-block" onclick="openViewer(${sec.section})">🗺️ פתח מפת מקטע ${sec.section}</button>
-          </div>
-        `);
+        const at = sec.start || [sec.lat, sec.lng];
+        L.marker(at, { icon }).addTo(trailLayerGroup).bindPopup(popup);
       });
+    }
+
+    function focusSection(secNum) {
+      const sec = MAPS.find(m => m.section === Number(secNum));
+      if (!sec) return;
+      if (!map) { window.open(omMapLink(sectionEnds(sec)), '_blank'); return; }
+      if (!showTrail) toggleTrailLayer();
+      if (window.innerWidth < 900) toggleSidebar(false);
+      const line = sectionLines[sec.section];
+      if (highlightLine) { map.removeLayer(highlightLine); highlightLine = null; }
+      if (line) {
+        highlightLine = L.polyline(line.getLatLngs(), { color: '#fde047', weight: 9, opacity: 0.55, interactive: false }).addTo(map);
+        line.bringToFront();
+        map.fitBounds(line.getBounds(), { padding: [30, 30] });
+        line.openPopup(line.getLatLngs()[Math.floor(line.getLatLngs().length / 2)]);
+      } else {
+        map.setView([sec.lat, sec.lng], 13);
+      }
     }
 
     function toggleTrailLayer() {
@@ -873,7 +904,7 @@
       const nearest = findNearestSection(c.lat, c.lng);
       if (nearest) {
         document.getElementById('hudNearest').innerHTML =
-          `מקטע קרוב: <a href="#" onclick="openViewer(${nearest.section});return false;" style="color:#5eead4;font-weight:700;text-decoration:none;">#${nearest.section} (${nearest.title})</a>`;
+          `מקטע קרוב: <a href="#" onclick="focusSection(${nearest.section});return false;" style="color:#5eead4;font-weight:700;text-decoration:none;">#${nearest.section} (${nearest.title})</a>`;
       }
     }
 
@@ -899,7 +930,7 @@
     }
 
     /* =========================================================================
-       5. BUILT-IN 56 MAPS GRID & VIEWER
+       5. SECTIONS LIST
        ========================================================================= */
     function setRegionFilter(region) {
       activeRegion = region;
@@ -921,13 +952,13 @@
         return;
       }
       grid.innerHTML = filtered.map(m => `
-        <div class="map-card" onclick="openViewer(${m.section})">
-          <div class="map-thumb-wrap">
-            <img src="./${m.thumb}" alt="מפת מקטע ${m.section}" loading="lazy" />
-            <span class="map-sec-badge">#${m.section}</span>
-            <span class="map-reg-badge">${m.region}</span>
+        <div class="poi-card" onclick="focusSection(${m.section})">
+          <div class="poi-head">
+            <div class="poi-name"><span style="color:#5eead4;">#${m.section}</span> ${m.title}</div>
+            <span class="poi-cat">${m.length_km ? `${m.length_km} ק"מ` : ''}</span>
           </div>
-          <div class="map-card-info"><div class="map-card-title">${m.title}${m.length_km ? ` · ${m.length_km} ק"מ` : ''}</div></div>
+          <div class="poi-meta"><span>${m.region}</span></div>
+          <div class="poi-actions" onclick="event.stopPropagation()">${sectionActionsHtml(m, true)}</div>
         </div>
       `).join('');
     }
@@ -941,10 +972,18 @@
     function findNearestSection(lat, lng) {
       if (!MAPS.length) return null;
       let best = MAPS[0], bestDist = Infinity;
-      for (const m of MAPS) {
-        const d = haversineKm(lat, lng, m.lat, m.lng);
-        if (d < bestDist) { bestDist = d; best = m; }
-      }
+      MAPS.forEach((m, i) => {
+        const line = TRAIL[i];
+        if (line && line.length) {
+          for (let k = 0; k < line.length; k += 4) {
+            const d = haversineKm(lat, lng, line[k][0], line[k][1]);
+            if (d < bestDist) { bestDist = d; best = m; }
+          }
+        } else {
+          const d = haversineKm(lat, lng, m.lat, m.lng);
+          if (d < bestDist) { bestDist = d; best = m; }
+        }
+      });
       return best;
     }
 
@@ -952,82 +991,8 @@
       const ref = userLatLng ? { lat: userLatLng.lat, lng: userLatLng.lng } : (map ? map.getCenter() : { lat: 31.55, lng: 35.05 });
       const nearest = findNearestSection(ref.lat, ref.lng);
       if (!nearest) return;
-      showToast(`נפתחה מפת מקטע ${nearest.section} (${nearest.title})`);
-      openViewer(nearest.section);
-    }
-
-    let viewerCurrentSec = 1, vScale = 1, vBaseScale = 1, vTx = 0, vTy = 0, vRot = 0;
-
-    function openViewer(secNum) {
-      const sec = MAPS.find(m => m.section === Number(secNum));
-      if (!sec) return;
-      viewerCurrentSec = sec.section;
-      document.getElementById('viewerSecNum').textContent = `מקטע ${sec.section} / ${MAPS.length}`;
-      document.getElementById('viewerSecTitle').textContent = `${sec.title} (${sec.region})`;
-      document.getElementById('viewerModal').classList.add('open');
-      const img = document.getElementById('viewerImg');
-      vRot = 0;
-      img.onload = () => viewerReset();
-      img.src = `./${sec.full}`;
-      if (img.complete && img.naturalWidth) viewerReset();
-    }
-
-    function closeViewer() { document.getElementById('viewerModal').classList.remove('open'); }
-    function viewerStep(d) { const n = viewerCurrentSec + d; if (n >= 1 && n <= MAPS.length) openViewer(n); }
-    function jumpToSectionOnMap() {
-      const sec = MAPS.find(m => m.section === viewerCurrentSec);
-      closeViewer();
-      if (sec && map) { map.setView([sec.lat, sec.lng], 13); toggleSidebar(false); }
-    }
-    function viewerReset() {
-      const canvas = document.getElementById('viewerCanvas'), img = document.getElementById('viewerImg');
-      if (!img.naturalWidth) return;
-      const cw = canvas.clientWidth - 20, ch = canvas.clientHeight - 20;
-      const iw = (vRot % 180 === 0) ? img.naturalWidth : img.naturalHeight;
-      const ih = (vRot % 180 === 0) ? img.naturalHeight : img.naturalWidth;
-      vBaseScale = Math.min(cw / iw, ch / ih, 1);
-      vScale = vBaseScale; vTx = 0; vTy = 0;
-      applyViewerTransform();
-    }
-    function viewerZoom(f) { vScale = Math.max(vBaseScale * 0.5, Math.min(vScale * f, 4.5)); applyViewerTransform(); }
-    function viewerRotate() { vRot = (vRot + 90) % 360; viewerReset(); }
-    function applyViewerTransform() {
-      document.getElementById('viewerImg').style.transform = `translate(${vTx}px, ${vTy}px) scale(${vScale}) rotate(${vRot}deg)`;
-      document.getElementById('viewerZoomLabel').textContent = `${Math.round((vScale / (vBaseScale || 1)) * 100)}%`;
-    }
-
-    function initViewerGestures() {
-      const canvas = document.getElementById('viewerCanvas');
-      let dragging = false, sx = 0, sy = 0, pinchDist = 0, pinchScale = 1;
-      canvas.addEventListener('wheel', (e) => { e.preventDefault(); viewerZoom(e.deltaY < 0 ? 1.18 : 1/1.18); }, { passive: false });
-      canvas.addEventListener('dblclick', () => vScale > vBaseScale * 1.4 ? viewerReset() : viewerZoom(2.1));
-      canvas.addEventListener('mousedown', (e) => { dragging = true; sx = e.clientX - vTx; sy = e.clientY - vTy; });
-      window.addEventListener('mousemove', (e) => { if (!dragging) return; vTx = e.clientX - sx; vTy = e.clientY - sy; applyViewerTransform(); });
-      window.addEventListener('mouseup', () => dragging = false);
-      canvas.addEventListener('touchstart', (e) => {
-        if (e.touches.length === 1) { dragging = true; sx = e.touches[0].clientX - vTx; sy = e.touches[0].clientY - vTy; }
-        else if (e.touches.length === 2) {
-          dragging = false;
-          pinchDist = Math.hypot(e.touches[0].clientX - e.touches[1].clientX, e.touches[0].clientY - e.touches[1].clientY);
-          pinchScale = vScale;
-        }
-      }, { passive: true });
-      canvas.addEventListener('touchmove', (e) => {
-        if (e.touches.length === 1 && dragging) { vTx = e.touches[0].clientX - sx; vTy = e.touches[0].clientY - sy; applyViewerTransform(); }
-        else if (e.touches.length === 2 && pinchDist > 0) {
-          e.preventDefault();
-          const d = Math.hypot(e.touches[0].clientX - e.touches[1].clientX, e.touches[0].clientY - e.touches[1].clientY);
-          vScale = Math.max(vBaseScale * 0.5, Math.min(pinchScale * (d / pinchDist), 4.5));
-          applyViewerTransform();
-        }
-      }, { passive: false });
-      canvas.addEventListener('touchend', () => { dragging = false; pinchDist = 0; });
-      window.addEventListener('keydown', (e) => {
-        if (!document.getElementById('viewerModal').classList.contains('open')) return;
-        if (e.key === 'Escape') closeViewer();
-        if (e.key === 'ArrowLeft') viewerStep(1);
-        if (e.key === 'ArrowRight') viewerStep(-1);
-      });
+      showToast(`מקטע ${nearest.section}: ${nearest.title}`);
+      focusSection(nearest.section);
     }
 
     /* =========================================================================
@@ -1101,13 +1066,14 @@
               <span class="src-badge">${SRC_LABELS[p.source] || p.source}</span>
               ${p.water ? '<span>💧 מים</span>' : ''}
               ${p.shade ? '<span>🌳 צל</span>' : ''}
-              ${sec ? `<span>🗺️ מקטע ${sec}</span>` : ''}
+              ${sec ? `<span>🥾 מקטע ${sec}</span>` : ''}
               <span>נ.צ. ${itm.e}/${itm.n}</span>
             </div>
             ${p.description ? `<div class="poi-desc">${escapeHtml(p.description)}</div>` : ''}
             ${p.note ? `<div class="poi-desc" style="color:#fcd34d;">📝 ${escapeHtml(p.note)}</div>` : ''}
             <div class="poi-actions" onclick="event.stopPropagation()">
-              ${sec ? `<button class="btn btn-sm" onclick="openViewer(${sec})">🗺️ מקטע ${sec}</button>` : ''}
+              ${sec ? `<button class="btn btn-sm" onclick="focusSection(${sec})">🥾 מקטע ${sec}</button>` : ''}
+              <a class="btn btn-primary btn-sm" href="${omMapLink([p])}" target="_blank" rel="noopener">Organic Maps</a>
               <a class="btn btn-sm" href="${aaLink}" target="_blank" rel="noopener">☁️ עמוד ענן</a>
               <button class="btn btn-sm" onclick="togglePoiVisited('${p.id}')">${p.visited ? 'בטל' : '✅'}</button>
               <button class="btn btn-sm" onclick="openEditPoiDialog('${p.id}')">✏️</button>
@@ -1141,7 +1107,8 @@
             <div style="font-size:11px;color:#fcd34d;margin-bottom:5px;">נ.צ. ישראל: ${itm.e} / ${itm.n}</div>
             <div style="font-size:12px;color:#cbd5e1;line-height:1.45;margin-bottom:8px;">${escapeHtml(p.description || '')}</div>
             <div style="display:flex;gap:6px;flex-wrap:wrap;">
-              ${sec ? `<button class="btn btn-primary btn-sm" onclick="openViewer(${sec})">🗺️ מקטע ${sec}</button>` : ''}
+              <a class="btn btn-primary btn-sm" href="${omMapLink([p])}" target="_blank" rel="noopener">Organic Maps</a>
+              ${sec ? `<button class="btn btn-sm" onclick="focusSection(${sec})">🥾 מקטע ${sec}</button>` : ''}
               <a class="btn btn-sm" href="${aaLink}" target="_blank" rel="noopener">☁️ עמוד ענן</a>
               <button class="btn btn-sm" onclick="openEditPoiDialog('${p.id}')">✏️ ערוך</button>
             </div>
@@ -1533,29 +1500,37 @@
     /* =========================================================================
        9. OFFLINE PRE-CACHE & STATS
        ========================================================================= */
-    async function precacheAllMaps() {
-      if (!('caches' in window) || !location.protocol.startsWith('http')) {
-        showToast('בהפעלה ישירה מתיקייה (file://) כל 56 המפות כבר זמינות מהדיסק באופליין!');
-        return;
-      }
-      const bar = document.getElementById('cacheProgressBar');
-      const fill = document.getElementById('cacheProgressFill');
-      const txt = document.getElementById('cacheProgressText');
-      bar.style.display = 'block'; txt.style.display = 'block';
-      const cache = await caches.open('shvil-maps-56-v3');
-      let done = 0;
-      for (const m of MAPS) {
-        for (const u of [`./${m.full}`, `./${m.thumb}`]) {
-          if (!(await cache.match(u))) {
-            try { const r = await fetch(u); if (r.ok) await cache.put(u, r); } catch {}
-          }
+    function poisGpxText() {
+      const wpts = POIS.map(p => `  <wpt lat="${p.lat}" lon="${p.lng}"><name>${escapeXml(p.name)}</name><desc>${escapeXml(p.description || '')}</desc></wpt>`).join('\n');
+      return `<?xml version="1.0" encoding="UTF-8"?>\n<gpx version="1.1" creator="Shvilon" xmlns="http://www.topografix.com/GPX/1/1">\n${wpts}\n</gpx>`;
+    }
+    // Hand a file to another app (Organic Maps): share sheet where supported, plain download otherwise.
+    async function shareOrDownload(blob, filename, mime) {
+      try {
+        const file = new File([blob], filename, { type: mime });
+        if (navigator.canShare && navigator.canShare({ files: [file] })) {
+          await navigator.share({ files: [file], title: filename });
+          return;
         }
-        done++;
-        fill.style.width = `${Math.round((done / MAPS.length) * 100)}%`;
-        txt.textContent = `שומר מפות בזיכרון האופליין: ${done} / ${MAPS.length}`;
+      } catch (e) {
+        if (e && e.name === 'AbortError') return;
       }
-      showToast('כל 56 המפות נעולות בזיכרון הדפדפן לאופליין!');
-      refreshOfflineStats();
+      const a = document.createElement('a'); a.href = URL.createObjectURL(blob); a.download = filename;
+      document.body.appendChild(a); a.click(); a.remove();
+      setTimeout(() => URL.revokeObjectURL(a.href), 1500);
+      showToast('הקובץ ירד. פתח אותו ובחר Organic Maps.');
+    }
+    async function sendFileToApp(url, filename, mime) {
+      try {
+        const r = await fetch(`./${url}`);
+        if (!r.ok) throw new Error(r.status);
+        await shareOrDownload(await r.blob(), filename, mime);
+      } catch {
+        showToast('הקובץ לא זמין כרגע. נסה שוב כשיש קליטה.');
+      }
+    }
+    function sendMyPoisToApp() {
+      shareOrDownload(new Blob([poisGpxText()], { type: 'application/gpx+xml' }), 'shvilon_pois.gpx', 'application/gpx+xml');
     }
 
     async function refreshOfflineStats() {
@@ -1563,15 +1538,13 @@
       const aaCount = POIS.filter(p => p.source === 'amudanan').length;
       const osmCount = POIS.filter(p => p.source === 'osm').length;
       if (!('caches' in window) || !location.protocol.startsWith('http')) {
-        el.innerHTML = `הפעלה ישירה מהדיסק: <strong>56/56 מפות</strong> • נקודות: <strong>${POIS.length}</strong> (עמוד ענן: ${aaCount}, OSM: ${osmCount})`;
+        el.innerHTML = `הפעלה ישירה מהדיסק • נקודות: <strong>${POIS.length}</strong> (עמוד ענן: ${aaCount}, OSM: ${osmCount})`;
         return;
       }
       try {
-        const mc = await caches.open('shvil-maps-56-v3');
-        const fullCount = (await mc.keys()).filter(r => r.url.includes('/maps/full/')).length;
         const tc = await caches.open('shvil-tiles-v3');
         const tileCount = (await tc.keys()).length;
-        el.innerHTML = `מפות שביל ב-Cache: <strong>${fullCount} / 56</strong><br/>אריחי מפה באופליין: <strong>${tileCount}</strong><br/>נקודות ב-IndexedDB: <strong>${POIS.length}</strong> (עמוד ענן: ${aaCount} • OSM: ${osmCount})`;
+        el.innerHTML = `אריחי מפה באופליין: <strong>${tileCount}</strong><br/>נקודות ב-IndexedDB: <strong>${POIS.length}</strong> (עמוד ענן: ${aaCount} • OSM: ${osmCount})`;
       } catch {
         el.textContent = `${POIS.length} נקודות שמורות מקומית.`;
       }
