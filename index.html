@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
   <meta name="theme-color" content="#0f766e" />
-  <title>שביל אופליין v2 – מפות שטח, עמוד ענן ו-56 מפות שביל ישראל</title>
+  <title>שבילון – מפות שביל גם בלי קליטה</title>
   <link rel="manifest" href="./manifest.webmanifest" />
   <link rel="apple-touch-icon" href="./icons/icon-180.png" />
   <link rel="icon" href="./icons/icon-192.png" />
@@ -311,7 +311,7 @@
         <div class="brand-title">
           <div class="brand-logo">🧭</div>
           <div>
-            <h1>שביל אופליין <span style="font-size:11px;color:#5eead4;">v2</span></h1>
+            <h1>שבילון</h1>
             <small>56 מפות שביל • עמוד ענן • OSM • רשת ישראל</small>
           </div>
         </div>
@@ -1407,7 +1407,7 @@
     function exportRecordedGpx() {
       if (!recordedCoords.length) { showToast('אין מסלול מוקלט לייצוא'); return; }
       const pts = recordedCoords.map(c => `      <trkpt lat="${c.lat}" lon="${c.lng}"><ele>${c.ele}</ele><time>${c.time}</time></trkpt>`).join('\n');
-      downloadTextFile(`<?xml version="1.0" encoding="UTF-8"?>\n<gpx version="1.1" creator="ShvilOffline">\n  <trk><name>מסלול שטח</name><trkseg>\n${pts}\n  </trkseg></trk>\n</gpx>`, `shvil_track_${new Date().toISOString().slice(0,10)}.gpx`, 'application/gpx+xml');
+      downloadTextFile(`<?xml version="1.0" encoding="UTF-8"?>\n<gpx version="1.1" creator="Shvilon">\n  <trk><name>מסלול שטח</name><trkseg>\n${pts}\n  </trkseg></trk>\n</gpx>`, `shvil_track_${new Date().toISOString().slice(0,10)}.gpx`, 'application/gpx+xml');
     }
 
     async function fetchOsmPoisInView() {
@@ -1527,7 +1527,7 @@
     function exportPoisJson() { downloadTextFile(JSON.stringify(POIS, null, 2), 'shvil_pois_backup.json', 'application/json'); }
     function exportPoisGpx() {
       const wpts = POIS.map(p => `  <wpt lat="${p.lat}" lon="${p.lng}"><name>${escapeXml(p.name)}</name><desc>${escapeXml(p.description || '')}</desc></wpt>`).join('\n');
-      downloadTextFile(`<?xml version="1.0" encoding="UTF-8"?>\n<gpx version="1.1" creator="ShvilOffline">\n${wpts}\n</gpx>`, 'shvil_pois_offline.gpx', 'application/gpx+xml');
+      downloadTextFile(`<?xml version="1.0" encoding="UTF-8"?>\n<gpx version="1.1" creator="Shvilon">\n${wpts}\n</gpx>`, 'shvilon_pois.gpx', 'application/gpx+xml');
     }
 
     /* =========================================================================
