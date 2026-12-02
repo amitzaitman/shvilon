@@ -1,4 +1,4 @@
-const APP_CACHE = 'shvil-app-v7';
+const APP_CACHE = 'shvil-app-v8';
 const TILES_CACHE = 'shvil-tiles-v3';
 
 const CORE_ASSETS = [

@@ -746,6 +746,13 @@
             const enriched = { visited: false, note: '', source: 'built-in', ...sp };
             byId.set(enriched.id, enriched);
             newFromSeed.push(enriched);
+          } else if (sp.source === 'osm') {
+            // refresh bundled OSM points when the bundled data improves; personal note/visited are kept
+            const cur = byId.get(sp.id);
+            if (cur.description !== sp.description || cur.water !== sp.water || cur.name !== sp.name) {
+              Object.assign(cur, { description: sp.description, water: sp.water, name: sp.name, section: sp.section });
+              newFromSeed.push(cur);
+            }
           }
         }
         if (newFromSeed.length) await dbPutManyPois(newFromSeed);
