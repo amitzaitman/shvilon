@@ -1,0 +1,2095 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+<Document>
+  <name>שבילון · הצטיידות</name>
+  <description>231 נקודות לאורך שביל ישראל. נתונים: © תורמי OpenStreetMap (ODbL). לא נבדק בשטח.</description>
+  <visibility>1</visibility>
+  <Style id="placemark-orange">
+    <IconStyle>
+      <color>FF0096FF</color>
+      <Icon>
+        <href>https://omaps.app/placemarks/placemark-orange.png</href>
+      </Icon>
+    </IconStyle>
+  </Style>
+  <Placemark>
+    <name>תחנת דלק</name>
+    <description>מקטע 2 · תחנת דלק · כ-490 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-orange</styleUrl>
+    <Point><coordinates>35.679521,33.239779</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Gas</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>בל חנות נוחות</name>
+    <description>מקטע 2 · מכולת · שעות: 24/7 · כ-480 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-orange</styleUrl>
+    <Point><coordinates>35.580890,33.223088</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Shop</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>שופרסל דיל</name>
+    <description>מקטע 2 · סופרמרקט · שעות: Su-Tu 08:00-21:00; We-Th 08:00-22:00; Fr · כ-80 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-orange</styleUrl>
+    <Point><coordinates>35.575867,33.222859</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Shop</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>מכולת</name>
+    <description>מקטע 2 · מכולת · כ-200 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-orange</styleUrl>
+    <Point><coordinates>35.571086,33.221246</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Shop</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>מקס</name>
+    <description>מקטע 2 · מכולת · שעות: Su-Th 09:00-21:00; Fr 09:00-14:30; Sa "p · כ-130 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-orange</styleUrl>
+    <Point><coordinates>35.575533,33.221097</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Shop</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>בארין מזון</name>
+    <description>מקטע 2 · מכולת · כ-140 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-orange</styleUrl>
+    <Point><coordinates>35.570910,33.218537</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Shop</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>פונדק המעיין העילאי</name>
+    <description>מקטע 2 · מכולת · כ-140 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-orange</styleUrl>
+    <Point><coordinates>35.570672,33.217875</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Shop</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>דוברבה</name>
+    <description>מקטע 2 · מכולת · שעות: Su-Th 07:30-20:00; Fr 07:30-16:00; Sa 09 · כ-490 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-orange</styleUrl>
+    <Point><coordinates>35.579408,33.217048</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Shop</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>בגין</name>
+    <description>מקטע 2 · מכולת · כ-490 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-orange</styleUrl>
+    <Point><coordinates>35.581306,33.213309</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Shop</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>אקזוטי</name>
+    <description>מקטע 2 · סופרמרקט · שעות: 24/7 · כ-390 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-orange</styleUrl>
+    <Point><coordinates>35.570737,33.212296</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Shop</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>אלימלך אהבתי לקנות בזול</name>
+    <description>מקטע 2 · סופרמרקט · כ-510 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-orange</styleUrl>
+    <Point><coordinates>35.568983,33.212114</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Shop</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>סונול</name>
+    <description>מקטע 2 · תחנת דלק · כ-550 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-orange</styleUrl>
+    <Point><coordinates>35.569267,33.211418</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Gas</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>מינימרקט לב העיר</name>
+    <description>מקטע 2 · מכולת · כ-520 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-orange</styleUrl>
+    <Point><coordinates>35.568894,33.207182</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Shop</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>דלק</name>
+    <description>מקטע 2 · תחנת דלק · כ-410 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-orange</styleUrl>
+    <Point><coordinates>35.570070,33.206647</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Gas</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>פז</name>
+    <description>מקטע 2 · תחנת דלק · כ-340 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-orange</styleUrl>
+    <Point><coordinates>35.569140,33.202803</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Gas</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>מינימרקט מור</name>
+    <description>מקטע 2 · סופרמרקט · שעות: 24/7 · כ-340 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-orange</styleUrl>
+    <Point><coordinates>35.569153,33.200685</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Shop</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>טן</name>
+    <description>מקטע 2 · תחנת דלק · כ-70 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-orange</styleUrl>
+    <Point><coordinates>35.576810,33.197941</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Gas</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>יוחננוף</name>
+    <description>מקטע 2 · סופרמרקט · שעות: Su-Tu 08:00-22:00; We-Th 08:00-23:00; Fr · כ-260 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-orange</styleUrl>
+    <Point><coordinates>35.569992,33.196749</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Shop</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>סופרמרקט</name>
+    <description>מקטע 2 · סופרמרקט · כ-210 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-orange</styleUrl>
+    <Point><coordinates>35.576282,33.195205</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Shop</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>סונול</name>
+    <description>מקטע 2 · תחנת דלק · כ-650 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-orange</styleUrl>
+    <Point><coordinates>35.569302,33.192964</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Gas</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>שופרסל</name>
+    <description>מקטע 2 · סופרמרקט · שעות: Mo-Th, Su 09:00-22:00; Fr 08:00-15:30; S · כ-730 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-orange</styleUrl>
+    <Point><coordinates>35.570722,33.191710</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Shop</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>המינימרקט של הקיבוץ</name>
+    <description>מקטע 2 · סופרמרקט · כ-590 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-orange</styleUrl>
+    <Point><coordinates>35.621812,33.179204</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Shop</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>Yellow</name>
+    <description>מקטע 3 · מכולת · כ-610 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-orange</styleUrl>
+    <Point><coordinates>35.570068,33.124822</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Shop</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>קואופ שופ</name>
+    <description>מקטע 8 · סופרמרקט · כ-740 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-orange</styleUrl>
+    <Point><coordinates>35.495250,32.879930</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Shop</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>דלק</name>
+    <description>מקטע 8 · תחנת דלק · כ-550 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-orange</styleUrl>
+    <Point><coordinates>35.516416,32.844968</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Gas</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>פז</name>
+    <description>מקטע 8 · תחנת דלק · כ-60 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-orange</styleUrl>
+    <Point><coordinates>35.502954,32.830963</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Gas</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>תחנת דלק</name>
+    <description>מקטע 8 · תחנת דלק · כ-580 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-orange</styleUrl>
+    <Point><coordinates>35.511901,32.828743</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Gas</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>סונול</name>
+    <description>מקטע 8 · תחנת דלק · כ-570 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-orange</styleUrl>
+    <Point><coordinates>35.510791,32.828679</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Gas</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>דבאח</name>
+    <description>מקטע 8 · סופרמרקט · שעות: 08:00-20:00 · כ-660 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-orange</styleUrl>
+    <Point><coordinates>35.512760,32.828260</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Shop</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>פז</name>
+    <description>מקטע 9 · תחנת דלק · כ-20 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-orange</styleUrl>
+    <Point><coordinates>35.516783,32.789975</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Gas</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>תמרים פלוס</name>
+    <description>מקטע 9 · סופרמרקט · כ-360 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-orange</styleUrl>
+    <Point><coordinates>35.564824,32.712347</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Shop</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>ירדנית (מוצא הירדן)</name>
+    <description>מקטע 9 · נקודת הצטיידות, שירותים וברזי מים ביציאה מהכנרת דרומה לעבר יבנאל.</description>
+    <styleUrl>#placemark-orange</styleUrl>
+    <Point><coordinates>35.570500,32.708200</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Shop</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>מכולת</name>
+    <description>מקטע 9 · מכולת · כ-700 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-orange</styleUrl>
+    <Point><coordinates>35.576897,32.707697</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Shop</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>תחנת דלק</name>
+    <description>מקטע 10 · תחנת דלק · כ-40 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-orange</styleUrl>
+    <Point><coordinates>35.409665,32.679841</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Gas</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>סונול</name>
+    <description>מקטע 10 · תחנת דלק · שעות: 24/7 · כ-10 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-orange</styleUrl>
+    <Point><coordinates>35.413404,32.677190</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Gas</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>מכולת</name>
+    <description>מקטע 11 · מכולת · כ-30 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-orange</styleUrl>
+    <Point><coordinates>35.323642,32.739321</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Shop</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>מכולת</name>
+    <description>מקטע 11 · מכולת · כ-10 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-orange</styleUrl>
+    <Point><coordinates>35.320839,32.739251</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Shop</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>סונול</name>
+    <description>מקטע 11 · תחנת דלק · כ-470 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-orange</styleUrl>
+    <Point><coordinates>35.324218,32.729022</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Gas</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>Ten Nazareth</name>
+    <description>מקטע 11 · תחנת דלק · כ-80 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-orange</styleUrl>
+    <Point><coordinates>35.337239,32.718381</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Gas</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>Rozenfeld Har Yona</name>
+    <description>מקטע 11 · תחנת דלק · כ-170 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-orange</styleUrl>
+    <Point><coordinates>35.336831,32.715172</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Gas</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>פיצוציית נאדיה</name>
+    <description>מקטע 11 · מכולת · כ-390 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-orange</styleUrl>
+    <Point><coordinates>35.334513,32.714929</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Shop</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>מכולת</name>
+    <description>מקטע 11 · מכולת · כ-60 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-orange</styleUrl>
+    <Point><coordinates>35.388163,32.695288</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Shop</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>סונול</name>
+    <description>מקטע 12 · תחנת דלק · כ-540 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-orange</styleUrl>
+    <Point><coordinates>35.221137,32.768612</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Gas</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>פז</name>
+    <description>מקטע 12 · תחנת דלק · כ-330 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-orange</styleUrl>
+    <Point><coordinates>35.244473,32.764154</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Gas</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>מכולת הושעיה</name>
+    <description>מקטע 12 · מכולת · כ-580 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-orange</styleUrl>
+    <Point><coordinates>35.297834,32.756763</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Shop</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>בר כל</name>
+    <description>מקטע 13 · סופרמרקט · כ-60 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-orange</styleUrl>
+    <Point><coordinates>35.091682,32.751023</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Shop</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>סטופמרקט</name>
+    <description>מקטע 13 · סופרמרקט · כ-670 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-orange</styleUrl>
+    <Point><coordinates>35.069614,32.749920</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Shop</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>מכולת</name>
+    <description>מקטע 13 · מכולת · כ-300 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-orange</styleUrl>
+    <Point><coordinates>35.078127,32.740966</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Shop</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>סופרמרקט</name>
+    <description>מקטע 13 · סופרמרקט · כ-490 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-orange</styleUrl>
+    <Point><coordinates>35.079294,32.739556</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Shop</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>סופרמרקט האני</name>
+    <description>מקטע 13 · סופרמרקט · כ-500 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-orange</styleUrl>
+    <Point><coordinates>35.142460,32.732917</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Shop</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>אם הכרמל</name>
+    <description>מקטע 14 · סופרמרקט · כ-340 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-orange</styleUrl>
+    <Point><coordinates>35.047433,32.733868</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Shop</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>פז</name>
+    <description>מקטע 14 · תחנת דלק · כ-410 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-orange</styleUrl>
+    <Point><coordinates>35.056126,32.727021</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Gas</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>פז</name>
+    <description>מקטע 14 · תחנת דלק · כ-410 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-orange</styleUrl>
+    <Point><coordinates>34.970442,32.708186</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Gas</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>מכולת עין הוד</name>
+    <description>מקטע 15 · מכולת · כ-10 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-orange</styleUrl>
+    <Point><coordinates>34.980629,32.701736</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Shop</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>דור אלון</name>
+    <description>מקטע 15 · תחנת דלק · כ-430 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-orange</styleUrl>
+    <Point><coordinates>34.960992,32.677310</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Gas</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>גרעיני עפולה</name>
+    <description>מקטע 16 · מכולת · כ-40 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-orange</styleUrl>
+    <Point><coordinates>34.954093,32.574534</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Shop</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>10 for 10</name>
+    <description>מקטע 16 · סופרמרקט · כ-30 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-orange</styleUrl>
+    <Point><coordinates>34.957287,32.574456</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Shop</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>גוגו</name>
+    <description>מקטע 16 · מכולת · כ-10 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-orange</styleUrl>
+    <Point><coordinates>34.955151,32.574242</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Shop</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>סונול</name>
+    <description>מקטע 16 · תחנת דלק · כ-60 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-orange</styleUrl>
+    <Point><coordinates>34.953353,32.572188</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Gas</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>שופרסל דיל</name>
+    <description>מקטע 16 · סופרמרקט · כ-80 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-orange</styleUrl>
+    <Point><coordinates>34.955047,32.568476</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Shop</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>שופרסל אקספרס</name>
+    <description>מקטע 16 · סופרמרקט · כ-140 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-orange</styleUrl>
+    <Point><coordinates>34.963916,32.567037</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Shop</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>שפע הברון</name>
+    <description>מקטע 16 · סופרמרקט · כ-270 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-orange</styleUrl>
+    <Point><coordinates>34.949128,32.565942</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Shop</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>לונה מזון מן הטבע</name>
+    <description>מקטע 16 · סופרמרקט · כ-780 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-orange</styleUrl>
+    <Point><coordinates>34.943535,32.565814</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Shop</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>הגמד</name>
+    <description>מקטע 16 · מכולת · כ-770 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-orange</styleUrl>
+    <Point><coordinates>34.963235,32.561442</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Shop</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>מרכולית ענת</name>
+    <description>מקטע 16 · חנות כללית · כ-780 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-orange</styleUrl>
+    <Point><coordinates>34.964564,32.560258</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Shop</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>אלונית</name>
+    <description>מקטע 16 · מכולת · כ-790 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-orange</styleUrl>
+    <Point><coordinates>34.957748,32.556073</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Shop</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>טיב טעם</name>
+    <description>מקטע 17 · סופרמרקט · כ-770 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-orange</styleUrl>
+    <Point><coordinates>34.905170,32.512835</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Shop</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>פז</name>
+    <description>מקטע 17 · תחנת דלק · כ-20 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-orange</styleUrl>
+    <Point><coordinates>34.893913,32.476067</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Gas</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>סונול</name>
+    <description>מקטע 17 · תחנת דלק · כ-570 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-orange</styleUrl>
+    <Point><coordinates>34.910631,32.440934</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Gas</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>סונול</name>
+    <description>מקטע 17 · תחנת דלק · כ-280 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-orange</styleUrl>
+    <Point><coordinates>34.893268,32.440809</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Gas</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>דלק</name>
+    <description>מקטע 17 · תחנת דלק · כ-600 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-orange</styleUrl>
+    <Point><coordinates>34.911092,32.439870</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Gas</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>מכולת</name>
+    <description>מקטע 17 · מכולת · כ-470 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-orange</styleUrl>
+    <Point><coordinates>34.909570,32.438954</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Shop</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>דלק</name>
+    <description>מקטע 17 · תחנת דלק · כ-560 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-orange</styleUrl>
+    <Point><coordinates>34.890812,32.438881</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Gas</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>מכולת</name>
+    <description>מקטע 17 · מכולת · כ-530 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-orange</styleUrl>
+    <Point><coordinates>34.910048,32.438319</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Shop</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>פז</name>
+    <description>מקטע 17 · תחנת דלק · כ-570 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-orange</styleUrl>
+    <Point><coordinates>34.910176,32.437673</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Gas</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>דלק</name>
+    <description>מקטע 17 · תחנת דלק · כ-710 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-orange</styleUrl>
+    <Point><coordinates>34.910325,32.435428</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Gas</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>שופרסל דיל</name>
+    <description>מקטע 17 · סופרמרקט · כ-650 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-orange</styleUrl>
+    <Point><coordinates>34.908969,32.434981</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Shop</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>דור אלון</name>
+    <description>מקטע 17 · תחנת דלק · כ-700 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-orange</styleUrl>
+    <Point><coordinates>34.904142,32.413859</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Gas</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>SoGood</name>
+    <description>מקטע 17 · מכולת · כ-610 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-orange</styleUrl>
+    <Point><coordinates>34.899090,32.400766</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Shop</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>סופרמרקט</name>
+    <description>מקטע 17 · סופרמרקט · כ-530 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-orange</styleUrl>
+    <Point><coordinates>34.901036,32.391059</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Shop</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>פז</name>
+    <description>מקטע 18 · תחנת דלק · כ-370 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-orange</styleUrl>
+    <Point><coordinates>34.866943,32.384230</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Gas</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>סטופמרקט</name>
+    <description>מקטע 18 · סופרמרקט · שעות: Su-Fr 07:00-22:00; Sa 07:00-23:00 · כ-440 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-orange</styleUrl>
+    <Point><coordinates>34.867276,32.383458</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Shop</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>תחנת דלק</name>
+    <description>מקטע 18 · תחנת דלק · כ-740 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-orange</styleUrl>
+    <Point><coordinates>34.865579,32.361256</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Gas</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>סופרמרקט</name>
+    <description>מקטע 18 · סופרמרקט · כ-470 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-orange</styleUrl>
+    <Point><coordinates>34.862207,32.360095</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Shop</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>פז מרקט</name>
+    <description>מקטע 18 · מכולת · כ-580 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-orange</styleUrl>
+    <Point><coordinates>34.861669,32.349904</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Shop</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>סופרמרקט</name>
+    <description>מקטע 18 · סופרמרקט · כ-460 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-orange</styleUrl>
+    <Point><coordinates>34.858438,32.342591</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Shop</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>קואופ שופ</name>
+    <description>מקטע 18 · סופרמרקט · כ-590 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-orange</styleUrl>
+    <Point><coordinates>34.859773,32.342432</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Shop</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>סופרמרקט</name>
+    <description>מקטע 18 · סופרמרקט · כ-380 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-orange</styleUrl>
+    <Point><coordinates>34.856906,32.340684</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Shop</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>Yad Sarah House</name>
+    <description>מקטע 18 · מכולת · שעות: Su-Th 09:00-18:30, Fr 09:00-12:00 · כ-560 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-orange</styleUrl>
+    <Point><coordinates>34.858372,32.338956</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Shop</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>סופר סופר</name>
+    <description>מקטע 18 · סופרמרקט · שעות: Su-Fr 08:00-19:00 · כ-660 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-orange</styleUrl>
+    <Point><coordinates>34.858280,32.335048</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Shop</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>הצרכנייה של ברוך</name>
+    <description>מקטע 18 · סופרמרקט · כ-510 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-orange</styleUrl>
+    <Point><coordinates>34.856509,32.334444</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Shop</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>מגה בעיר</name>
+    <description>מקטע 18 · סופרמרקט · שעות: Su,Mo 07:00-21:00; Fr 07:00-15:30; Tu-Th · כ-360 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-orange</styleUrl>
+    <Point><coordinates>34.854362,32.333100</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Shop</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>שופרסל</name>
+    <description>מקטע 18 · סופרמרקט · שעות: Su-We 07:00-20:30; Th 07:00-21:00; Fr 07 · כ-780 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-orange</styleUrl>
+    <Point><coordinates>34.858660,32.331434</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Shop</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>מכולת</name>
+    <description>מקטע 18 · מכולת · כ-400 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-orange</styleUrl>
+    <Point><coordinates>34.854575,32.330898</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Shop</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>סופרמרקט</name>
+    <description>מקטע 18 · סופרמרקט · שעות: 24/7 · כ-90 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-orange</styleUrl>
+    <Point><coordinates>34.851190,32.330896</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Shop</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>e.s.marmet</name>
+    <description>מקטע 18 · מכולת · שעות: Su-Th 09:00-20:30; Fr 09:00-17:00 · כ-610 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-orange</styleUrl>
+    <Point><coordinates>34.856769,32.330577</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Shop</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>מכולת</name>
+    <description>מקטע 18 · מכולת · כ-290 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-orange</styleUrl>
+    <Point><coordinates>34.853088,32.329884</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Shop</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>Oldi's market</name>
+    <description>מקטע 18 · סופרמרקט · כ-690 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-orange</styleUrl>
+    <Point><coordinates>34.857329,32.329162</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Shop</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>Русский</name>
+    <description>מקטע 18 · סופרמרקט · כ-610 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-orange</styleUrl>
+    <Point><coordinates>34.856341,32.329052</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Shop</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>מגה בעיר</name>
+    <description>מקטע 18 · סופרמרקט · שעות: Su-Th 07:00-20:30; Fr 07:00-15:30 · כ-450 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-orange</styleUrl>
+    <Point><coordinates>34.853874,32.328006</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Shop</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>שופרסל שלי</name>
+    <description>מקטע 18 · סופרמרקט · שעות: Su-Th 07:00-21:00, Fr 07:00-15:30 · כ-530 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-orange</styleUrl>
+    <Point><coordinates>34.854890,32.327191</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Shop</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>מכולת</name>
+    <description>מקטע 18 · מכולת · כ-410 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-orange</styleUrl>
+    <Point><coordinates>34.853286,32.324481</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Shop</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>מגה בעיר</name>
+    <description>מקטע 18 · סופרמרקט · כ-590 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-orange</styleUrl>
+    <Point><coordinates>34.855064,32.323910</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Shop</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>Mini Market</name>
+    <description>מקטע 18 · סופרמרקט · כ-740 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-orange</styleUrl>
+    <Point><coordinates>34.856669,32.323575</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Shop</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>סופרמרקט</name>
+    <description>מקטע 18 · סופרמרקט · כ-690 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-orange</styleUrl>
+    <Point><coordinates>34.855107,32.319846</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Shop</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>Star</name>
+    <description>מקטע 18 · סופרמרקט · שעות: 24/7 · כ-20 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-orange</styleUrl>
+    <Point><coordinates>34.846510,32.317452</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Shop</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>דלק</name>
+    <description>מקטע 18 · תחנת דלק · כ-100 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-orange</styleUrl>
+    <Point><coordinates>34.847443,32.317213</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Gas</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>סופרמרקט</name>
+    <description>מקטע 18 · סופרמרקט · כ-340 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-orange</styleUrl>
+    <Point><coordinates>34.848557,32.298521</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Shop</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>קופשופ</name>
+    <description>מקטע 18 · סופרמרקט · כ-180 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-orange</styleUrl>
+    <Point><coordinates>34.845319,32.295597</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Shop</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>מכולת</name>
+    <description>מקטע 18 · מכולת · שעות: Su-Th 08:00-21:00; Fr 08:00-15:00 · כ-520 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-orange</styleUrl>
+    <Point><coordinates>34.850754,32.295244</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Shop</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>Politzer</name>
+    <description>מקטע 18 · סופרמרקט · כ-660 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-orange</styleUrl>
+    <Point><coordinates>34.842810,32.277439</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Shop</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>תחנת דלק</name>
+    <description>מקטע 18 · תחנת דלק · כ-600 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-orange</styleUrl>
+    <Point><coordinates>34.846847,32.266662</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Gas</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>דור אלון</name>
+    <description>מקטע 18 · תחנת דלק · כ-70 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-orange</styleUrl>
+    <Point><coordinates>34.835833,32.248555</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Gas</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>כלבו געש</name>
+    <description>מקטע 19 · מכולת · שעות: Su-Th 06:30-13:00, 15:00-19:00; Fr 07:30 · כ-360 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-orange</styleUrl>
+    <Point><coordinates>34.824000,32.228067</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Shop</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>דור אלון</name>
+    <description>מקטע 19 · תחנת דלק · כ-670 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-orange</styleUrl>
+    <Point><coordinates>34.827328,32.227700</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Gas</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>מרכול שפיים</name>
+    <description>מקטע 19 · סופרמרקט · כ-510 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-orange</styleUrl>
+    <Point><coordinates>34.824076,32.217754</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Shop</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>סונול</name>
+    <description>מקטע 19 · תחנת דלק · כ-580 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-orange</styleUrl>
+    <Point><coordinates>34.821763,32.200891</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Gas</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>מגה בעיר</name>
+    <description>מקטע 19 · סופרמרקט · כ-440 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-orange</styleUrl>
+    <Point><coordinates>34.812986,32.188066</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Shop</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>סופרמרקט הכיכר</name>
+    <description>מקטע 19 · סופרמרקט · כ-340 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-orange</styleUrl>
+    <Point><coordinates>34.805542,32.178764</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Shop</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>מכולת</name>
+    <description>מקטע 19 · מכולת · כ-380 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-orange</styleUrl>
+    <Point><coordinates>34.803544,32.170576</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Shop</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>תחנת דלק</name>
+    <description>מקטע 19 · תחנת דלק · כ-110 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-orange</styleUrl>
+    <Point><coordinates>34.793974,32.164582</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Gas</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>סטופמרקט</name>
+    <description>מקטע 19 · סופרמרקט · כ-60 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-orange</styleUrl>
+    <Point><coordinates>34.796855,32.162185</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Shop</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>אביב</name>
+    <description>מקטע 19 · מכולת · שעות: 24/7 · כ-710 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-orange</styleUrl>
+    <Point><coordinates>34.795686,32.131518</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Shop</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>פז</name>
+    <description>מקטע 19 · תחנת דלק · כ-210 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-orange</styleUrl>
+    <Point><coordinates>34.789218,32.129441</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Gas</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>חצי חינם</name>
+    <description>מקטע 20 · סופרמרקט · כ-790 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-orange</styleUrl>
+    <Point><coordinates>34.901893,32.132087</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Shop</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>סטופמרקט</name>
+    <description>מקטע 20 · סופרמרקט · כ-720 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-orange</styleUrl>
+    <Point><coordinates>34.895243,32.129842</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Shop</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>דור אלון</name>
+    <description>מקטע 20 · תחנת דלק · כ-760 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-orange</styleUrl>
+    <Point><coordinates>34.858995,32.127754</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Gas</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>פז</name>
+    <description>מקטע 20 · תחנת דלק · כ-680 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-orange</styleUrl>
+    <Point><coordinates>34.904180,32.115813</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Gas</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>פז</name>
+    <description>מקטע 20 · תחנת דלק · כ-590 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-orange</styleUrl>
+    <Point><coordinates>34.841930,32.113995</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Gas</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>רמי לוי</name>
+    <description>מקטע 20 · סופרמרקט · כ-490 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-orange</styleUrl>
+    <Point><coordinates>34.842190,32.113103</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Shop</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>Yellow</name>
+    <description>מקטע 20 · מכולת · כ-230 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-orange</styleUrl>
+    <Point><coordinates>34.841388,32.110472</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Shop</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>סופרמרקט</name>
+    <description>מקטע 20 · סופרמרקט · כ-700 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-orange</styleUrl>
+    <Point><coordinates>34.818595,32.109287</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Shop</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>ניצת הדובדבן</name>
+    <description>מקטע 20 · סופרמרקט · כ-760 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-orange</styleUrl>
+    <Point><coordinates>34.797435,32.107041</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Shop</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>פז</name>
+    <description>מקטע 20 · תחנת דלק · כ-680 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-orange</styleUrl>
+    <Point><coordinates>34.811965,32.104911</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Gas</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>דלק</name>
+    <description>מקטע 20 · תחנת דלק · כ-740 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-orange</styleUrl>
+    <Point><coordinates>34.792582,32.104850</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Gas</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>מכולת</name>
+    <description>מקטע 20 · מכולת · כ-690 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-orange</styleUrl>
+    <Point><coordinates>34.791817,32.104185</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Shop</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>שופרסל דיל</name>
+    <description>מקטע 20 · סניף של שופרסל דיל. — סופרמרקט · שעות: Mo-We 08:00-23:00; Th 08:00-00:00; Fr 07 · כ-280 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-orange</styleUrl>
+    <Point><coordinates>34.835951,32.102910</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Shop</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>רמי לוי</name>
+    <description>מקטע 20 · סניף של רשת הסופר מרקטים רמי לוי שיווק השקמה. — סופרמרקט · שעות: Mo, Tu, Su 08:00-22:00; We, Th 07:30-23: · כ-500 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-orange</styleUrl>
+    <Point><coordinates>34.830848,32.101521</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Shop</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>ויקטורי</name>
+    <description>מקטע 20 · סופרמרקט · שעות: Su-Th 07:00-21:00; Fr 7:00-14:00 · כ-320 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-orange</styleUrl>
+    <Point><coordinates>34.826628,32.101210</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Shop</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>שופרסל אקספרס</name>
+    <description>מקטע 20 · סופרמרקט · שעות: Su-Th 07:30-21:00; Fr 07:30-14:00 · כ-460 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-orange</styleUrl>
+    <Point><coordinates>34.783365,32.101043</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Shop</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>הייטק מרקט</name>
+    <description>מקטע 20 · מכולת · כ-650 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-orange</styleUrl>
+    <Point><coordinates>34.850823,32.100812</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Shop</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>שופרסל אקספרס</name>
+    <description>מקטע 20 · סופרמרקט · שעות: Su-Th 06:45-21:00; Fr 6:30-16:00 · כ-370 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-orange</styleUrl>
+    <Point><coordinates>34.787817,32.100442</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Shop</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>דור אלון</name>
+    <description>מקטע 20 · תחנת דלק · כ-520 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-orange</styleUrl>
+    <Point><coordinates>34.828479,32.100323</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Gas</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>מכולת</name>
+    <description>מקטע 20 · מכולת · כ-620 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-orange</styleUrl>
+    <Point><coordinates>34.833842,32.099989</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Shop</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>אושר עד</name>
+    <description>מקטע 20 · סופרמרקט · כ-720 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-orange</styleUrl>
+    <Point><coordinates>34.830052,32.098937</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Shop</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>פז</name>
+    <description>מקטע 20 · תחנת דלק · כ-150 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-orange</styleUrl>
+    <Point><coordinates>34.794264,32.096721</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Gas</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>תחנת דלק</name>
+    <description>מקטע 20 · תחנת דלק · כ-530 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-orange</styleUrl>
+    <Point><coordinates>34.826464,32.096140</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Gas</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>שוק העיר</name>
+    <description>מקטע 20 · סופרמרקט · כ-270 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-orange</styleUrl>
+    <Point><coordinates>34.822935,32.095913</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Shop</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>הצרכניה</name>
+    <description>מקטע 20 · מכולת · כ-230 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-orange</styleUrl>
+    <Point><coordinates>34.776084,32.095683</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Shop</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>MARKET 2 GO</name>
+    <description>מקטע 20 · סופרמרקט · שעות: Su-Th 10:00-16:00; Fr 09:00-13:00 · כ-210 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-orange</styleUrl>
+    <Point><coordinates>34.821952,32.095626</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Shop</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>דלק</name>
+    <description>מקטע 20 · תחנת דלק · כ-450 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-orange</styleUrl>
+    <Point><coordinates>34.824998,32.095624</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Gas</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>סופר באבא</name>
+    <description>מקטע 20 · סופרמרקט · כ-160 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-orange</styleUrl>
+    <Point><coordinates>34.778486,32.095146</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Shop</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>פז</name>
+    <description>מקטע 20 · תחנת דלק · כ-350 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-orange</styleUrl>
+    <Point><coordinates>34.774990,32.095122</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Gas</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>דרגסטור</name>
+    <description>מקטע 20 · מכולת · כ-240 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-orange</styleUrl>
+    <Point><coordinates>34.783371,32.094679</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Shop</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>טיפ טוב</name>
+    <description>מקטע 20 · סופרמרקט · שעות: Su-Th 07:00-20:30; Fr 07:00-14:00 · כ-540 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-orange</styleUrl>
+    <Point><coordinates>34.798408,32.094277</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Shop</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>טיב טעם</name>
+    <description>מקטע 20 · סופרמרקט · כ-390 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-orange</styleUrl>
+    <Point><coordinates>34.791834,32.094022</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Shop</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>פינת המזל</name>
+    <description>מקטע 20 · מכולת · כ-450 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-orange</styleUrl>
+    <Point><coordinates>34.823541,32.093912</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Shop</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>מכולת השיכון</name>
+    <description>מקטע 20 · מכולת · כ-280 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-orange</styleUrl>
+    <Point><coordinates>34.813392,32.093699</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Shop</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>סופר יעקובי</name>
+    <description>מקטע 20 · סופרמרקט · כ-310 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-orange</styleUrl>
+    <Point><coordinates>34.819029,32.093663</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Shop</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>סיטי מרקט</name>
+    <description>מקטע 20 · סופרמרקט · שעות: 24/7 · כ-410 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-orange</styleUrl>
+    <Point><coordinates>34.817293,32.093213</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Shop</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>מכולת אמנון</name>
+    <description>מקטע 20 · מכולת · כ-480 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-orange</styleUrl>
+    <Point><coordinates>34.815880,32.092471</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Shop</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>סופרמרקט</name>
+    <description>מקטע 20 · סופרמרקט · כ-460 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-orange</styleUrl>
+    <Point><coordinates>34.809412,32.092425</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Shop</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>AM:PM</name>
+    <description>מקטע 20 · סופרמרקט · שעות: 24/7 · כ-610 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-orange</styleUrl>
+    <Point><coordinates>34.774445,32.092345</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Shop</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>מכולת</name>
+    <description>מקטע 20 · מכולת · כ-520 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-orange</styleUrl>
+    <Point><coordinates>34.818303,32.091788</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Shop</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>שופרסל שלי</name>
+    <description>מקטע 20 · סופרמרקט · כ-580 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-orange</styleUrl>
+    <Point><coordinates>34.782631,32.091427</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Shop</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>דור אלון</name>
+    <description>מקטע 20 · תחנת דלק · כ-700 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-orange</styleUrl>
+    <Point><coordinates>34.824154,32.091355</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Gas</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>Beck's Market</name>
+    <description>מקטע 20 · סופרמרקט · כ-610 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-orange</styleUrl>
+    <Point><coordinates>34.818466,32.090972</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Shop</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>הקולה מבגדד</name>
+    <description>מקטע 20 · מכולת · כ-670 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-orange</styleUrl>
+    <Point><coordinates>34.822166,32.090812</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Shop</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>טיב טעם</name>
+    <description>מקטע 20 · סופרמרקט · כ-660 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-orange</styleUrl>
+    <Point><coordinates>34.783052,32.090769</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Shop</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>מגה בעיר</name>
+    <description>מקטע 20 · סופרמרקט · כ-700 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-orange</styleUrl>
+    <Point><coordinates>34.789028,32.090748</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Shop</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>מחסני השוק</name>
+    <description>מקטע 20 · סופרמרקט · כ-690 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-orange</styleUrl>
+    <Point><coordinates>34.821340,32.090340</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Shop</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>שופרסל אקספרס</name>
+    <description>מקטע 20 · סופרמרקט · שעות: Mo-Th,Su 06:30-21:00; Fr 06:30-15:00 · כ-770 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-orange</styleUrl>
+    <Point><coordinates>34.816238,32.089714</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Shop</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>מרקט אקספרס</name>
+    <description>מקטע 20 · מכולת · כ-770 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-orange</styleUrl>
+    <Point><coordinates>34.818772,32.089478</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Shop</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>בקס מרקט</name>
+    <description>מקטע 20 · סופרמרקט · כ-790 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-orange</styleUrl>
+    <Point><coordinates>34.809508,32.089370</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Shop</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>יד יצחק</name>
+    <description>מקטע 21 · סופרמרקט · כ-460 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-orange</styleUrl>
+    <Point><coordinates>34.938839,32.106207</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Shop</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>שוק קט</name>
+    <description>מקטע 21 · חנות כללית · כ-530 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-orange</styleUrl>
+    <Point><coordinates>34.924342,32.076737</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Shop</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>צרכניית ברקת</name>
+    <description>מקטע 21 · מכולת · כ-540 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-orange</styleUrl>
+    <Point><coordinates>34.944496,32.017652</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Shop</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>פז</name>
+    <description>מקטע 21 · תחנת דלק · כ-760 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-orange</styleUrl>
+    <Point><coordinates>34.961067,32.006401</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Gas</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>סופר שוהם</name>
+    <description>מקטע 21 · סופרמרקט · כ-30 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-orange</styleUrl>
+    <Point><coordinates>34.951360,32.006124</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Shop</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>ויקטורי</name>
+    <description>מקטע 21 · סופרמרקט · שעות: Mo, We, Su 07:30-21:00; Tu, Th 07:30-22: · כ-420 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-orange</styleUrl>
+    <Point><coordinates>34.946574,32.005439</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Shop</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>שופרסל שלי</name>
+    <description>מקטע 21 · סופרמרקט · כ-410 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-orange</styleUrl>
+    <Point><coordinates>34.947183,31.999103</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Shop</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>שופרסל שלי</name>
+    <description>מקטע 21 · סופרמרקט · כ-670 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-orange</styleUrl>
+    <Point><coordinates>34.945804,31.993906</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Shop</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>יוחננוף</name>
+    <description>מקטע 22 · סופרמרקט · כ-510 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-orange</styleUrl>
+    <Point><coordinates>34.961160,31.890552</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Shop</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>טיב טעם</name>
+    <description>מקטע 22 · סופרמרקט · שעות: Mo-Su 09:00-21:00 · כ-790 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-orange</styleUrl>
+    <Point><coordinates>34.964458,31.890390</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Shop</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>פז</name>
+    <description>מקטע 22 · מכולת · כ-390 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-orange</styleUrl>
+    <Point><coordinates>34.960037,31.889365</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Shop</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>דור אלון</name>
+    <description>מקטע 23 · תחנת דלק · כ-140 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-orange</styleUrl>
+    <Point><coordinates>34.977187,31.836818</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Gas</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>פז</name>
+    <description>מקטע 23 · תחנת דלק · כ-530 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-orange</styleUrl>
+    <Point><coordinates>35.024180,31.815497</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Gas</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>פז</name>
+    <description>מקטע 23 · תחנת דלק · כ-150 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-orange</styleUrl>
+    <Point><coordinates>35.017862,31.808130</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Gas</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>מכולת</name>
+    <description>מקטע 23 · מכולת · כ-420 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-orange</styleUrl>
+    <Point><coordinates>35.090320,31.787096</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Shop</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>מזנון קפצובה</name>
+    <description>מקטע 24 · מכולת · כ-150 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-orange</styleUrl>
+    <Point><coordinates>35.114995,31.785672</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Shop</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>תחנת דלק פז קיבוץ פלמ"ח צובה</name>
+    <description>מקטע 24 · תחנת דלק · שעות: 24/7 · כ-10 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-orange</styleUrl>
+    <Point><coordinates>35.117209,31.784217</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Gas</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>זול ובגדול</name>
+    <description>מקטע 24 · סופרמרקט · כ-610 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-orange</styleUrl>
+    <Point><coordinates>35.174520,31.763443</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Shop</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>סופר עדן</name>
+    <description>מקטע 24 · מכולת · כ-110 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-orange</styleUrl>
+    <Point><coordinates>35.163813,31.757124</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Shop</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>מחסני השוק</name>
+    <description>מקטע 24 · סופרמרקט · כ-260 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-orange</styleUrl>
+    <Point><coordinates>35.166807,31.756805</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Shop</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>תחנת דלק</name>
+    <description>מקטע 24 · תחנת דלק · כ-100 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-orange</styleUrl>
+    <Point><coordinates>35.160541,31.756361</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Gas</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>סופרמרקט</name>
+    <description>מקטע 24 · סופרמרקט · כ-110 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-orange</styleUrl>
+    <Point><coordinates>35.160534,31.754760</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Shop</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>סופרמרקט</name>
+    <description>מקטע 24 · סופרמרקט · כ-490 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-orange</styleUrl>
+    <Point><coordinates>35.168665,31.754538</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Shop</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>מכולת</name>
+    <description>מקטע 24 · מכולת · כ-730 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-orange</styleUrl>
+    <Point><coordinates>35.171470,31.754231</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Shop</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>סופרמרקט</name>
+    <description>מקטע 24 · סופרמרקט · כ-680 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-orange</styleUrl>
+    <Point><coordinates>35.170600,31.753868</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Shop</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>מכולת</name>
+    <description>מקטע 24 · מכולת · כ-660 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-orange</styleUrl>
+    <Point><coordinates>35.141975,31.729345</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Shop</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>מכולת</name>
+    <description>מקטע 24 · מכולת · כ-740 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-orange</styleUrl>
+    <Point><coordinates>35.141226,31.728569</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Shop</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>תחנת מידע בר בהר</name>
+    <description>מקטע 25 · תחנת שירות מצוינת מעל נחל שורק וקטלב – מים קרים, קפה, שירותים ותצפית.</description>
+    <styleUrl>#placemark-orange</styleUrl>
+    <Point><coordinates>35.063000,31.728500</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Shop</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>סופרמרקט</name>
+    <description>מקטע 25 · סופרמרקט · כ-420 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-orange</styleUrl>
+    <Point><coordinates>35.060501,31.716592</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Shop</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>מכולת</name>
+    <description>מקטע 25 · מכולת · כ-690 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-orange</styleUrl>
+    <Point><coordinates>35.062498,31.714800</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Shop</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>פז</name>
+    <description>מקטע 26 · מכולת · כ-480 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-orange</styleUrl>
+    <Point><coordinates>34.947248,31.686155</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Shop</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>פלוסמרקט</name>
+    <description>מקטע 26 · סופרמרקט · כ-470 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-orange</styleUrl>
+    <Point><coordinates>34.935359,31.676141</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Shop</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>כל-בו</name>
+    <description>מקטע 27 · מכולת · כ-650 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-orange</styleUrl>
+    <Point><coordinates>34.894898,31.613145</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Shop</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>דלק</name>
+    <description>מקטע 27 · תחנת דלק · כ-20 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-orange</styleUrl>
+    <Point><coordinates>34.892170,31.607268</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Gas</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>פז</name>
+    <description>מקטע 28 · תחנת דלק · שעות: 24/7 · כ-230 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-orange</styleUrl>
+    <Point><coordinates>34.774955,31.468027</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Gas</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>דור אלון</name>
+    <description>מקטע 28 · תחנת דלק · כ-690 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-orange</styleUrl>
+    <Point><coordinates>34.786173,31.422113</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Gas</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>מכולת</name>
+    <description>מקטע 32 · מכולת · כ-760 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-orange</styleUrl>
+    <Point><coordinates>35.213012,31.268033</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Shop</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>סונול</name>
+    <description>מקטע 32 · תחנת דלק · כ-380 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-orange</styleUrl>
+    <Point><coordinates>35.207545,31.260282</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Gas</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>שופרסל דיל</name>
+    <description>מקטע 32 · סופרמרקט · כ-460 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-orange</styleUrl>
+    <Point><coordinates>35.208810,31.260041</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Shop</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>מכולת</name>
+    <description>מקטע 32 · מכולת · כ-770 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-orange</styleUrl>
+    <Point><coordinates>35.210699,31.257663</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Shop</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>סופרמרקט N-בוקק</name>
+    <description>מקטע 35 · סופרמרקט · כ-240 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-orange</styleUrl>
+    <Point><coordinates>35.359160,31.203455</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Shop</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>minimarket</name>
+    <description>מקטע 35 · סופרמרקט · כ-70 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-orange</styleUrl>
+    <Point><coordinates>35.363378,31.201223</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Shop</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>mix market</name>
+    <description>מקטע 35 · סופרמרקט · כ-50 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-orange</styleUrl>
+    <Point><coordinates>35.363381,31.198312</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Shop</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>דלק</name>
+    <description>מקטע 35 · תחנת דלק נווה זוהר — תחנת דלק · כ-420 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-orange</styleUrl>
+    <Point><coordinates>35.369966,31.148076</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Gas</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>מדרשת בן גוריון (שדה בוקר)</name>
+    <description>מקטע 41 · נקודת הצטיידות מרכזית במדבר: מכולת, מים, מלאכי שביל וקבר בן גוריון הצופה לנחל צין.</description>
+    <styleUrl>#placemark-orange</styleUrl>
+    <Point><coordinates>34.783500,30.851500</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Shop</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>סונול</name>
+    <description>מקטע 43 · תחנת דלק · כ-780 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-orange</styleUrl>
+    <Point><coordinates>34.801561,30.621867</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Gas</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>תחנת דלק</name>
+    <description>מקטע 43 · תחנת דלק · כ-690 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-orange</styleUrl>
+    <Point><coordinates>34.802801,30.621850</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Gas</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>Yellow</name>
+    <description>מקטע 43 · מכולת · כ-200 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-orange</styleUrl>
+    <Point><coordinates>34.803153,30.613415</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Shop</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>שופרסל שלי</name>
+    <description>מקטע 43 · סופרמרקט · כ-250 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-orange</styleUrl>
+    <Point><coordinates>34.802278,30.612741</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Shop</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>דלק</name>
+    <description>מקטע 43 · תחנת דלק · כ-20 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-orange</styleUrl>
+    <Point><coordinates>34.804849,30.612419</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Gas</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>מרכז המבקרים מצפה רמון</name>
+    <description>מקטע 43 · תחנת הצטיידות עיקרית במרכז הנגב לפני הכניסה למכתש רמון ולנגב הדרומי.</description>
+    <styleUrl>#placemark-orange</styleUrl>
+    <Point><coordinates>34.801500,30.608500</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Shop</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>מושב ספיר / צופר (הצטיידות)</name>
+    <description>מקטע 46 · נקודת מילוי מים ואוכל בערבה (סטייה קצרה מזרחה מהשביל).</description>
+    <styleUrl>#placemark-orange</styleUrl>
+    <Point><coordinates>35.182000,30.561000</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Shop</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>חאן שחרות</name>
+    <description>מקטע 50 · יישוב אקולוגי וחאן מדברי מעל בקעת עובדה – מים, אוכל ולינה מוסדרת.</description>
+    <styleUrl>#placemark-orange</styleUrl>
+    <Point><coordinates>34.972500,29.932500</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Shop</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>פארק תמנע (האגם ועמודי שלמה)</name>
+    <description>מקטע 53 · נופי אבן חול אדומה, מכרות נחושת עתיקים, ברזי מים וחניון לילה מסודר.</description>
+    <styleUrl>#placemark-orange</styleUrl>
+    <Point><coordinates>34.989500,29.786500</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Shop</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>באר אורה</name>
+    <description>מקטע 54 · תחנת מילוי מים והצטיידות בכניסה להרי אילת.</description>
+    <styleUrl>#placemark-orange</styleUrl>
+    <Point><coordinates>34.985000,29.711500</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Shop</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>סונול</name>
+    <description>מקטע 56 · תחנת דלק · כ-540 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-orange</styleUrl>
+    <Point><coordinates>34.924646,29.514748</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Gas</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>סופר מרקט</name>
+    <description>מקטע 56 · מכולת · כ-20 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-orange</styleUrl>
+    <Point><coordinates>34.922201,29.510250</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Shop</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+</Document>
+</kml>

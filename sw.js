@@ -1,4 +1,4 @@
-const APP_CACHE = 'shvil-app-v8';
+const APP_CACHE = 'shvil-app-v9';
 const TILES_CACHE = 'shvil-tiles-v3';
 
 const CORE_ASSETS = [
@@ -6,7 +6,13 @@ const CORE_ASSETS = [
   './index.html',
   './app_data.js',
   './trail_data.js',
-  './gpx/shvilon-all.kml',
+  './gpx/shvilon-trail.kml',
+  './gpx/shvilon-water.kml',
+  './gpx/shvilon-springs.kml',
+  './gpx/shvilon-camps.kml',
+  './gpx/shvilon-supply.kml',
+  './gpx/shvilon-views.kml',
+  './gpx/shvilon-sites.kml',
   './maps_manifest.json',
   './pois.json',
   './manifest.webmanifest',

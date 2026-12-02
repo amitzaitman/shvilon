@@ -1,0 +1,2536 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+<Document>
+  <name>שבילון · מי שתייה</name>
+  <description>280 נקודות לאורך שביל ישראל. נתונים: © תורמי OpenStreetMap (ODbL). לא נבדק בשטח.</description>
+  <visibility>1</visibility>
+  <Style id="placemark-blue">
+    <IconStyle>
+      <color>FFCC6600</color>
+      <Icon>
+        <href>https://omaps.app/placemarks/placemark-blue.png</href>
+      </Icon>
+    </IconStyle>
+  </Style>
+  <Placemark>
+    <name>מי שתייה</name>
+    <description>מקטע 1 · מי שתייה · כ-210 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-blue</styleUrl>
+    <Point><coordinates>35.742368,33.262722</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Water</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>מי שתייה</name>
+    <description>מקטע 1 · מי שתייה · כ-230 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-blue</styleUrl>
+    <Point><coordinates>35.692673,33.247382</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Water</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>מי שתייה</name>
+    <description>מקטע 2 · מי שתייה · כ-160 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-blue</styleUrl>
+    <Point><coordinates>35.681985,33.237355</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Water</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>מי שתייה</name>
+    <description>מקטע 2 · מי שתייה · כ-90 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-blue</styleUrl>
+    <Point><coordinates>35.575322,33.221549</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Water</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>עין רועים</name>
+    <description>מקטע 2 · מעיין שכבה קטן על מדרון הרי נפתלי דרומית לקריית שמונה, עם בריכה צנועה ותצפית לעמק החולה.</description>
+    <styleUrl>#placemark-blue</styleUrl>
+    <Point><coordinates>35.565500,33.219500</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Water</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>מי שתייה</name>
+    <description>מקטע 2 · מי שתייה · כ-0 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-blue</styleUrl>
+    <Point><coordinates>35.598850,33.193835</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Water</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>מי שתייה</name>
+    <description>מקטע 2 · מי שתייה · כ-0 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-blue</styleUrl>
+    <Point><coordinates>35.621978,33.192389</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Water</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>מי שתייה</name>
+    <description>מקטע 3 · מי שתייה · כ-0 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-blue</styleUrl>
+    <Point><coordinates>35.555421,33.141315</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Water</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>מי שתייה</name>
+    <description>מקטע 3 · מי שתייה · כ-20 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-blue</styleUrl>
+    <Point><coordinates>35.558683,33.141281</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Water</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>מי שתייה</name>
+    <description>מקטע 3 · מי שתייה · כ-0 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-blue</styleUrl>
+    <Point><coordinates>35.556750,33.114546</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Water</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>מי שתייה</name>
+    <description>מקטע 4 · מי שתייה · כ-10 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-blue</styleUrl>
+    <Point><coordinates>35.550618,33.087408</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Water</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>מי שתייה</name>
+    <description>מקטע 4 · מי שתייה · כ-30 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-blue</styleUrl>
+    <Point><coordinates>35.523618,33.066635</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Water</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>מי שתייה</name>
+    <description>מקטע 5 · מי שתייה · כ-20 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-blue</styleUrl>
+    <Point><coordinates>35.437809,33.043911</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Water</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>מי שתייה</name>
+    <description>מקטע 6 · מי שתייה · כ-0 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-blue</styleUrl>
+    <Point><coordinates>35.393604,33.009077</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Water</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>מי שתייה</name>
+    <description>מקטע 6 · מי שתייה · כ-0 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-blue</styleUrl>
+    <Point><coordinates>35.414350,32.993530</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Water</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>עין זבד (הר מירון)</name>
+    <description>מקטע 6 · מעיין שכבה עתיק ביער האלונים של הר מירון, סמוך לחרבת שמע וכיסא אליהו.</description>
+    <styleUrl>#placemark-blue</styleUrl>
+    <Point><coordinates>35.424000,32.987500</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Water</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>מי שתייה</name>
+    <description>מקטע 6 · מי שתייה · כ-10 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-blue</styleUrl>
+    <Point><coordinates>35.442061,32.979093</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Water</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>בריכות שכווי (נחל עמוד)</name>
+    <description>מקטע 6 · מפגש נחל עמוד ונחל מירון – בריכות מים צלולות ומוצלות בלב השמורה, תחנת התרעננות קלאסית.</description>
+    <styleUrl>#placemark-blue</styleUrl>
+    <Point><coordinates>35.458500,32.961200</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Water</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>מי שתייה</name>
+    <description>מקטע 7 · מי שתייה · כ-210 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-blue</styleUrl>
+    <Point><coordinates>35.485381,32.912308</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Water</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>עין סתר / נחל עמוד תחתון</name>
+    <description>מקטע 8 · מעיין ופינת צל לקראת היציאה מנחל עמוד לכיוון כביש 90 והכנרת.</description>
+    <styleUrl>#placemark-blue</styleUrl>
+    <Point><coordinates>35.498500,32.893500</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Water</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>עין איוב (עין שבע / טבחה)</name>
+    <description>מקטע 8 · מפלון מים חמימים הזורם ישירות לחוף הכנרת ליד טבחה.</description>
+    <styleUrl>#placemark-blue</styleUrl>
+    <Point><coordinates>35.549800,32.873200</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Water</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>מי שתייה</name>
+    <description>מקטע 8 · מי שתייה · כ-110 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-blue</styleUrl>
+    <Point><coordinates>35.493815,32.826758</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Water</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>מי שתייה</name>
+    <description>מקטע 9 · מי שתייה · כ-10 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-blue</styleUrl>
+    <Point><coordinates>35.507328,32.791164</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Water</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>מי שתייה</name>
+    <description>מקטע 9 · מי שתייה · כ-30 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-blue</styleUrl>
+    <Point><coordinates>35.529631,32.773770</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Water</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>עין פוריה</name>
+    <description>מקטע 9 · בוסתן דקלים ובריכת שכשוך מטופחת מעל הכנרת, מים זורמים כל השנה.</description>
+    <styleUrl>#placemark-blue</styleUrl>
+    <Point><coordinates>35.548000,32.742500</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Water</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>מי שתייה</name>
+    <description>מקטע 9 · קולר וברז בצמוד למיגונית — מי שתייה · כ-30 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-blue</styleUrl>
+    <Point><coordinates>35.567466,32.722373</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Water</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>עין שרונה</name>
+    <description>מקטע 10 · מעיין שקט עם בריכת אבן עתיקה מוקפת צמחייה במעבר בין בקעת יבנאל לתבור.</description>
+    <styleUrl>#placemark-blue</styleUrl>
+    <Point><coordinates>35.465000,32.725500</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Water</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>מי שתייה</name>
+    <description>מקטע 10 · מים מהמעיין שנחפר במקום — מי שתייה · כ-10 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-blue</styleUrl>
+    <Point><coordinates>35.530529,32.685122</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Water</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>מי שתייה</name>
+    <description>מקטע 10 · מי שתייה · כ-0 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-blue</styleUrl>
+    <Point><coordinates>35.530730,32.682211</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Water</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>מי שתייה</name>
+    <description>מקטע 10 · מי שתייה · כ-10 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-blue</styleUrl>
+    <Point><coordinates>35.532252,32.681604</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Water</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>מי שתייה</name>
+    <description>מקטע 11 · מי שתייה · כ-40 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-blue</styleUrl>
+    <Point><coordinates>35.332836,32.731983</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Water</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>מי שתייה</name>
+    <description>מקטע 11 · מי שתייה · כ-10 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-blue</styleUrl>
+    <Point><coordinates>35.384997,32.694157</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Water</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>מי שתייה</name>
+    <description>מקטע 11 · מי שתייה · כ-170 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-blue</styleUrl>
+    <Point><coordinates>35.389613,32.686796</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Water</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>מי שתייה</name>
+    <description>מקטע 12 · מי שתייה · כ-30 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-blue</styleUrl>
+    <Point><coordinates>35.221680,32.763520</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Water</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>מי שתייה</name>
+    <description>מקטע 12 · מי שתייה · כ-20 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-blue</styleUrl>
+    <Point><coordinates>35.275689,32.755986</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Water</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>עין יבקע (מעיין הסוסים)</name>
+    <description>מקטע 13 · בריכת מעיין רחבה וצלולה בנחל ציפורי, פתוחה לרחצה כל השנה עם עצי צל מסביב.</description>
+    <styleUrl>#placemark-blue</styleUrl>
+    <Point><coordinates>35.188500,32.756800</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Water</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>מי שתייה</name>
+    <description>מקטע 13 · מי שתייה · כ-60 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-blue</styleUrl>
+    <Point><coordinates>35.107063,32.743717</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Water</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>מי שתייה</name>
+    <description>מקטע 13 · מי שתייה · כ-10 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-blue</styleUrl>
+    <Point><coordinates>35.072842,32.742846</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Water</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>מי שתייה</name>
+    <description>מקטע 14 · מי שתייה · כ-0 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-blue</styleUrl>
+    <Point><coordinates>35.058646,32.742654</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Water</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>מי שתייה</name>
+    <description>מקטע 14 · מי שתייה · כ-20 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-blue</styleUrl>
+    <Point><coordinates>35.054557,32.737233</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Water</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>עין אלון (נחל אורן)</name>
+    <description>מקטע 14 · בריכת אגירה יפה בלב יערות הכרמל, עם אמת מים קצרה ושולחנות פיקניק בצל אלונים.</description>
+    <styleUrl>#placemark-blue</styleUrl>
+    <Point><coordinates>35.019500,32.718000</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Water</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>מי שתייה</name>
+    <description>מקטע 14 · מי שתייה · כ-20 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-blue</styleUrl>
+    <Point><coordinates>35.012984,32.714727</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Water</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>מי שתייה</name>
+    <description>מקטע 14 · מי שתייה · כ-70 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-blue</styleUrl>
+    <Point><coordinates>34.976521,32.714159</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Water</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>מי שתייה</name>
+    <description>מקטע 14 · מי שתייה · כ-70 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-blue</styleUrl>
+    <Point><coordinates>34.978338,32.713744</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Water</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>מי שתייה</name>
+    <description>מקטע 14 · מי שתייה · כ-10 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-blue</styleUrl>
+    <Point><coordinates>34.977246,32.713644</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Water</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>מי שתייה</name>
+    <description>מקטע 15 · מי שתייה · כ-0 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-blue</styleUrl>
+    <Point><coordinates>34.981471,32.702298</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Water</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>מי שתייה</name>
+    <description>מקטע 15 · מי שתייה · כ-0 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-blue</styleUrl>
+    <Point><coordinates>34.980195,32.701799</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Water</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>מי שתייה</name>
+    <description>מקטע 15 · מי שתייה · כ-20 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-blue</styleUrl>
+    <Point><coordinates>34.965735,32.671113</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Water</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>מי שתייה</name>
+    <description>מקטע 15 · מי שתייה · כ-80 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-blue</styleUrl>
+    <Point><coordinates>34.965947,32.670301</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Water</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>מי שתייה</name>
+    <description>מקטע 15 · מי שתייה · כ-40 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-blue</styleUrl>
+    <Point><coordinates>34.975413,32.651717</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Water</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>מי שתייה</name>
+    <description>מקטע 15 · מי שתייה · כ-40 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-blue</styleUrl>
+    <Point><coordinates>34.971771,32.649226</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Water</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>מי שתייה</name>
+    <description>מקטע 15 · מי שתייה · כ-10 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-blue</styleUrl>
+    <Point><coordinates>34.976075,32.638727</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Water</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>מי שתייה</name>
+    <description>מקטע 16 · מי שתייה · כ-20 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-blue</styleUrl>
+    <Point><coordinates>34.967986,32.568901</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Water</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>מי שתייה</name>
+    <description>מקטע 16 · מי שתייה · כ-220 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-blue</styleUrl>
+    <Point><coordinates>34.949758,32.566273</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Water</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>מי שתייה</name>
+    <description>מקטע 16 · מי שתייה · כ-60 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-blue</styleUrl>
+    <Point><coordinates>34.947362,32.554688</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Water</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>מי שתייה</name>
+    <description>מקטע 16 · מי שתייה · כ-50 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-blue</styleUrl>
+    <Point><coordinates>34.947522,32.553423</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Water</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>מי שתייה</name>
+    <description>מקטע 16 · מי שתייה · כ-60 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-blue</styleUrl>
+    <Point><coordinates>34.945682,32.552699</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Water</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>עין צור (רמת הנדיב)</name>
+    <description>מקטע 16 · מעיין נקבה עתיק מהתקופה הרומית, אמת מים ובריכת שכשוך מוסדרת בשמורת רמת הנדיב.</description>
+    <styleUrl>#placemark-blue</styleUrl>
+    <Point><coordinates>34.946500,32.551500</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Water</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>מי שתייה</name>
+    <description>מקטע 16 · מי שתייה · כ-270 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-blue</styleUrl>
+    <Point><coordinates>34.920648,32.528375</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Water</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>מי שתייה</name>
+    <description>מקטע 17 · מי שתייה · כ-80 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-blue</styleUrl>
+    <Point><coordinates>34.897941,32.514890</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Water</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>מי שתייה</name>
+    <description>מקטע 17 · מי שתייה · כ-290 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-blue</styleUrl>
+    <Point><coordinates>34.899615,32.510030</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Water</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>מי שתייה</name>
+    <description>מקטע 17 · מי שתייה · כ-20 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-blue</styleUrl>
+    <Point><coordinates>34.892586,32.504800</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Water</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>מי שתייה</name>
+    <description>מקטע 17 · מי שתייה · כ-10 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-blue</styleUrl>
+    <Point><coordinates>34.893509,32.502520</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Water</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>מי שתייה</name>
+    <description>מקטע 17 · מי שתייה · כ-110 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-blue</styleUrl>
+    <Point><coordinates>34.892039,32.500622</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Water</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>מי שתייה</name>
+    <description>מקטע 17 · מי שתייה · כ-190 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-blue</styleUrl>
+    <Point><coordinates>34.890981,32.499915</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Water</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>מי שתייה</name>
+    <description>מקטע 17 · מי שתייה · כ-100 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-blue</styleUrl>
+    <Point><coordinates>34.891164,32.496982</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Water</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>מי שתייה</name>
+    <description>מקטע 17 · מי שתייה · כ-190 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-blue</styleUrl>
+    <Point><coordinates>34.890331,32.496489</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Water</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>מי שתייה</name>
+    <description>מקטע 17 · מי שתייה · כ-110 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-blue</styleUrl>
+    <Point><coordinates>34.901138,32.491656</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Water</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>מי שתייה</name>
+    <description>מקטע 17 · מי שתייה · כ-0 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-blue</styleUrl>
+    <Point><coordinates>34.888006,32.463895</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Water</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>מי שתייה</name>
+    <description>מקטע 17 · מי שתייה · כ-70 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-blue</styleUrl>
+    <Point><coordinates>34.888756,32.463581</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Water</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>מי שתייה</name>
+    <description>מקטע 17 · מי שתייה · כ-0 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-blue</styleUrl>
+    <Point><coordinates>34.885298,32.453770</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Water</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>מי שתייה</name>
+    <description>מקטע 17 · מי שתייה · כ-100 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-blue</styleUrl>
+    <Point><coordinates>34.879456,32.393258</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Water</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>מי שתייה</name>
+    <description>מקטע 17 · מי שתייה · כ-40 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-blue</styleUrl>
+    <Point><coordinates>34.879031,32.392468</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Water</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>מי שתייה</name>
+    <description>מקטע 17 · מי שתייה · כ-10 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-blue</styleUrl>
+    <Point><coordinates>34.875490,32.389307</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Water</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>מי שתייה</name>
+    <description>מקטע 17 · מי שתייה · כ-50 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-blue</styleUrl>
+    <Point><coordinates>34.891517,32.386373</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Water</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>מי שתייה</name>
+    <description>מקטע 18 · מי שתייה · כ-70 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-blue</styleUrl>
+    <Point><coordinates>34.864544,32.388169</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Water</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>מי שתייה</name>
+    <description>מקטע 18 · מי שתייה · כ-10 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-blue</styleUrl>
+    <Point><coordinates>34.852760,32.341257</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Water</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>מי שתייה</name>
+    <description>מקטע 18 · מי שתייה · כ-10 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-blue</styleUrl>
+    <Point><coordinates>34.850084,32.331516</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Water</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>מי שתייה</name>
+    <description>מקטע 18 · מי שתייה · כ-100 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-blue</styleUrl>
+    <Point><coordinates>34.851035,32.330288</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Water</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>מי שתייה</name>
+    <description>מקטע 18 · מי שתייה · כ-0 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-blue</styleUrl>
+    <Point><coordinates>34.846594,32.319029</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Water</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>מי שתייה</name>
+    <description>מקטע 18 · מי שתייה · כ-10 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-blue</styleUrl>
+    <Point><coordinates>34.846441,32.317364</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Water</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>מי שתייה</name>
+    <description>מקטע 18 · מי שתייה · כ-0 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-blue</styleUrl>
+    <Point><coordinates>34.845756,32.315373</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Water</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>מי שתייה</name>
+    <description>מקטע 18 · מי שתייה · כ-20 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-blue</styleUrl>
+    <Point><coordinates>34.845633,32.314260</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Water</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>מי שתייה</name>
+    <description>מקטע 18 · מי שתייה · כ-10 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-blue</styleUrl>
+    <Point><coordinates>34.843953,32.307871</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Water</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>מי שתייה</name>
+    <description>מקטע 18 · מי שתייה · כ-10 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-blue</styleUrl>
+    <Point><coordinates>34.843595,32.307007</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Water</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>מי שתייה</name>
+    <description>מקטע 18 · מי שתייה · כ-10 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-blue</styleUrl>
+    <Point><coordinates>34.843292,32.306109</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Water</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>מי שתייה</name>
+    <description>מקטע 18 · מי שתייה · כ-90 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-blue</styleUrl>
+    <Point><coordinates>34.844220,32.290619</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Water</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>מי שתייה</name>
+    <description>מקטע 18 · מי שתייה · כ-30 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-blue</styleUrl>
+    <Point><coordinates>34.843379,32.289665</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Water</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>מי שתייה</name>
+    <description>מקטע 18 · מי שתייה · כ-0 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-blue</styleUrl>
+    <Point><coordinates>34.842694,32.287389</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Water</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>מי שתייה</name>
+    <description>מקטע 18 · מי שתייה · כ-30 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-blue</styleUrl>
+    <Point><coordinates>34.836667,32.248267</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Water</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>מי שתייה</name>
+    <description>מקטע 19 · מי שתייה · כ-110 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-blue</styleUrl>
+    <Point><coordinates>34.823936,32.236522</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Water</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>מי שתייה</name>
+    <description>מקטע 19 · מי שתייה · כ-220 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-blue</styleUrl>
+    <Point><coordinates>34.823248,32.231246</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Water</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>מי שתייה</name>
+    <description>מקטע 19 · מי שתייה · כ-300 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-blue</styleUrl>
+    <Point><coordinates>34.807017,32.193279</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Water</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>מי שתייה</name>
+    <description>מקטע 19 · מי שתייה · כ-70 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-blue</styleUrl>
+    <Point><coordinates>34.807950,32.191247</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Water</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>מי שתייה</name>
+    <description>מקטע 19 · מי שתייה · כ-80 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-blue</styleUrl>
+    <Point><coordinates>34.810579,32.190858</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Water</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>מי שתייה</name>
+    <description>מקטע 19 · מי שתייה · כ-20 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-blue</styleUrl>
+    <Point><coordinates>34.804535,32.187645</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Water</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>מי שתייה</name>
+    <description>מקטע 19 · מי שתייה · כ-0 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-blue</styleUrl>
+    <Point><coordinates>34.802382,32.180307</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Water</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>מי שתייה</name>
+    <description>מקטע 19 · מי שתייה · כ-30 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-blue</styleUrl>
+    <Point><coordinates>34.799663,32.170055</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Water</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>מי שתייה</name>
+    <description>מקטע 19 · מי שתייה · כ-30 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-blue</styleUrl>
+    <Point><coordinates>34.797542,32.164772</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Water</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>מי שתייה</name>
+    <description>מקטע 19 · מי שתייה · כ-10 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-blue</styleUrl>
+    <Point><coordinates>34.795467,32.163780</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Water</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>מי שתייה</name>
+    <description>מקטע 19 · מי שתייה · כ-0 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-blue</styleUrl>
+    <Point><coordinates>34.795623,32.157957</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Water</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>מי שתייה</name>
+    <description>מקטע 19 · מי שתייה · כ-0 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-blue</styleUrl>
+    <Point><coordinates>34.791593,32.143804</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Water</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>מי שתייה</name>
+    <description>מקטע 19 · מי שתייה · כ-10 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-blue</styleUrl>
+    <Point><coordinates>34.790489,32.140158</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Water</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>מי שתייה</name>
+    <description>מקטע 19 · מי שתייה · כ-0 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-blue</styleUrl>
+    <Point><coordinates>34.789723,32.139316</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Water</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>מי שתייה</name>
+    <description>מקטע 19 · מי שתייה · כ-0 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-blue</styleUrl>
+    <Point><coordinates>34.788944,32.136258</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Water</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>מי שתייה</name>
+    <description>מקטע 19 · מי שתייה · כ-0 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-blue</styleUrl>
+    <Point><coordinates>34.788489,32.133839</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Water</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>מי שתייה</name>
+    <description>מקטע 19 · מי שתייה · כ-20 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-blue</styleUrl>
+    <Point><coordinates>34.788038,32.131357</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Water</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>מי שתייה</name>
+    <description>מקטע 19 · מי שתייה · כ-0 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-blue</styleUrl>
+    <Point><coordinates>34.787075,32.130611</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Water</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>מי שתייה</name>
+    <description>מקטע 19 · מי שתייה · כ-0 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-blue</styleUrl>
+    <Point><coordinates>34.786904,32.127631</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Water</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>מי שתייה</name>
+    <description>מקטע 19 · מי שתייה · כ-0 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-blue</styleUrl>
+    <Point><coordinates>34.785411,32.126099</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Water</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>מי שתייה</name>
+    <description>מקטע 19 · מי שתייה · כ-70 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-blue</styleUrl>
+    <Point><coordinates>34.785464,32.124909</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Water</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>מי שתייה</name>
+    <description>מקטע 19 · מי שתייה · כ-0 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-blue</styleUrl>
+    <Point><coordinates>34.783205,32.121850</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Water</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>מי שתייה</name>
+    <description>מקטע 19 · מי שתייה · כ-10 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-blue</styleUrl>
+    <Point><coordinates>34.782308,32.119607</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Water</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>מי שתייה</name>
+    <description>מקטע 19 · מי שתייה · כ-20 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-blue</styleUrl>
+    <Point><coordinates>34.781371,32.116454</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Water</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>מי שתייה</name>
+    <description>מקטע 19 · מי שתייה · כ-0 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-blue</styleUrl>
+    <Point><coordinates>34.780257,32.114005</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Water</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>מי שתייה</name>
+    <description>מקטע 19 · מי שתייה · כ-10 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-blue</styleUrl>
+    <Point><coordinates>34.777095,32.107886</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Water</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>מי שתייה</name>
+    <description>מקטע 19 · מי שתייה · כ-10 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-blue</styleUrl>
+    <Point><coordinates>34.776771,32.104096</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Water</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>מי שתייה</name>
+    <description>מקטע 19 · מי שתייה · כ-10 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-blue</styleUrl>
+    <Point><coordinates>34.777380,32.103316</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Water</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>מי שתייה</name>
+    <description>מקטע 19 · מי שתייה · כ-20 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-blue</styleUrl>
+    <Point><coordinates>34.777686,32.102627</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Water</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>מי שתייה</name>
+    <description>מקטע 19 · מי שתייה · כ-160 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-blue</styleUrl>
+    <Point><coordinates>34.774795,32.101068</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Water</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>מי שתייה</name>
+    <description>מקטע 19 · מי שתייה · כ-80 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-blue</styleUrl>
+    <Point><coordinates>34.778391,32.100394</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Water</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>מי שתייה</name>
+    <description>מקטע 19 · מי שתייה · כ-120 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-blue</styleUrl>
+    <Point><coordinates>34.776016,32.100264</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Water</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>מי שתייה</name>
+    <description>מקטע 19 · מי שתייה · כ-210 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-blue</styleUrl>
+    <Point><coordinates>34.774910,32.100159</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Water</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>מי שתייה</name>
+    <description>מקטע 19 · מי שתייה · כ-290 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-blue</styleUrl>
+    <Point><coordinates>34.773970,32.100077</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Water</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>מי שתייה</name>
+    <description>מקטע 19 · מי שתייה · כ-20 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-blue</styleUrl>
+    <Point><coordinates>34.777104,32.099408</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Water</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>מי שתייה</name>
+    <description>מקטע 19 · מי שתייה · כ-240 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-blue</styleUrl>
+    <Point><coordinates>34.774743,32.099320</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Water</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>מי שתייה</name>
+    <description>מקטע 19 · מי שתייה · כ-0 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-blue</styleUrl>
+    <Point><coordinates>34.777734,32.098213</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Water</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>מי שתייה</name>
+    <description>מקטע 20 · מי שתייה · כ-10 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-blue</styleUrl>
+    <Point><coordinates>34.911351,32.114794</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Water</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>מי שתייה</name>
+    <description>מקטע 20 · מי שתייה · כ-10 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-blue</styleUrl>
+    <Point><coordinates>34.915278,32.113507</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Water</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>מי שתייה</name>
+    <description>מקטע 20 · מי שתייה · כ-30 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-blue</styleUrl>
+    <Point><coordinates>34.916912,32.112844</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Water</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>מי שתייה</name>
+    <description>מקטע 20 · מי שתייה · כ-130 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-blue</styleUrl>
+    <Point><coordinates>34.916066,32.111826</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Water</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>מי שתייה</name>
+    <description>מקטע 20 · מי שתייה · כ-40 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-blue</styleUrl>
+    <Point><coordinates>34.917462,32.111331</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Water</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>מי שתייה</name>
+    <description>מקטע 20 · מי שתייה · כ-110 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-blue</styleUrl>
+    <Point><coordinates>34.913327,32.110800</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Water</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>מי שתייה</name>
+    <description>מקטע 20 · מי שתייה · כ-160 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-blue</styleUrl>
+    <Point><coordinates>34.929200,32.108665</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Water</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>מי שתייה</name>
+    <description>מקטע 20 · מי שתייה · כ-10 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-blue</styleUrl>
+    <Point><coordinates>34.843821,32.108589</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Water</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>מי שתייה</name>
+    <description>מקטע 20 · מי שתייה · כ-10 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-blue</styleUrl>
+    <Point><coordinates>34.841134,32.107414</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Water</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>מי שתייה</name>
+    <description>מקטע 20 · מי שתייה · כ-0 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-blue</styleUrl>
+    <Point><coordinates>34.928961,32.106695</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Water</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>מי שתייה</name>
+    <description>מקטע 20 · מי שתייה · כ-10 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-blue</styleUrl>
+    <Point><coordinates>34.838510,32.106514</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Water</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>מי שתייה</name>
+    <description>מקטע 20 · מי שתייה · כ-0 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-blue</styleUrl>
+    <Point><coordinates>34.830489,32.106158</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Water</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>מי שתייה</name>
+    <description>מקטע 20 · מי שתייה · כ-10 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-blue</styleUrl>
+    <Point><coordinates>34.827222,32.106108</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Water</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>מי שתייה</name>
+    <description>מקטע 20 · מי שתייה · כ-20 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-blue</styleUrl>
+    <Point><coordinates>34.825610,32.106107</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Water</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>מקורות הירקון (תל אפק / אנטיפטריס)</name>
+    <description>מקטע 20 · בריכות הנופרים ומבצר בינאר באשי. תחנת הצטיידות מרכזית במעבר בין גוש דן לשפלה.</description>
+    <styleUrl>#placemark-blue</styleUrl>
+    <Point><coordinates>34.931000,32.106000</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Water</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>מי שתייה</name>
+    <description>מקטע 20 · מי שתייה · כ-0 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-blue</styleUrl>
+    <Point><coordinates>34.835560,32.105454</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Water</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>מי שתייה</name>
+    <description>מקטע 20 · מי שתייה · כ-0 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-blue</styleUrl>
+    <Point><coordinates>34.822762,32.103940</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Water</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>מי שתייה</name>
+    <description>מקטע 20 · מי שתייה · כ-0 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-blue</styleUrl>
+    <Point><coordinates>34.823230,32.102317</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Water</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>מי שתייה</name>
+    <description>מקטע 20 · מי שתייה · כ-270 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-blue</styleUrl>
+    <Point><coordinates>34.809654,32.101756</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Water</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>מי שתייה</name>
+    <description>מקטע 20 · מי שתייה · כ-280 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-blue</styleUrl>
+    <Point><coordinates>34.810619,32.101173</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Water</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>מי שתייה</name>
+    <description>מקטע 20 · מי שתייה · כ-290 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-blue</styleUrl>
+    <Point><coordinates>34.794476,32.101031</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Water</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>מי שתייה</name>
+    <description>מקטע 20 · מי שתייה · כ-110 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-blue</styleUrl>
+    <Point><coordinates>34.808126,32.100606</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Water</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>מי שתייה</name>
+    <description>מקטע 20 · מי שתייה · כ-40 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-blue</styleUrl>
+    <Point><coordinates>34.798900,32.100529</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Water</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>מי שתייה</name>
+    <description>מקטע 20 · מי שתייה · כ-10 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-blue</styleUrl>
+    <Point><coordinates>34.805442,32.100145</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Water</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>מי שתייה</name>
+    <description>מקטע 20 · מי שתייה · כ-290 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-blue</styleUrl>
+    <Point><coordinates>34.813041,32.100086</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Water</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>מי שתייה</name>
+    <description>מקטע 20 · מי שתייה · כ-30 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-blue</styleUrl>
+    <Point><coordinates>34.808087,32.099881</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Water</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>מי שתייה</name>
+    <description>מקטע 20 · מי שתייה · כ-70 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-blue</styleUrl>
+    <Point><coordinates>34.822769,32.099795</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Water</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>מי שתייה</name>
+    <description>מקטע 20 · מי שתייה · כ-80 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-blue</styleUrl>
+    <Point><coordinates>34.799873,32.099689</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Water</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>מי שתייה</name>
+    <description>מקטע 20 · מי שתייה · כ-70 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-blue</styleUrl>
+    <Point><coordinates>34.809051,32.099680</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Water</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>מי שתייה</name>
+    <description>מקטע 20 · מי שתייה · כ-50 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-blue</styleUrl>
+    <Point><coordinates>34.803093,32.099636</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Water</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>מי שתייה</name>
+    <description>מקטע 20 · מי שתייה · כ-70 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-blue</styleUrl>
+    <Point><coordinates>34.801482,32.099594</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Water</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>מי שתייה</name>
+    <description>מקטע 20 · מי שתייה · כ-280 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-blue</styleUrl>
+    <Point><coordinates>34.783463,32.099412</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Water</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>מי שתייה</name>
+    <description>מקטע 20 · מי שתייה · כ-80 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-blue</styleUrl>
+    <Point><coordinates>34.804561,32.099400</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Water</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>מי שתייה</name>
+    <description>מקטע 20 · מי שתייה · כ-190 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-blue</styleUrl>
+    <Point><coordinates>34.813283,32.098822</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Water</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>מי שתייה</name>
+    <description>מקטע 20 · מי שתייה · כ-150 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-blue</styleUrl>
+    <Point><coordinates>34.789951,32.098658</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Water</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>מי שתייה</name>
+    <description>מקטע 20 · מי שתייה · כ-0 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-blue</styleUrl>
+    <Point><coordinates>34.795558,32.098532</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Water</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>מי שתייה</name>
+    <description>מקטע 20 · מי שתייה · כ-160 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-blue</styleUrl>
+    <Point><coordinates>34.785693,32.098295</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Water</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>מי שתייה</name>
+    <description>מקטע 20 · מי שתייה · כ-80 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-blue</styleUrl>
+    <Point><coordinates>34.797013,32.098264</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Water</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>מי שתייה</name>
+    <description>מקטע 20 · מי שתייה · כ-20 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-blue</styleUrl>
+    <Point><coordinates>34.818542,32.098244</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Water</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>מי שתייה</name>
+    <description>מקטע 20 · מי שתייה · כ-160 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-blue</styleUrl>
+    <Point><coordinates>34.779841,32.098000</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Water</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>מי שתייה</name>
+    <description>מקטע 20 · מי שתייה · כ-20 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-blue</styleUrl>
+    <Point><coordinates>34.789296,32.097375</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Water</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>מי שתייה</name>
+    <description>מקטע 20 · מי שתייה · כ-70 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-blue</styleUrl>
+    <Point><coordinates>34.777123,32.097134</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Water</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>מי שתייה</name>
+    <description>מקטע 20 · מי שתייה · כ-50 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-blue</styleUrl>
+    <Point><coordinates>34.781255,32.097033</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Water</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>מי שתייה</name>
+    <description>מקטע 20 · מי שתייה · כ-80 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-blue</styleUrl>
+    <Point><coordinates>34.791816,32.096904</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Water</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>מי שתייה</name>
+    <description>מקטע 20 · מי שתייה · כ-10 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-blue</styleUrl>
+    <Point><coordinates>34.783873,32.096760</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Water</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>מי שתייה</name>
+    <description>מקטע 20 · מי שתייה · כ-20 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-blue</styleUrl>
+    <Point><coordinates>34.811076,32.096555</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Water</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>מי שתייה</name>
+    <description>מקטע 20 · מי שתייה · כ-60 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-blue</styleUrl>
+    <Point><coordinates>34.786727,32.096254</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Water</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>מי שתייה</name>
+    <description>מקטע 20 · מי שתייה · כ-80 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-blue</styleUrl>
+    <Point><coordinates>34.787602,32.096218</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Water</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>מי שתייה</name>
+    <description>מקטע 20 · מי שתייה · כ-90 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-blue</styleUrl>
+    <Point><coordinates>34.808312,32.096173</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Water</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>מי שתייה</name>
+    <description>מקטע 20 · מי שתייה · כ-80 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-blue</styleUrl>
+    <Point><coordinates>34.785935,32.096067</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Water</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>מי שתייה</name>
+    <description>מקטע 20 · מי שתייה · כ-110 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-blue</styleUrl>
+    <Point><coordinates>34.784612,32.095861</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Water</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>מי שתייה</name>
+    <description>מקטע 20 · מי שתייה · כ-180 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-blue</styleUrl>
+    <Point><coordinates>34.807251,32.095666</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Water</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>מי שתייה</name>
+    <description>מקטע 20 · מי שתייה · כ-90 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-blue</styleUrl>
+    <Point><coordinates>34.813357,32.095480</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Water</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>מי שתייה</name>
+    <description>מקטע 20 · מי שתייה · כ-250 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-blue</styleUrl>
+    <Point><coordinates>34.813766,32.093983</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Water</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>מי שתייה</name>
+    <description>מקטע 21 · מי שתייה · כ-40 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-blue</styleUrl>
+    <Point><coordinates>34.932479,32.106276</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Water</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>מי שתייה</name>
+    <description>מקטע 21 · מי שתייה · כ-240 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-blue</styleUrl>
+    <Point><coordinates>34.930787,32.105086</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Water</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>מי שתייה</name>
+    <description>מקטע 21 · תחנת מקורות — מי שתייה · כ-80 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-blue</styleUrl>
+    <Point><coordinates>34.928466,32.101966</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Water</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>מי שתייה</name>
+    <description>מקטע 21 · מי שתייה · כ-100 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-blue</styleUrl>
+    <Point><coordinates>34.931990,32.082651</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Water</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>מי שתייה</name>
+    <description>מקטע 21 · מי שתייה · כ-140 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-blue</styleUrl>
+    <Point><coordinates>34.933810,32.057713</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Water</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>מי שתייה</name>
+    <description>מקטע 21 · מי שתייה · כ-10 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-blue</styleUrl>
+    <Point><coordinates>34.952496,32.006078</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Water</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>מי שתייה</name>
+    <description>מקטע 21 · מי שתייה · כ-160 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-blue</styleUrl>
+    <Point><coordinates>34.949605,32.002638</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Water</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>מי שתייה</name>
+    <description>מקטע 21 · מי שתייה · כ-10 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-blue</styleUrl>
+    <Point><coordinates>34.951334,31.997558</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Water</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>מי שתייה</name>
+    <description>מקטע 21 · מי שתייה · כ-160 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-blue</styleUrl>
+    <Point><coordinates>34.956180,31.970192</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Water</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>מי שתייה</name>
+    <description>מקטע 22 · מי שתייה · כ-120 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-blue</styleUrl>
+    <Point><coordinates>34.956749,31.949548</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Water</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>מי שתייה</name>
+    <description>מקטע 22 · מי שתייה · כ-140 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-blue</styleUrl>
+    <Point><coordinates>34.957048,31.948791</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Water</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>מי שתייה</name>
+    <description>מקטע 22 · מי שתייה · כ-110 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-blue</styleUrl>
+    <Point><coordinates>34.956909,31.946739</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Water</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>מי שתייה</name>
+    <description>מקטע 22 · מי שתייה · כ-190 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-blue</styleUrl>
+    <Point><coordinates>34.947320,31.926835</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Water</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>מי שתייה</name>
+    <description>מקטע 22 · מי שתייה · כ-40 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-blue</styleUrl>
+    <Point><coordinates>34.956930,31.904499</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Water</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>מי שתייה</name>
+    <description>מקטע 22 · מי שתייה · כ-40 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-blue</styleUrl>
+    <Point><coordinates>34.961756,31.876104</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Water</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>מי שתייה</name>
+    <description>מקטע 22 · מי שתייה · כ-30 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-blue</styleUrl>
+    <Point><coordinates>34.965505,31.875772</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Water</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>מי שתייה</name>
+    <description>מקטע 22 · מי שתייה · כ-20 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-blue</styleUrl>
+    <Point><coordinates>34.969231,31.874892</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Water</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>מי שתייה</name>
+    <description>מקטע 22 · מי שתייה · כ-10 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-blue</styleUrl>
+    <Point><coordinates>34.977608,31.868035</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Water</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>מי שתייה</name>
+    <description>מקטע 23 · מי שתייה · כ-110 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-blue</styleUrl>
+    <Point><coordinates>34.980514,31.840604</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Water</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>מי שתייה</name>
+    <description>מקטע 23 · מי שתייה · כ-0 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-blue</styleUrl>
+    <Point><coordinates>34.979198,31.839837</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Water</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>מי שתייה</name>
+    <description>מקטע 23 · מי שתייה · כ-80 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-blue</styleUrl>
+    <Point><coordinates>34.979995,31.839664</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Water</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>מי שתייה</name>
+    <description>מקטע 23 · מי שתייה · כ-40 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-blue</styleUrl>
+    <Point><coordinates>34.978946,31.837936</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Water</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>מי שתייה</name>
+    <description>מקטע 23 · מי שתייה · כ-80 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-blue</styleUrl>
+    <Point><coordinates>34.979656,31.837087</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Water</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>מי שתייה</name>
+    <description>מקטע 23 · מי שתייה · כ-120 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-blue</styleUrl>
+    <Point><coordinates>34.979356,31.832865</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Water</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>מי שתייה</name>
+    <description>מקטע 23 · מי שתייה · כ-10 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-blue</styleUrl>
+    <Point><coordinates>35.020202,31.809779</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Water</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>מי שתייה</name>
+    <description>מקטע 23 · מי שתייה · כ-280 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-blue</styleUrl>
+    <Point><coordinates>35.034500,31.806221</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Water</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>מי שתייה</name>
+    <description>מקטע 23 · מי שתייה · כ-10 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-blue</styleUrl>
+    <Point><coordinates>35.107520,31.782716</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Water</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>עין טייסים</name>
+    <description>מקטע 23 · בריכת מעיין עגולה ומוצלת תחת עץ תאנה גדול למרגלות הר טייסים.</description>
+    <styleUrl>#placemark-blue</styleUrl>
+    <Point><coordinates>35.095500,31.773500</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Water</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>עין לימור / עין כפירה</name>
+    <description>מקטע 24 · מעיינות שכבה קטנים בהרי ירושלים על דרך העלייה להר הרוח.</description>
+    <styleUrl>#placemark-blue</styleUrl>
+    <Point><coordinates>35.106500,31.832000</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Water</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>עין חמד</name>
+    <description>מקטע 24 · גן לאומי ירוק עם פלג מים, עצי דולב ענקיים ומבצר צלבני קטן.</description>
+    <styleUrl>#placemark-blue</styleUrl>
+    <Point><coordinates>35.126000,31.797500</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Water</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>מי שתייה</name>
+    <description>מקטע 24 · מי שתייה · כ-180 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-blue</styleUrl>
+    <Point><coordinates>35.114910,31.785945</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Water</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>מי שתייה</name>
+    <description>מקטע 24 · מי שתייה · כ-30 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-blue</styleUrl>
+    <Point><coordinates>35.130147,31.785123</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Water</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>מי שתייה</name>
+    <description>מקטע 24 · מי שתייה · כ-50 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-blue</styleUrl>
+    <Point><coordinates>35.115115,31.784728</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Water</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>מי שתייה</name>
+    <description>מקטע 24 · בין מגרש הטניס למגרש הכדור רגל — מי שתייה · כ-50 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-blue</styleUrl>
+    <Point><coordinates>35.121215,31.784675</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Water</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>מי שתייה</name>
+    <description>מקטע 24 · מי שתייה · כ-20 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-blue</styleUrl>
+    <Point><coordinates>35.118722,31.784411</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Water</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>מי שתייה</name>
+    <description>מקטע 24 · ברז מים שיוצא מתוך מלבן מתכתי גדול בצבע ירוק וליד ספסלים לישיבה — מי שתייה · כ-170 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-blue</styleUrl>
+    <Point><coordinates>35.125689,31.770833</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Water</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>מעיינות הסטף (עין ביכורה ועין סטף)</name>
+    <description>מקטע 24 · חקלאות הר משוחזרת, נקבות מים מרתקות, בריכות אגירה ותצפית מרהיבה להרי ירושלים.</description>
+    <styleUrl>#placemark-blue</styleUrl>
+    <Point><coordinates>35.126500,31.769500</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Water</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>מי שתייה</name>
+    <description>מקטע 24 · מי שתייה · כ-150 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-blue</styleUrl>
+    <Point><coordinates>35.164612,31.769154</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Water</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>מי שתייה</name>
+    <description>מקטע 24 · מי שתייה · כ-150 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-blue</styleUrl>
+    <Point><coordinates>35.167494,31.765990</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Water</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>מי שתייה</name>
+    <description>מקטע 24 · מי שתייה · כ-240 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-blue</styleUrl>
+    <Point><coordinates>35.169383,31.759571</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Water</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>מי שתייה</name>
+    <description>מקטע 24 · מי שתייה · כ-20 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-blue</styleUrl>
+    <Point><coordinates>35.166652,31.759273</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Water</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>עין חנדק</name>
+    <description>מקטע 24 · שתי נקבות מים ארוכות וקרירות שאפשר להלך בתוכן עם פנס, בקרבת הדסה עין כרם.</description>
+    <styleUrl>#placemark-blue</styleUrl>
+    <Point><coordinates>35.134000,31.758000</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Water</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>מי שתייה</name>
+    <description>מקטע 24 · מי שתייה · כ-180 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-blue</styleUrl>
+    <Point><coordinates>35.160315,31.757361</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Water</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>מי שתייה</name>
+    <description>מקטע 24 · מי שתייה · כ-270 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-blue</styleUrl>
+    <Point><coordinates>35.167506,31.756960</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Water</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>מי שתייה</name>
+    <description>מקטע 24 · מי שתייה · כ-100 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-blue</styleUrl>
+    <Point><coordinates>35.163680,31.756945</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Water</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>מי שתייה</name>
+    <description>מקטע 24 · מי שתייה · כ-260 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-blue</styleUrl>
+    <Point><coordinates>35.165523,31.756645</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Water</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>מי שתייה</name>
+    <description>מקטע 24 · מי שתייה · כ-50 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-blue</styleUrl>
+    <Point><coordinates>35.161336,31.756337</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Water</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>מי שתייה</name>
+    <description>מקטע 24 · מי שתייה · כ-90 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-blue</styleUrl>
+    <Point><coordinates>35.164500,31.755080</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Water</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>מי שתייה</name>
+    <description>מקטע 24 · מי שתייה · כ-110 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-blue</styleUrl>
+    <Point><coordinates>35.164912,31.752036</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Water</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>מי שתייה</name>
+    <description>מקטע 24 · מי שתייה · כ-240 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-blue</styleUrl>
+    <Point><coordinates>35.166128,31.751395</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Water</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>מי שתייה</name>
+    <description>מקטע 24 · מי שתייה · כ-150 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-blue</styleUrl>
+    <Point><coordinates>35.160319,31.748476</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Water</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>מי שתייה</name>
+    <description>מקטע 24 · מי שתייה · כ-210 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-blue</styleUrl>
+    <Point><coordinates>35.157250,31.745192</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Water</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>עין גיורא ועין קובי</name>
+    <description>מקטע 24 · מעיינות שכבה מטופחים בפארק בגין, סמוך לחרבת סעדים ובר גיורא.</description>
+    <styleUrl>#placemark-blue</styleUrl>
+    <Point><coordinates>35.107500,31.729500</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Water</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>מי שתייה</name>
+    <description>מקטע 24 · מי שתייה · כ-70 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-blue</styleUrl>
+    <Point><coordinates>35.118408,31.725426</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Water</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>מי שתייה</name>
+    <description>מקטע 25 · מי שתייה · כ-240 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-blue</styleUrl>
+    <Point><coordinates>35.068845,31.735352</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Water</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>מי שתייה</name>
+    <description>מקטע 25 · מי שתייה · כ-300 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-blue</styleUrl>
+    <Point><coordinates>35.084965,31.728835</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Water</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>מי שתייה</name>
+    <description>מקטע 25 · מי שתייה · כ-140 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-blue</styleUrl>
+    <Point><coordinates>35.060113,31.720665</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Water</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>מי שתייה</name>
+    <description>מקטע 25 · מי שתייה · כ-0 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-blue</styleUrl>
+    <Point><coordinates>35.010269,31.698511</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Water</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>מי שתייה</name>
+    <description>מקטע 25 · מאחורי עמדת הש.ג. — מי שתייה · כ-100 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-blue</styleUrl>
+    <Point><coordinates>34.984213,31.685640</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Water</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>מי שתייה</name>
+    <description>מקטע 26 · מי שתייה · כ-10 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-blue</styleUrl>
+    <Point><coordinates>34.926383,31.668914</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Water</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>מי שתייה</name>
+    <description>מקטע 26 · מי שתייה · כ-10 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-blue</styleUrl>
+    <Point><coordinates>34.923025,31.667346</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Water</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>מי שתייה</name>
+    <description>מקטע 27 · מי שתייה · כ-170 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-blue</styleUrl>
+    <Point><coordinates>34.847459,31.563117</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Water</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>מי שתייה</name>
+    <description>מקטע 30 · מי שתייה · כ-210 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-blue</styleUrl>
+    <Point><coordinates>35.039985,31.340688</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Water</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>מי שתייה</name>
+    <description>מקטע 30 · מי שתייה · כ-10 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-blue</styleUrl>
+    <Point><coordinates>34.938435,31.339746</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Water</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>מי שתייה</name>
+    <description>מקטע 30 · מי שתייה · כ-210 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-blue</styleUrl>
+    <Point><coordinates>35.039259,31.339262</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Water</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>מי שתייה</name>
+    <description>מקטע 30 · מי שתייה · כ-10 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-blue</styleUrl>
+    <Point><coordinates>34.945981,31.338982</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Water</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>מי שתייה</name>
+    <description>מקטע 30 · מי שתייה · כ-40 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-blue</styleUrl>
+    <Point><coordinates>34.949472,31.337606</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Water</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>מי שתייה</name>
+    <description>מקטע 30 · מי שתייה · כ-50 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-blue</styleUrl>
+    <Point><coordinates>35.034104,31.337546</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Water</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>מי שתייה</name>
+    <description>מקטע 30 · מי שתייה · כ-100 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-blue</styleUrl>
+    <Point><coordinates>35.035763,31.334938</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Water</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>מי שתייה</name>
+    <description>מקטע 31 · מי שתייה · כ-300 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-blue</styleUrl>
+    <Point><coordinates>35.126036,31.278321</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Water</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>גב קינה</name>
+    <description>מקטע 31 · גב מים גדול ועמוק בנחל קינה שמתמלא לאחר שיטפונות החורף – אטרקציה מרכזית במדבר יהודה הדרומי.</description>
+    <styleUrl>#placemark-blue</styleUrl>
+    <Point><coordinates>35.174500,31.209000</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Water</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>כפר הנוקדים - מים קרים</name>
+    <description>מקטע 32 · You can fill your water, just ask for permission and let someone know you're there. — מי שתייה · כ-70 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-blue</styleUrl>
+    <Point><coordinates>35.269427,31.305629</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Water</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>מי שתייה</name>
+    <description>מקטע 32 · מי שתייה · כ-0 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-blue</styleUrl>
+    <Point><coordinates>35.204818,31.263433</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Water</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>מי שתייה</name>
+    <description>מקטע 34 · מי שתייה · כ-20 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-blue</styleUrl>
+    <Point><coordinates>35.347798,31.317811</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Water</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>מי שתייה</name>
+    <description>מקטע 34 · ברז מים קרים — מי שתייה · כ-0 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-blue</styleUrl>
+    <Point><coordinates>35.348646,31.317762</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Water</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>מי שתייה</name>
+    <description>מקטע 35 · מי שתייה · כ-180 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-blue</styleUrl>
+    <Point><coordinates>35.363861,31.203777</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Water</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>מי שתייה</name>
+    <description>מקטע 35 · מי שתייה · כ-80 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-blue</styleUrl>
+    <Point><coordinates>35.363052,31.196953</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Water</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>מי שתייה</name>
+    <description>מקטע 35 · מי שתייה · כ-170 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-blue</styleUrl>
+    <Point><coordinates>35.365548,31.151463</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Water</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>עין ירקעם</name>
+    <description>מקטע 38 · גב מים קניוני גדול ונגיש בנחל חתירה; מלא ומצוין לרחצה בחורף ובאביב.</description>
+    <styleUrl>#placemark-blue</styleUrl>
+    <Point><coordinates>35.039000,30.935500</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Water</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>מי שתייה</name>
+    <description>מקטע 38 · מי שתייה · כ-10 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-blue</styleUrl>
+    <Point><coordinates>35.149534,30.934879</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Water</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>מי שתייה</name>
+    <description>מקטע 39 · ברז מים נגיש צמוד למיכל המים. — מי שתייה · כ-260 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-blue</styleUrl>
+    <Point><coordinates>34.999857,30.919428</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Water</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>מי שתייה</name>
+    <description>מקטע 41 · מי שתייה · כ-10 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-blue</styleUrl>
+    <Point><coordinates>34.832209,30.836612</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Water</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>עין עקב תחתון</name>
+    <description>מקטע 41 · אחד המעיינות המרשימים בנגב – מפל של 10 מטר לתוך בריכה קרה ועמוקה כל השנה (לא לשתייה ללא סינון).</description>
+    <styleUrl>#placemark-blue</styleUrl>
+    <Point><coordinates>34.815200,30.822200</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Water</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>גב חווה</name>
+    <description>מקטע 41 · גב מים מרהיב ומוצל במעוק צר של נחל חווה, מחזיק מים חודשים רבים אחרי שיטפונות.</description>
+    <styleUrl>#placemark-blue</styleUrl>
+    <Point><coordinates>34.819000,30.719500</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Water</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>מי שתייה</name>
+    <description>מקטע 42 · מי שתייה · כ-70 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-blue</styleUrl>
+    <Point><coordinates>34.895566,30.728758</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Water</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>מי שתייה</name>
+    <description>מקטע 43 · מי שתייה · כ-100 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-blue</styleUrl>
+    <Point><coordinates>34.803908,30.611729</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Water</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>מי שתייה</name>
+    <description>מקטע 43 · מי שתייה · כ-250 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-blue</styleUrl>
+    <Point><coordinates>34.802582,30.610993</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Water</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>מי שתייה</name>
+    <description>מקטע 43 · מי שתייה · כ-90 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-blue</styleUrl>
+    <Point><coordinates>34.796820,30.603547</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Water</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>מי שתייה</name>
+    <description>מקטע 43 · מי שתייה · כ-0 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-blue</styleUrl>
+    <Point><coordinates>34.888134,30.583748</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Water</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>מי שתייה</name>
+    <description>מקטע 46 · מי שתייה · כ-40 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-blue</styleUrl>
+    <Point><coordinates>35.175108,30.606921</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Water</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>מי שתייה</name>
+    <description>מקטע 48 · מי שתייה · כ-60 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-blue</styleUrl>
+    <Point><coordinates>35.141663,30.416158</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Water</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>מי שתייה</name>
+    <description>מקטע 50 · מי שתייה · כ-160 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-blue</styleUrl>
+    <Point><coordinates>34.963408,29.942750</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Water</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>מי שתייה</name>
+    <description>מקטע 51 · מי שתייה · כ-250 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-blue</styleUrl>
+    <Point><coordinates>34.993889,29.916522</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Water</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>מי שתייה</name>
+    <description>מקטע 53 · מי שתייה · כ-20 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-blue</styleUrl>
+    <Point><coordinates>34.989916,29.787765</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Water</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>מי שתייה</name>
+    <description>מקטע 53 · מי שתייה · כ-140 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-blue</styleUrl>
+    <Point><coordinates>34.969107,29.759895</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Water</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>מי שתייה</name>
+    <description>מקטע 54 · מי שתייה · כ-40 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-blue</styleUrl>
+    <Point><coordinates>34.956161,29.703355</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Water</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>מי שתייה</name>
+    <description>מקטע 55 · ברז שמחובר למיכל מוטמן שממולא בידי רט״ג — מי שתייה · כ-40 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-blue</styleUrl>
+    <Point><coordinates>34.934628,29.619942</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Water</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>עין נטפים</name>
+    <description>מקטע 55 · מעיין הטפטוף היחיד שנובע כל השנה בהרי אילת – נקודת מים קריטית ליעלים ובעלי חיים (לא לרחצה).</description>
+    <styleUrl>#placemark-blue</styleUrl>
+    <Point><coordinates>34.881500,29.596500</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Water</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>מי שתייה</name>
+    <description>מקטע 56 · מי שתייה · כ-210 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-blue</styleUrl>
+    <Point><coordinates>34.884726,29.587503</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Water</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+</Document>
+</kml>

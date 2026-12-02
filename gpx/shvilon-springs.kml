@@ -1,0 +1,763 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+<Document>
+  <name>שבילון · מעיינות</name>
+  <description>83 נקודות לאורך שביל ישראל. נתונים: © תורמי OpenStreetMap (ODbL). לא נבדק בשטח.</description>
+  <visibility>1</visibility>
+  <Style id="placemark-cyan">
+    <IconStyle>
+      <color>FFCDBE14</color>
+      <Icon>
+        <href>https://omaps.app/placemarks/placemark-cyan.png</href>
+      </Icon>
+    </IconStyle>
+  </Style>
+  <Placemark>
+    <name>עין בניאס</name>
+    <description>מקטע 1 · מעיין נחל חרמון — מעיין · כ-110 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-cyan</styleUrl>
+    <Point><coordinates>35.694590,33.248422</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Water</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>עין זהב</name>
+    <description>מקטע 2 · מעיין · כ-90 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-cyan</styleUrl>
+    <Point><coordinates>35.571202,33.217857</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Water</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>עין אגרונוב</name>
+    <description>מקטע 2 · מעיין · כ-350 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-cyan</styleUrl>
+    <Point><coordinates>35.667158,33.215357</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Water</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>עין שושן</name>
+    <description>מקטע 2 · מעיין · כ-310 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-cyan</styleUrl>
+    <Point><coordinates>35.570961,33.205125</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Water</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>עין רועים</name>
+    <description>מקטע 3 · מעיין · כ-300 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-cyan</styleUrl>
+    <Point><coordinates>35.562340,33.225885</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Water</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>עין דישון</name>
+    <description>מקטע 4 · מעיין · כ-270 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-cyan</styleUrl>
+    <Point><coordinates>35.510181,33.078381</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Water</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>גשר מעל הדישון</name>
+    <description>מקטע 4 · הגעה דרך הגעה מ 886 גשר עלמה — מעיין · כ-0 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-cyan</styleUrl>
+    <Point><coordinates>35.521271,33.069711</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Water</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>בריכת שונדי</name>
+    <description>מקטע 5 · מעיין · כ-30 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-cyan</styleUrl>
+    <Point><coordinates>35.504464,33.074741</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Water</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>עין אביב</name>
+    <description>מקטע 5 · מעיין · כ-40 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-cyan</styleUrl>
+    <Point><coordinates>35.491803,33.073058</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Water</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>עין ערבות</name>
+    <description>מקטע 5 · מעיין קטן ונחמד על שביל ישראל — מעיין · כ-10 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-cyan</styleUrl>
+    <Point><coordinates>35.442330,33.053298</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Water</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>עין חלב</name>
+    <description>מקטע 5 · מעיין יפה ומטופח בקצה שביל מונגש בחיבור שבין נחל דישון ונחל גוש חלב. במקום ספסלים ומעט צל. — מעיין · כ-40 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-cyan</styleUrl>
+    <Point><coordinates>35.437992,33.043305</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Water</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>עין חממה</name>
+    <description>מקטע 6 · נביעה קטנה בתוך מערה — מעיין · כ-30 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-cyan</styleUrl>
+    <Point><coordinates>35.395401,33.008212</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Water</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>עין עפאים</name>
+    <description>מקטע 6 · אין במקום שום נביעה , אבל יער טבעי יפה — מעיין · כ-370 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-cyan</styleUrl>
+    <Point><coordinates>35.409722,32.995833</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Water</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>עין בר יוחאי</name>
+    <description>מקטע 6 · מעיין · כ-150 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-cyan</styleUrl>
+    <Point><coordinates>35.441667,32.980556</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Water</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>בריכות נחל מירון</name>
+    <description>מקטע 6 · כמה בריכות של מים שנשאבים בידי מקורות מעין מירון ומוזרמים בצינור לכאן.   יש המכנים את המקום "עין אוראי". — מעיין · כ-20 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-cyan</styleUrl>
+    <Point><coordinates>35.444680,32.980005</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Water</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>עין מירון</name>
+    <description>מקטע 6 · מעיין שנשאב והמים מוזרמים בהמשך הנחל מזרחית לכביש. — מעיין · כ-10 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-cyan</styleUrl>
+    <Point><coordinates>35.437570,32.978577</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Water</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>עין זבד</name>
+    <description>מקטע 6 · מעיין שכבה עונתי קטן בתוך בור מתחת לעץ האלון. — מעיין · כ-0 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-cyan</styleUrl>
+    <Point><coordinates>35.428402,32.975433</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Water</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>עין פועם</name>
+    <description>מקטע 7 · מעיין · כ-330 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-cyan</styleUrl>
+    <Point><coordinates>35.471382,32.977707</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Water</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>עין יקים</name>
+    <description>מקטע 7 · מעיין · כ-10 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-cyan</styleUrl>
+    <Point><coordinates>35.466053,32.975777</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Water</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>בריכות שכווי</name>
+    <description>מקטע 7 · מעיין · כ-10 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-cyan</styleUrl>
+    <Point><coordinates>35.475191,32.969840</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Water</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>עין כובס</name>
+    <description>מקטע 7 · מעיין עם בריכה קטנה ותעלות, משמש גם כמקווה. — מעיין · כ-390 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-cyan</styleUrl>
+    <Point><coordinates>35.480967,32.950303</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Water</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>עין ליבנים</name>
+    <description>מקטע 7 · מעיין · כ-380 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-cyan</styleUrl>
+    <Point><coordinates>35.487500,32.905556</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Water</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>עין שבשבת</name>
+    <description>מקטע 8 · אין כאן מעיין — מעיין · כ-0 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-cyan</styleUrl>
+    <Point><coordinates>35.498877,32.897126</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Water</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>עין עמוד</name>
+    <description>מקטע 8 · מעיין · כ-0 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-cyan</styleUrl>
+    <Point><coordinates>35.502001,32.872458</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Water</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>עין נון</name>
+    <description>מקטע 8 · בריכה גדולה בעומק של חצי מטר שסביבה פארק עם מדשאות ועצים. החנייה בתשלום של כחול–לבן. — מעיין · כ-50 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-cyan</styleUrl>
+    <Point><coordinates>35.511092,32.841470</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Water</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>עין ארבל</name>
+    <description>מקטע 9 · מעיין צלול בעומק 20 סמ מים קרירים מתאים לשכשוך. מים טובים לשתייה (עדיף קרוב לנביעה). — מעיין · כ-30 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-cyan</styleUrl>
+    <Point><coordinates>35.489789,32.825830</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Water</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>עין פוריה</name>
+    <description>מקטע 9 · מעיין · כ-30 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-cyan</styleUrl>
+    <Point><coordinates>35.554955,32.730205</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Water</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>הירדנית</name>
+    <description>מקטע 9 · מעיין · כ-160 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-cyan</styleUrl>
+    <Point><coordinates>35.569689,32.709356</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Water</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>מעיין</name>
+    <description>מקטע 10 · מעיין · כ-420 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-cyan</styleUrl>
+    <Point><coordinates>35.527779,32.690668</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Water</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>עין יעלה</name>
+    <description>מקטע 10 · מעיין · כ-210 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-cyan</styleUrl>
+    <Point><coordinates>35.533333,32.683333</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Water</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>מעיין</name>
+    <description>מקטע 10 · נביעה קטנה — מעיין · כ-240 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-cyan</styleUrl>
+    <Point><coordinates>35.530474,32.675133</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Water</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>עין אולם</name>
+    <description>מקטע 10 · חדר אגירת מים עם תקרת בטון. לחדר יש שני פתחים קטנים דרכם אפשר לרדת למים. המים קרים ונקיים — מעיין · כ-10 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-cyan</styleUrl>
+    <Point><coordinates>35.500177,32.668672</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Water</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>עין אום זעת</name>
+    <description>מקטע 10 · You should add your description here! Click the edit button above. — מעיין · כ-360 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-cyan</styleUrl>
+    <Point><coordinates>35.529512,32.667251</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Water</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>עין רכש</name>
+    <description>מקטע 10 · בריכה מלבנית די גדולה, רדודה (גובה ברכיים) מים מאוד נקיים וטובים יש משם נסיעה וניתן למלא גם מים מתוכם. — מעיין · כ-10 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-cyan</styleUrl>
+    <Point><coordinates>35.472805,32.658249</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Water</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>עין טחבית</name>
+    <description>מקטע 10 · מעיין · כ-70 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-cyan</styleUrl>
+    <Point><coordinates>35.454419,32.654008</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Water</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>עין גת חפר</name>
+    <description>מקטע 11 · מעיין · כ-170 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-cyan</styleUrl>
+    <Point><coordinates>35.320833,32.737500</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Water</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>עין מח"ל</name>
+    <description>מקטע 11 · מעיין · כ-290 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-cyan</styleUrl>
+    <Point><coordinates>35.344444,32.730556</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Water</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>עין רננים</name>
+    <description>מקטע 11 · מעיין · כ-490 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-cyan</styleUrl>
+    <Point><coordinates>35.323611,32.729167</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Water</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>עינות אמתי</name>
+    <description>מקטע 11 · מעיין · כ-330 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-cyan</styleUrl>
+    <Point><coordinates>35.330556,32.729167</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Water</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>עינות שועים</name>
+    <description>מקטע 11 · מעיין · כ-220 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-cyan</styleUrl>
+    <Point><coordinates>35.341667,32.715278</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Water</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>עין דבורה</name>
+    <description>מקטע 11 · מעיין · כ-390 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-cyan</styleUrl>
+    <Point><coordinates>35.380556,32.700000</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Water</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>עין תבור</name>
+    <description>מקטע 11 · מעיין · כ-280 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-cyan</styleUrl>
+    <Point><coordinates>35.408338,32.687503</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Water</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>עין צאן</name>
+    <description>מקטע 11 · מעיין · כ-190 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-cyan</styleUrl>
+    <Point><coordinates>35.405556,32.679167</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Water</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>עין מילים</name>
+    <description>מקטע 12 · 8/26 מים מאד מלכלכים ולא מזמין רחצה — מעיין · כ-320 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-cyan</styleUrl>
+    <Point><coordinates>35.228059,32.756149</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Water</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>עין יבקע</name>
+    <description>מקטע 13 · עין יבקע (מעיין הסוסים) מעיין גדול ויפה זורם לנחל ציפורי. — מעיין · כ-30 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-cyan</styleUrl>
+    <Point><coordinates>35.174766,32.756395</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Water</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>עין חיק</name>
+    <description>מקטע 14 · נביעה המוזרמת בתעלה קטנה אל בריכת בטון עמוקה — מעיין · כ-0 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-cyan</styleUrl>
+    <Point><coordinates>35.046821,32.723865</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Water</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>עין תרמילאים</name>
+    <description>מקטע 16 · בריכות רדודות ויפות באפיק נחל זכרונה. כדאי להגיע מצפון, מדרום השביל אתגרי. — מעיין · כ-240 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-cyan</styleUrl>
+    <Point><coordinates>34.965681,32.576067</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Water</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>עין צור</name>
+    <description>מקטע 16 · עין צור הוא מעיין שכבה בשטח פארק רמת הנדיב. מקום יפהפה עם אמת מים פעילה שיוצאת ממעמקי המערה. — מעיין · כ-470 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-cyan</styleUrl>
+    <Point><coordinates>34.951710,32.550175</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Water</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>עין חילה</name>
+    <description>מקטע 23 · מעיין · כ-0 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-cyan</styleUrl>
+    <Point><coordinates>34.996227,31.819054</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Water</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>עין כיסלא</name>
+    <description>מקטע 23 · מעיין · כ-180 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-cyan</styleUrl>
+    <Point><coordinates>35.043329,31.780605</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Water</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>עינות בוקר</name>
+    <description>מקטע 23 · מעיין, בריכה קטנה, צל עצים עבותים ונדנדה. גם בסוף הקיץ הבריכה מלאה, אבל המים מעט ירוקים. — מעיין · כ-80 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-cyan</styleUrl>
+    <Point><coordinates>35.057465,31.780382</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Water</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>עין רזיאל</name>
+    <description>מקטע 23 · מעיין עם שתי שתי בריכות אגירה בעומק של כמטר. עד אפריל המים צלולים. לאחר מכן מתחילים להיות דלוחים בשל הזרימה החלשה. — מעיין · כ-200 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-cyan</styleUrl>
+    <Point><coordinates>35.071011,31.777682</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Water</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>עין כסלון</name>
+    <description>מקטע 23 · מעין מטופח בצורת בוטן עם מעט מים עמוקים — מעיין · כ-440 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-cyan</styleUrl>
+    <Point><coordinates>35.052170,31.777309</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Water</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>עין עופר</name>
+    <description>מקטע 23 · מעיין קטן ומגודר — מעיין · כ-410 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-cyan</styleUrl>
+    <Point><coordinates>35.067843,31.776473</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Water</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>עין צובה</name>
+    <description>מקטע 24 · בעבר המעין והנקבה תוחזקו ע"י קיבוץ צובה. שלט בכניסה לשביל למעין אומר: "בשל דרישת הרשויות, שטח המעין יהניקבה סגורים למבקרים", אולם אין חסימה פיזית של המעבר. — מעיין · כ-100 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-cyan</styleUrl>
+    <Point><coordinates>35.129413,31.782888</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Water</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>מעיין</name>
+    <description>מקטע 24 · מעין עם ברכת מים צלולים ודגי זהב. — מעיין · כ-190 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-cyan</styleUrl>
+    <Point><coordinates>35.128878,31.781178</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Water</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>עין ביכורה</name>
+    <description>מקטע 24 · מעיין עם בריכה גדולה שבדרך כלל מלוכלכת ונקבה גדולה ומרשימה שאפשר ללכת בה עד לחדר הנביעה. — מעיין · כ-40 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-cyan</styleUrl>
+    <Point><coordinates>35.128018,31.771909</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Water</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>עין סטף</name>
+    <description>מקטע 24 · מעיין ציורי ומפורסם עם נקבה קצרה שאפשר ללכת בה ובריכה גדולה ועמוקה. — מעיין · כ-10 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-cyan</styleUrl>
+    <Point><coordinates>35.127387,31.771002</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Water</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>עין סוף</name>
+    <description>מקטע 24 · מעיין נחמד בתוך מערה. גדר משמשת בתור סולם. — מעיין · כ-430 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-cyan</styleUrl>
+    <Point><coordinates>35.167854,31.769797</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Water</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>עין חביס</name>
+    <description>מקטע 24 · מעיין · כ-220 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-cyan</styleUrl>
+    <Point><coordinates>35.130892,31.767666</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Water</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>מעיין מרים</name>
+    <description>מקטע 24 · מעיין בתחתית מסגד נטוש שזורם לתוך שוקת. בשוקת יש פתח לניקבה יפה שמובילה בסוף לראש המסגד. — מעיין · כ-220 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-cyan</styleUrl>
+    <Point><coordinates>35.161519,31.765198</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Water</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>עין לבן</name>
+    <description>מקטע 24 · עין לבן - מעיין ניקבה ושתי בריכות יפות בפאתי ירושלים. הגישה ברכב בכביש סלול מהחנייה גן החיות התנכ"י. מהחניה כ-20 מדרגות למים. הבריכה עמוקה (מקסימום 120 ס"מ) - לקפוץ בזהירות. הבריכה השניה רדודה (כ-50 ס"מ). המקום מטופח על ידי הצוות של עין חיניה. — מעיין · כ-40 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-cyan</styleUrl>
+    <Point><coordinates>35.159429,31.749119</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Water</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>מעיין</name>
+    <description>מקטע 24 · מעיין · כ-280 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-cyan</styleUrl>
+    <Point><coordinates>35.156731,31.743555</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Water</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>עין דלבה</name>
+    <description>מקטע 24 · בריכה גדולה מתחת לעץ תאנה שלעתים יבשה. — מעיין · כ-260 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-cyan</styleUrl>
+    <Point><coordinates>35.145835,31.743421</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Water</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>עין איתמר</name>
+    <description>מקטע 24 · ידוע גם בשם עין אל בלד או עין אורה - מעיין ניקבה עם בריכה צלולה במיוחד בגיא היורד לנחל רפאים. — מעיין · כ-0 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-cyan</styleUrl>
+    <Point><coordinates>35.146999,31.740972</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Water</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>עין נעמה</name>
+    <description>מקטע 24 · מעיין נקבה יבש, אפשר לזחול בנקבה. — מעיין · כ-10 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-cyan</styleUrl>
+    <Point><coordinates>35.144976,31.736526</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Water</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>עין עפרה</name>
+    <description>מקטע 24 · נביעה קטנה ורדודה ממש קרוב לדרך — מעיין · כ-430 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-cyan</styleUrl>
+    <Point><coordinates>35.095633,31.735029</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Water</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>עין יואל</name>
+    <description>מקטע 24 · מעיין שנבע בעבר לתוך בריכת בטון גדולה וסגורה. בשנים האחרונות הבריכה ריקה. — מעיין · כ-330 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-cyan</styleUrl>
+    <Point><coordinates>35.095764,31.734108</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Water</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>עין מינהר</name>
+    <description>מקטע 24 · מעיין · כ-40 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-cyan</styleUrl>
+    <Point><coordinates>35.102025,31.730249</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Water</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>עין מסלע</name>
+    <description>מקטע 24 · נביעה של עין מסלע מתוך מערה — מעיין · כ-290 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-cyan</styleUrl>
+    <Point><coordinates>35.100561,31.728345</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Water</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>עין קובי</name>
+    <description>מקטע 24 · מעיין שכבה שחצב נקבה קצרה. ניתן לעשות טיול קצרצר בתוך הנקבה העמוקה ע״י ירידה בסולם ועליה בצידה השני. — מעיין · כ-10 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-cyan</styleUrl>
+    <Point><coordinates>35.117560,31.725711</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Water</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>עין גיורא</name>
+    <description>מקטע 25 · בריכת אגירה בצמוד למבנה ישן. הבריכה יבשה ומלאה בצמחיה. — מעיין · כ-180 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-cyan</styleUrl>
+    <Point><coordinates>35.078707,31.733006</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Water</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>עין רועי</name>
+    <description>מקטע 25 · בין העצים יש בריכה בעומק מטר ועוד בריכת בטון קטנה. — מעיין · כ-130 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-cyan</styleUrl>
+    <Point><coordinates>35.058186,31.718442</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Water</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>עין מטע</name>
+    <description>מקטע 25 · מעין קטן וחשוד בזיהום — מעיין · כ-40 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-cyan</styleUrl>
+    <Point><coordinates>35.051765,31.714762</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Water</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>עין תנור</name>
+    <description>מקטע 25 · מעיין נחמד הנמצא מתחת עץ תאנה גדול שנובע מתוך נקבה ארוכה ויפה. ניתן ללכת בנקבה. — מעיין · כ-40 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-cyan</styleUrl>
+    <Point><coordinates>35.048451,31.714733</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Water</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>בור מים</name>
+    <description>מקטע 32 · מעיין · כ-0 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-cyan</styleUrl>
+    <Point><coordinates>35.196930,31.276648</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Water</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>עין צפית</name>
+    <description>מקטע 37 · מעיין וגב גדול שמלא מים רוב השנה. ניתן להגיע אליו או מכיוון הכביש שיורד מדימונה לכיוון כביש הערבה, או מכיוון כביש 90 - על ערוץ נחל צפית או מפניה משביל ישראל — מעיין · כ-150 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-cyan</styleUrl>
+    <Point><coordinates>35.225307,31.017069</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Water</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>עינות צפית</name>
+    <description>מקטע 37 · מי התהום קרובים לפני השטח ולכן צומחת צמחיית מים רבה. אין ממש נביעה. — מעיין · כ-0 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-cyan</styleUrl>
+    <Point><coordinates>35.238975,31.003107</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Water</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>עין ירקעם</name>
+    <description>מקטע 38 · עין ירקעם הינו מעיין וגב מים, בו יש מים בכל ימות השנה והוא מהווה נקודת עצירה וטיול המתאימים לכל המשפחה. — מעיין · כ-50 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-cyan</styleUrl>
+    <Point><coordinates>35.040871,30.937779</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Water</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>עין עקב</name>
+    <description>מקטע 41 · אחד המעיינות הגדולים בנגב, המים מטפטים כל ימות השנה אל בריכה רחבה ועמוקה במיוחד, מעל 8 מטרים עומקה. — מעיין · כ-10 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-cyan</styleUrl>
+    <Point><coordinates>34.813415,30.814365</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Water</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>עין עקב עליון</name>
+    <description>מקטע 41 · מעיין שנובע כל השנה. רוב המים מוסתרים בקנים ובצמחיית נחל. — מעיין · כ-10 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-cyan</styleUrl>
+    <Point><coordinates>34.812344,30.795092</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Water</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>עין שביב</name>
+    <description>מקטע 41 · מי תהום גבוהים שגורמים להרבה צמחיה וסבך. פה ושם יש גם שלוליות קטנות. — מעיין · כ-30 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-cyan</styleUrl>
+    <Point><coordinates>34.851021,30.791563</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Water</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>עין גלד</name>
+    <description>מקטע 44 · מעיין קטן בעומק של כ־20 ס״מ. יבש לעתים קרובות. — מעיין · כ-110 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-cyan</styleUrl>
+    <Point><coordinates>35.032914,30.632542</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Water</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+</Document>
+</kml>

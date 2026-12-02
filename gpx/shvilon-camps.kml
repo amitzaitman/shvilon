@@ -1,0 +1,835 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+<Document>
+  <name>שבילון · חניוני לילה</name>
+  <description>91 נקודות לאורך שביל ישראל. נתונים: © תורמי OpenStreetMap (ODbL). לא נבדק בשטח.</description>
+  <visibility>1</visibility>
+  <Style id="placemark-green">
+    <IconStyle>
+      <color>FF36A638</color>
+      <Icon>
+        <href>https://omaps.app/placemarks/placemark-green.png</href>
+      </Icon>
+    </IconStyle>
+  </Style>
+  <Placemark>
+    <name>חניון לילה נווה אטי"ב</name>
+    <description>מקטע 1 · שטח שמיועד ללינת שביליסטים — חניון לילה · כ-380 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-green</styleUrl>
+    <Point><coordinates>35.741081,33.263857</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Hotel</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>חניון לילה סיירת אגוז</name>
+    <description>מקטע 1 · אפשר לישון חופשי, בפנים יותר נעים.המים לא תמיד זמינים. — חניון לילה · כ-40 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-green</styleUrl>
+    <Point><coordinates>35.728664,33.251640</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Hotel</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>החניון הגיאולוגי</name>
+    <description>מקטע 3 · חניון לילה · כ-340 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-green</styleUrl>
+    <Point><coordinates>35.560034,33.201211</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Hotel</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>חניון נחל קדש (תחתון)</name>
+    <description>מקטע 3 · חניון לילה · כ-520 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-green</styleUrl>
+    <Point><coordinates>35.567276,33.118963</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Hotel</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>חניון האלה</name>
+    <description>מקטע 3 · חניון לילה של קקל — חניון לילה · כ-460 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-green</styleUrl>
+    <Point><coordinates>35.547203,33.111944</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Hotel</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>חניון לילה נחל דישון</name>
+    <description>מקטע 4 · חניון לילה מוסדר לאורך נחל דישון. בעונת החורף והאביב הנחל זורם; בקיץ יש להצטייד במים מראש.</description>
+    <styleUrl>#placemark-green</styleUrl>
+    <Point><coordinates>35.518000,33.076000</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Hotel</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>חניון לאה ויצחק רבין</name>
+    <description>מקטע 5 · חניון עם שולחנות, פחים ומנגלים בצל אורנים — חניון לילה · כ-580 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-green</styleUrl>
+    <Point><coordinates>35.429339,33.044782</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Hotel</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>בית ספר שדה הר מירון</name>
+    <description>מקטע 6 · חניון בתשלום, יש מים מקלחות מטבח ושרותים — חניון לילה · כ-360 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-green</styleUrl>
+    <Point><coordinates>35.389838,33.010755</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Hotel</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>חניון לילה חורבת חממה</name>
+    <description>מקטע 6 · חניון לילה מסודר עם שולחנות בין העצים וברז מים. יש גם משטח גדול מאוד למטה. מותר להדליק מדורות. — חניון לילה · יש מים · כ-10 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-green</styleUrl>
+    <Point><coordinates>35.393749,33.009102</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Hotel</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>חניון לילה פיתול מירון</name>
+    <description>מקטע 6 · חניון לילה פופולרי עם שולחנות וברז מים. — חניון לילה · כ-0 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-green</styleUrl>
+    <Point><coordinates>35.442360,32.979046</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Hotel</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>חניון לילה שמורת טבע נחל עמוד</name>
+    <description>מקטע 7 · חניון בתשלום של רט״ג — חניון לילה · בתשלום · כ-380 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-green</styleUrl>
+    <Point><coordinates>35.462532,32.973139</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Hotel</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>חניון לילה נחל עמוד תחתון</name>
+    <description>מקטע 7 · חניון לילה מסודר עם פינות לאוהלים בין העצים וברז מים. החניון מגודר למניעת כניסת פרות. צמוד לכביש ראשי ולכן רועש. — חניון לילה · כ-230 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-green</styleUrl>
+    <Point><coordinates>35.485375,32.912420</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Hotel</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>חניון לילה יער שווייץ</name>
+    <description>מקטע 9 · חניון לילה · כ-10 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-green</styleUrl>
+    <Point><coordinates>35.529778,32.773643</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Hotel</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>רוב רוי</name>
+    <description>מקטע 9 · שינה חינם עבור שביליסטים. יש מקום עם סככה בו ניתן לישון עם או בלי אוהל. מדורות ניתן לעשות אם מביאים את הקרשים. השירותים נקיים. — חניון לילה · כ-80 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-green</styleUrl>
+    <Point><coordinates>35.568926,32.709664</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Hotel</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>גן החיים</name>
+    <description>מקטע 10 · חניון לילה · בתשלום · כ-390 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-green</styleUrl>
+    <Point><coordinates>35.538921,32.689625</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Hotel</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>עין סאני - גן הבר</name>
+    <description>מקטע 10 · נקודת אירוח של שלומי (סאני), ובה מעיין מלאכותי עם בריכת אגירה, בר שתיה, אוהלים אינדיאניים לשביליסטים, ועוד. — חניון לילה · שעות: 24/7 · כ-10 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-green</styleUrl>
+    <Point><coordinates>35.530533,32.685134</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Hotel</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>חניון האלות</name>
+    <description>מקטע 10 · מקום נחמד לחניית לילה — חניון לילה · כ-370 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-green</styleUrl>
+    <Point><coordinates>35.532258,32.675568</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Hotel</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>חניון לילה</name>
+    <description>מקטע 10 · חניון לילה · כ-40 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-green</styleUrl>
+    <Point><coordinates>35.452299,32.657206</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Hotel</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>חניון לילה הר דבורה</name>
+    <description>מקטע 11 · חניון לילה · כ-150 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-green</styleUrl>
+    <Point><coordinates>35.349985,32.700825</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Hotel</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>שיחה בגליל</name>
+    <description>מקטע 12 · מקום ביער ללינה ושיחה על ערכי מגילת העצמאות. במקום סככה, ברז מים, שירותים ומטבחון. — חניון לילה · כ-20 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-green</styleUrl>
+    <Point><coordinates>35.224222,32.762750</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Hotel</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>חניון לילה</name>
+    <description>מקטע 12 · חניון לילה · כ-20 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-green</styleUrl>
+    <Point><coordinates>35.304948,32.748955</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Hotel</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>פינת אסיף</name>
+    <description>מקטע 13 · פינת קפה ומנוחה לשביליסטים לזכר אסיף לוגר. ניתן לישון במקום. — חניון לילה · כ-10 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-green</styleUrl>
+    <Point><coordinates>35.072819,32.742789</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Hotel</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>חניון לילה נחל יגור</name>
+    <description>מקטע 13 · חניון לילה נוח למרגלות הכרמל לפני העלייה המאתגרת בנחל יגור. ברז מים בקיבוץ יגור הסמוך.</description>
+    <styleUrl>#placemark-green</styleUrl>
+    <Point><coordinates>35.075200,32.739200</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Hotel</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>חניון לילה שביל ישראל</name>
+    <description>מקטע 14 · חניון ללא תשלום גישה לרכב יש מים זורמים — חניון לילה · כ-10 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-green</styleUrl>
+    <Point><coordinates>35.058819,32.742805</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Hotel</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>חניון לילה בית היערן</name>
+    <description>מקטע 14 · פינת קפה וישיבה בצל הרבה סינגלים מסביב — חניון לילה · כ-240 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-green</styleUrl>
+    <Point><coordinates>35.052196,32.740791</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Hotel</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>חניון לילה האגם</name>
+    <description>מקטע 14 · בחניון שרותים, שולחנות פיקניק ופחים לגחלים לצד נחל אכזב וצל עצים. — חניון לילה · כ-560 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-green</styleUrl>
+    <Point><coordinates>35.009886,32.722645</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Hotel</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>חניון לילה רקית</name>
+    <description>מקטע 14 · חניון עם שירותים, שולחנות וספסלים נגישים. — חניון לילה · כ-20 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-green</styleUrl>
+    <Point><coordinates>35.012905,32.714344</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Hotel</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>חניון לילה נחל אורן</name>
+    <description>מקטע 14 · חניון לילה · כ-40 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-green</styleUrl>
+    <Point><coordinates>34.976474,32.713907</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Hotel</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>חניון לילה תנועות הנוער</name>
+    <description>מקטע 15 · יער חוף הכרמל - יער עופר מכסה את המורדות המערביים של הכרמל, בין כפר הנוער מאיר שפיה בדרום ונחל מערות בצפון. מדרונות היער משקיפים על נוף מרהיב של מישור חוף הכרמל והים, מרחב שבו יער נטע האדם משתלב בעצי חורש ים תיכוני. — חניון לילה · כ-300 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-green</styleUrl>
+    <Point><coordinates>34.971557,32.646862</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Hotel</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>פארק נחל חדרה</name>
+    <description>מקטע 17 · חניון מוסדר, מים, שירותים וגשר מיתרים יפהפה במעבר לחוף הים.</description>
+    <styleUrl>#placemark-green</styleUrl>
+    <Point><coordinates>34.889500,32.464800</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Hotel</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>חניון לילה גן לאומי מקורות הירקון</name>
+    <description>מקטע 20 · חניון לילה · בתשלום · כ-70 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-green</styleUrl>
+    <Point><coordinates>34.915783,32.113932</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Hotel</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>חניון לילה תל אפק</name>
+    <description>מקטע 20 · חניון חינם לשביליסטים כולל ברז — חניון לילה · כ-140 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-green</styleUrl>
+    <Point><coordinates>34.928927,32.108288</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Hotel</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>חניון הנוער</name>
+    <description>מקטע 22 · במקום מספר משטחי בטון ופח אשפה גדול — חניון לילה · כ-370 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-green</styleUrl>
+    <Point><coordinates>34.950860,31.947686</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Hotel</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>מצפה מודיעין (יער בן שמן)</name>
+    <description>מקטע 22 · חניון רחב ומוצל ביער בן שמן עם ברזיות מים ושולחנות פיקניק.</description>
+    <styleUrl>#placemark-green</styleUrl>
+    <Point><coordinates>34.962500,31.946500</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Hotel</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>חניון לילה</name>
+    <description>מקטע 22 · חניון לילה · כ-50 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-green</styleUrl>
+    <Point><coordinates>34.961667,31.876031</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Hotel</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>מה"ד שלח</name>
+    <description>מקטע 23 · חניון שלח מוסדר לטיולים מוסדיים בלבד — חניון לילה · כ-100 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-green</styleUrl>
+    <Point><coordinates>34.977733,31.840192</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Hotel</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>חניון מח"ל - בורמה</name>
+    <description>מקטע 23 · חניון בין העצים עם הרבה שולחנות ופינות למדורה — חניון לילה · כ-10 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-green</styleUrl>
+    <Point><coordinates>35.022136,31.809348</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Hotel</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>חניון לילה האקליפטוסים הר איתן</name>
+    <description>מקטע 24 · חניון לילה · כ-660 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-green</styleUrl>
+    <Point><coordinates>35.120555,31.773094</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Hotel</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>חניון לילה סעדים</name>
+    <description>מקטע 24 · חניון לילה · כ-330 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-green</styleUrl>
+    <Point><coordinates>35.125673,31.749771</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Hotel</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>חניון לילה עין קובי</name>
+    <description>מקטע 24 · חניון פתוח, ליד דרך רכב, יש ברזיה ושולחנות בצל — חניון לילה · כ-60 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-green</styleUrl>
+    <Point><coordinates>35.118281,31.725354</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Hotel</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>חניון לילה בר גיורא</name>
+    <description>מקטע 25 · חניון לילה · כ-340 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-green</styleUrl>
+    <Point><coordinates>35.083970,31.729169</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Hotel</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>חניון לילה חורבת חנות</name>
+    <description>מקטע 25 · חניון לילה · כ-380 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-green</styleUrl>
+    <Point><coordinates>35.045634,31.711541</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Hotel</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>חניון לילה משואה</name>
+    <description>מקטע 26 · חניון לילה · כ-270 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-green</styleUrl>
+    <Point><coordinates>34.929262,31.669265</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Hotel</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>חניון לילה תל לכיש</name>
+    <description>מקטע 27 · חניון לילה · כ-120 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-green</styleUrl>
+    <Point><coordinates>34.847962,31.562922</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Hotel</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>חניון יער להב (מרכז ג'ו אלון)</name>
+    <description>מקטע 29 · נקודת חנייה והצטיידות במים לפני הכניסה לאזור צפון הנגב.</description>
+    <styleUrl>#placemark-green</styleUrl>
+    <Point><coordinates>34.869500,31.385500</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Hotel</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>יער יתיר (בית היערן)</name>
+    <description>מקטע 30 · היער הנטוע הגדול בישראל, חניון מוסדר וברזי מים – לילה קריר ונוח בקיץ ובאביב.</description>
+    <styleUrl>#placemark-green</styleUrl>
+    <Point><coordinates>35.039000,31.349000</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Hotel</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>חניון לילה</name>
+    <description>מקטע 31 · חניון לילה · שעות: Fr-We 00:00-24:00 · כ-260 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-green</styleUrl>
+    <Point><coordinates>35.126858,31.278056</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Hotel</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>חניון לילה</name>
+    <description>מקטע 32 · חניון לילה · בתשלום · כ-40 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-green</styleUrl>
+    <Point><coordinates>35.269156,31.305770</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Hotel</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>חניון לילה</name>
+    <description>מקטע 32 · חניון לילה · בתשלום · כ-260 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-green</styleUrl>
+    <Point><coordinates>35.271348,31.305106</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Hotel</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>חניון לילה</name>
+    <description>מקטע 32 · חניון לילה · בתשלום · כ-190 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-green</styleUrl>
+    <Point><coordinates>35.270114,31.304497</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Hotel</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>חניון לילה ברכת צפירה</name>
+    <description>מקטע 33 · חניון עם סהרונים וחביות למדורות אך ללא מים. — חניון לילה · כ-50 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-green</styleUrl>
+    <Point><coordinates>35.278508,31.331569</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Hotel</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>חניון לילה לא רשמי</name>
+    <description>מקטע 34 · משטחים נוחים לאוהל בצד דרך העפר. המקום נמצא מחוץ לגן לאומי מצדה ואין בעיה חוקית לישון כאן. — חניון לילה · כ-230 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-green</styleUrl>
+    <Point><coordinates>35.341532,31.323214</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Hotel</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>חניון לילה מצדה מערב</name>
+    <description>מקטע 34 · חניון מסודר ובתשלום. יש שרותים וניתן לקבל עץ למדורה. פינות מסודרת ונפרדות להקמת אוהל עם שולחנות פיקניק ופינת מדורה מסודרת. — חניון לילה · יש מים · בתשלום · כ-250 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-green</styleUrl>
+    <Point><coordinates>35.345703,31.315329</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Hotel</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>חניון לילה נחל מור</name>
+    <description>מקטע 34 · חניון לילה · כ-240 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-green</styleUrl>
+    <Point><coordinates>35.370025,31.255989</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Hotel</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>חניון לילה מלונות ים המלח צפון</name>
+    <description>מקטע 35 · חניון לילה · כ-40 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-green</styleUrl>
+    <Point><coordinates>35.361714,31.205105</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Hotel</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>חניון לילה לוט</name>
+    <description>מקטע 35 · חניון לילה · כ-70 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-green</styleUrl>
+    <Point><coordinates>35.372375,31.127618</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Hotel</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>חניון לילה נחל עמיעז</name>
+    <description>מקטע 36 · חניון קטן בצל עצי השיטה שבצדי הדרך — חניון לילה · כ-70 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-green</styleUrl>
+    <Point><coordinates>35.342635,31.072471</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Hotel</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>חניון לילה מישור עמיעז</name>
+    <description>מקטע 36 · חניון ענק עם סהרונים ללינה בצד הדרומי. עלולות לנשוב בו רוחות חזקות. יש זיהום אור ורעש קל ממפעלי ים המלח. — חניון לילה · כ-40 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-green</styleUrl>
+    <Point><coordinates>35.352350,31.070451</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Hotel</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>חניון לילה נחל תמר</name>
+    <description>מקטע 37 · חניון לילה · שעות: 24/7 · כ-40 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-green</styleUrl>
+    <Point><coordinates>35.271811,31.002828</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Hotel</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>שער המכתש הקטן (חניון לילה)</name>
+    <description>מקטע 37 · חניון לילה בפתח המרשים של נחל חצרה היוצא מהמכתש הקטן. ללא מים – יש להטמין או לסחוב.</description>
+    <styleUrl>#placemark-green</styleUrl>
+    <Point><coordinates>35.222500,30.961500</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Hotel</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>חניון לילה עין ירקעם</name>
+    <description>מקטע 38 · חניון גדול וחדש עם סהרונים ופינות לאוהלים. — חניון לילה · כ-10 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-green</styleUrl>
+    <Point><coordinates>35.038969,30.943518</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Hotel</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>חניון לילה מצפה המכתש</name>
+    <description>מקטע 38 · חניון מסודר וגדול עם סהרונים. יש מכל מים של רט״ג בשביל המטיילים. — חניון לילה · כ-40 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-green</styleUrl>
+    <Point><coordinates>35.151113,30.934355</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Hotel</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>חניון לילה שער אורון</name>
+    <description>מקטע 39 · Parking lot with water taps and tables adjacent to the factory entrance — חניון לילה · כ-680 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-green</styleUrl>
+    <Point><coordinates>35.018143,30.914679</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Hotel</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>חניון לילה נחל מדור</name>
+    <description>מקטע 39 · חניון מדברי שקט בצמוד להר כרבולת המאתגר. ללא מים.</description>
+    <styleUrl>#placemark-green</styleUrl>
+    <Point><coordinates>34.972000,30.881000</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Hotel</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>חניון לא רשמי</name>
+    <description>מקטע 39 · חניון לילה · כ-20 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-green</styleUrl>
+    <Point><coordinates>34.930863,30.861884</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Hotel</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>חניון לילה לא רשמי</name>
+    <description>מקטע 39 · חניון לילה · כ-20 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-green</styleUrl>
+    <Point><coordinates>34.932403,30.858533</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Hotel</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>חניון לילה נחל מדור</name>
+    <description>מקטע 40 · חניון לילה · כ-80 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-green</styleUrl>
+    <Point><coordinates>34.931233,30.841230</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Hotel</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>חניון לילה חוד עקב</name>
+    <description>מקטע 41 · חניון לילה שמעט מוגן מרוח בזכות סוללת עפר. שקט בדרך כלל, יכול להיות קצת עמוס בחגים. במקום מיכל מים של רט״ג ושירותי קומפוסט. — חניון לילה · כ-10 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-green</styleUrl>
+    <Point><coordinates>34.832299,30.836666</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Hotel</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>חניון לילה חורבת שרב</name>
+    <description>מקטע 42 · אין כלום בשטח, אבל מופיע באתר הרט"ג כך שמותר לישון פה — חניון לילה · כ-60 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-green</styleUrl>
+    <Point><coordinates>34.890194,30.737309</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Hotel</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>חניון לילה נחל חווה</name>
+    <description>מקטע 42 · חניון לילה · כ-30 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-green</styleUrl>
+    <Point><coordinates>34.895483,30.729199</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Hotel</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>חניון לילה נחל גוונים</name>
+    <description>מקטע 44 · חניון לילה ללא מים עם מחסות חצובים בסלע האדום. במקום גם שירותים אקולוגים. — חניון לילה · כ-40 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-green</styleUrl>
+    <Point><coordinates>34.917709,30.591590</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Hotel</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>מיצד נקרות וחניון גב חולית</name>
+    <description>מקטע 44 · שרידי מצודה נבטית על דרך הבשמים. חניון לילה סמוך ללא מים.</description>
+    <styleUrl>#placemark-green</styleUrl>
+    <Point><coordinates>35.021000,30.584500</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Hotel</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>חניון לילה חאן בארות</name>
+    <description>מקטע 44 · חניון מוסדר בלב מכתש רמון עם ברזי מים, שירותים ומקלחות – נקודת מילוי קריטית.</description>
+    <styleUrl>#placemark-green</styleUrl>
+    <Point><coordinates>34.918500,30.576500</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Hotel</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>חניון לילה גב חולית</name>
+    <description>מקטע 45 · יש מקום בשפע ועצים לרוב וברז מים ממכל מוטמן של רט״ג. אין קליטה עד הר יהב/ האוכף ליד עין גלד. — חניון לילה · לא לשתייה · כ-50 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-green</styleUrl>
+    <Point><coordinates>35.051423,30.633441</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Hotel</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>חניון לילה נחל צבירה</name>
+    <description>מקטע 45 · יש מקום בשפע ועצים לרוב ללא מים או שירותים — חניון לילה · כ-20 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-green</styleUrl>
+    <Point><coordinates>35.111867,30.632315</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Hotel</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>הפינה של חן</name>
+    <description>מקטע 46 · חניון לילה מרחב למידה ומצפה על שביל ישראל לזכר חן פוגל ז״ל. בחניון ברז מים. — חניון לילה · יש מים · כ-40 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-green</styleUrl>
+    <Point><coordinates>35.175070,30.607082</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Hotel</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>חניון לילה נחל ברק</name>
+    <description>מקטע 48 · חניון הלילה בנחל ברק הוקם לזכרו של ברק רודבסקי מרחובות שנעלם בנהר האפורימק בפרו2003. החניון הוקם על ידי המשפחה חברים ובסיוע רשות הטבע והגנים. בחניון יש ברז מחובר למכל מים לטובת המטיילים. — חניון לילה · כ-70 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-green</styleUrl>
+    <Point><coordinates>35.141666,30.415958</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Hotel</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>חניון לילה נחל ברק / ורדית</name>
+    <description>מקטע 48 · חניון לילה בלב מרחבי פארן. נדרשת הטמנת מים מראש.</description>
+    <styleUrl>#placemark-green</styleUrl>
+    <Point><coordinates>35.095500,30.382000</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Hotel</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>חניון לילה מפגש ציחור-פארן</name>
+    <description>מקטע 48 · חניון לילה · כ-80 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-green</styleUrl>
+    <Point><coordinates>35.009175,30.316264</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Hotel</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>חניון לילה צומת ציחור</name>
+    <description>מקטע 49 · חניון לילה בשטח עם עוקב מים של רט״ג — חניון לילה · כ-380 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-green</styleUrl>
+    <Point><coordinates>34.996916,30.279638</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Hotel</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>חניון לילה צפוני חולות כסוי</name>
+    <description>מקטע 50 · חניון לילה לא גדול ללא הסדרה מיוחדת — חניון לילה · כ-160 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-green</styleUrl>
+    <Point><coordinates>34.987371,29.977134</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Hotel</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>חניון לילה חולות כסוי אמצעי</name>
+    <description>מקטע 50 · אחד משלשה אתרים של חניון לילה חולות כסוי. באתר זה 7 מעגלי לינה לאוהלים עם מצע זיפזיף במעגל החיצוני, משטח גדול לאוהלים במרכז ובורות מדורה רבים. — חניון לילה · כ-480 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-green</styleUrl>
+    <Point><coordinates>34.983268,29.969965</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Hotel</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>חניון לילה מערבי חולות כסוי</name>
+    <description>מקטע 50 · שטח נרחב בצמוד לכביש. מתאים לקבוצות גדולות — חניון לילה · כ-40 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-green</styleUrl>
+    <Point><coordinates>34.976428,29.967406</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Hotel</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>חניון הנוודים</name>
+    <description>מקטע 51 · החאן שהיה במקום נסגר אבל יש ברז וניתן לישון. — חניון לילה · כ-240 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-green</styleUrl>
+    <Point><coordinates>34.993696,29.916508</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Hotel</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>חניון לילה באר מלחן</name>
+    <description>מקטע 52 · חניון לילה עם ברז שמחובר למיכל מים מוטמן. המים במיכל מיועדים לתרמילאים לשתיה בלבד. הרט״ג דואגת למלא את המיכל. — חניון לילה · יש מים · כ-400 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-green</styleUrl>
+    <Point><coordinates>34.923176,29.832560</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Hotel</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>חניון לילה נחל מנגן</name>
+    <description>מקטע 52 · חניון לילה · כ-50 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-green</styleUrl>
+    <Point><coordinates>34.992870,29.806919</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Hotel</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>חניון לילה רחם-עתק</name>
+    <description>מקטע 54 · חניון לילה בשטח. במקום מוצב עוקב מים של רט״ג. — חניון לילה · יש מים · כ-50 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-green</styleUrl>
+    <Point><coordinates>34.956100,29.703936</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Hotel</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>חניון לילה קניון שחורת מערבי</name>
+    <description>מקטע 55 · חניון לילה עם סהרונים ללינה שמיועד למטיילים בשביל ישראל. לקבוצות מיועד החניון המזרחי. ליד החניון נמצא עוקב מים של רט״ג. המים מוחלפים בימי ראשון ורביעי כך שאיכות המים טובה. מטיילים אחרים מתבקשים שלא להשתמש במים אלו, שמיועדים למטיילים בשביל. — חניון לילה · יש מים · כ-30 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-green</styleUrl>
+    <Point><coordinates>34.934530,29.620004</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Hotel</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>חניון לילה הר יהורם</name>
+    <description>מקטע 56 · בחניון יש ברז מים של רט"ג — חניון לילה · כ-250 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-green</styleUrl>
+    <Point><coordinates>34.885157,29.587313</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Hotel</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>חניון לילה הר יהורם - מזרח</name>
+    <description>מקטע 56 · חניון לילה · כ-600 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-green</styleUrl>
+    <Point><coordinates>34.887902,29.585262</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Hotel</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>חניון לילה</name>
+    <description>מקטע 56 · חניון לילה · כ-60 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-green</styleUrl>
+    <Point><coordinates>34.921426,29.510149</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Hotel</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+</Document>
+</kml>

@@ -1,0 +1,907 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+<Document>
+  <name>שבילון · תצפיות</name>
+  <description>99 נקודות לאורך שביל ישראל. נתונים: © תורמי OpenStreetMap (ODbL). לא נבדק בשטח.</description>
+  <visibility>1</visibility>
+  <Style id="placemark-purple">
+    <IconStyle>
+      <color>FFB2249B</color>
+      <Icon>
+        <href>https://omaps.app/placemarks/placemark-purple.png</href>
+      </Icon>
+    </IconStyle>
+  </Style>
+  <Placemark>
+    <name>תצפית לברכות הבניאס</name>
+    <description>מקטע 1 · על השביל בין קלעת נמרוד לבניאס, תצפית לבריכות — תצפית · כ-0 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-purple</styleUrl>
+    <Point><coordinates>35.695846,33.248145</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Viewpoint</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>תצפית רמי ביטמן</name>
+    <description>מקטע 2 · לזכר סגן רמי ביטמן בעל עיטור המופת נפל בקרב מעל הרמה, 10 ביוני 1967. במקום צל ושני ספסלים. — תצפית · כ-300 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-purple</styleUrl>
+    <Point><coordinates>35.681659,33.239396</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Viewpoint</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>גבעת האם</name>
+    <description>מקטע 2 · תצפית · כ-0 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-purple</styleUrl>
+    <Point><coordinates>35.658488,33.211673</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Viewpoint</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>מצפור מצוק רמים</name>
+    <description>מקטע 3 · תצפית · כ-40 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-purple</styleUrl>
+    <Point><coordinates>35.556775,33.200564</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Viewpoint</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>מצפור א"ח</name>
+    <description>מקטע 3 · מצפור על שם אמיר שייך וחי קלומיטי. מקום ממש יפה, מספר שולחנות קק״ל וספסלי ישיבה. — תצפית · כ-20 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-purple</styleUrl>
+    <Point><coordinates>35.557090,33.183031</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Viewpoint</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>מצודת כ"ח (נבי יושע)</name>
+    <description>מקטע 3 · אתר מורשת קרב ותצפית פנורמית מרהיבה על עמק החולה, הגולן והחרמון. יש ברז מים בחניון.</description>
+    <styleUrl>#placemark-purple</styleUrl>
+    <Point><coordinates>35.556500,33.114500</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Viewpoint</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>מצפור אגמון החולה</name>
+    <description>מקטע 3 · תצפית · כ-0 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-purple</styleUrl>
+    <Point><coordinates>35.558151,33.106918</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Viewpoint</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>מצפור קרן נפתלי</name>
+    <description>מקטע 4 · תצפית · כ-200 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-purple</styleUrl>
+    <Point><coordinates>35.564856,33.089794</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Viewpoint</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>מצפור הר נריה</name>
+    <description>מקטע 6 · מצפור לזכרו של יוסף בוקיש עם לוחות הסבר — תצפית · כ-10 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-purple</styleUrl>
+    <Point><coordinates>35.403197,33.002969</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Viewpoint</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>מצפור הלבנון</name>
+    <description>מקטע 6 · המצפור הצפוני של הר מירון שצופה על החרמון ולבנון. לזכר אוריאל פרץ ז״ל. — תצפית · כ-0 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-purple</styleUrl>
+    <Point><coordinates>35.413746,32.999186</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Viewpoint</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>המצפור המערבי הר מירון</name>
+    <description>מקטע 6 · מצפור בנוי עם לוחות הסבר — תצפית · כ-170 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-purple</styleUrl>
+    <Point><coordinates>35.409183,32.997672</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Viewpoint</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>חניון פסגת הר מירון</name>
+    <description>מקטע 6 · שביל הפסגה בגובה 1,200 מטר עם תצפית 360 מעלות לגליל, ללבנון ולכנרת. ברז מים בחניון.</description>
+    <styleUrl>#placemark-purple</styleUrl>
+    <Point><coordinates>35.412000,32.997500</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Viewpoint</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>המצפור המזרחי הר מירון</name>
+    <description>מקטע 6 · תצפית בנויה עם לוחות הסבר ונוף למזרח ולכנרת. — תצפית · כ-0 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-purple</styleUrl>
+    <Point><coordinates>35.416832,32.994637</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Viewpoint</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>תצפית סיפון נחל עמוד</name>
+    <description>מקטע 8 · תצפית · כ-230 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-purple</styleUrl>
+    <Point><coordinates>35.504945,32.887177</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Viewpoint</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>תצפית האלון הגדול</name>
+    <description>מקטע 8 · תצפית · כ-290 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-purple</styleUrl>
+    <Point><coordinates>35.505699,32.886618</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Viewpoint</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>מצפור מינץ</name>
+    <description>מקטע 9 · על שם סמ"ר זהר מינץ, לוחם אגוז שנפל בלבנון — תצפית · כ-100 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-purple</styleUrl>
+    <Point><coordinates>35.498602,32.824122</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Viewpoint</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>מצוק הארבל</name>
+    <description>מקטע 9 · תצפית מהמרשימות בישראל מעל הכנרת והגולן. ירידה אתגרית ביתדות ומצוקים.</description>
+    <styleUrl>#placemark-purple</styleUrl>
+    <Point><coordinates>35.499500,32.824000</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Viewpoint</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>מצפור אל מול כנרת</name>
+    <description>מקטע 9 · מצפור רועי ושביל אל מול כנרת — תצפית · כ-10 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-purple</styleUrl>
+    <Point><coordinates>35.502277,32.823551</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Viewpoint</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>מצפה מערבי</name>
+    <description>מקטע 9 · תצפית · כ-120 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-purple</styleUrl>
+    <Point><coordinates>35.494383,32.822479</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Viewpoint</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>הר הנמלה</name>
+    <description>מקטע 9 · תצפית · כ-240 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-purple</styleUrl>
+    <Point><coordinates>35.517709,32.815156</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Viewpoint</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>מצפור קרל לוץ</name>
+    <description>מקטע 9 · תצפית · כ-30 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-purple</styleUrl>
+    <Point><coordinates>35.530336,32.773720</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Viewpoint</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>מצפה אורון</name>
+    <description>מקטע 9 · המצפור הוקם לזכרו של סמל ראשון אורון שאול, חייל צה"ל שנהרג במבצע "צוק איתן" בשנת 2014 — תצפית · כ-290 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-purple</styleUrl>
+    <Point><coordinates>35.554549,32.746850</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Viewpoint</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>מצפור נעמי שמר</name>
+    <description>מקטע 9 · תצפית · כ-0 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-purple</styleUrl>
+    <Point><coordinates>35.555365,32.729869</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Viewpoint</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>מצפה אודי</name>
+    <description>מקטע 10 · תצפית · כ-10 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-purple</styleUrl>
+    <Point><coordinates>35.530699,32.682166</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Viewpoint</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>החללית</name>
+    <description>מקטע 10 · תצפית · כ-10 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-purple</styleUrl>
+    <Point><coordinates>35.514593,32.676600</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Viewpoint</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>מצפה אלות</name>
+    <description>מקטע 10 · תצפית לזכר חן כנרתי ז"ל, לוחם בסיירת צנחנים שנפל בלבנון. מהתצפית נשקף נוף לעבר רמת פוריה, עמק הירדן והרי הגולן. — תצפית · כ-0 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-purple</styleUrl>
+    <Point><coordinates>35.528856,32.670739</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Viewpoint</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>מצפור הר תבור</name>
+    <description>מקטע 11 · נק' תצפית על הר תבור עם ספסלים וחניה הפסקת קפה עם תצפית — תצפית · כ-10 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-purple</styleUrl>
+    <Point><coordinates>35.368611,32.706628</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Viewpoint</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>פסגת הר תבור</name>
+    <description>מקטע 11 · הר מבודד בגובה 588 מ' עם כנסיית ההשתנות ותצפית היקפית לעמק יזרעאל והגליל התחתון.</description>
+    <styleUrl>#placemark-purple</styleUrl>
+    <Point><coordinates>35.390500,32.687000</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Viewpoint</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>מצפה ריש לקיש</name>
+    <description>מקטע 12 · תצפית · כ-40 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-purple</styleUrl>
+    <Point><coordinates>35.265169,32.759577</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Viewpoint</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>מצפה אורן נח</name>
+    <description>מקטע 12 · תצפית · כ-210 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-purple</styleUrl>
+    <Point><coordinates>35.279502,32.758300</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Viewpoint</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>הכתר</name>
+    <description>מקטע 13 · מצוק הכתר בכרמל, מעל יגור ונחל מעפילים, צופה אל עמק זבולון — תצפית · כ-170 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-purple</styleUrl>
+    <Point><coordinates>35.066429,32.739903</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Viewpoint</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>מצפור דויד איזן</name>
+    <description>מקטע 14 · אתר לזכר לוחמים ממלחמת השחרור ומלחמת ההתשה. סמוך נמצא ברז מים. — תצפית · כ-10 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-purple</styleUrl>
+    <Point><coordinates>35.054488,32.737205</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Viewpoint</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>מגדל התצפית יער עופר</name>
+    <description>מקטע 15 · תצפית · כ-30 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-purple</styleUrl>
+    <Point><coordinates>34.964680,32.650709</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Viewpoint</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>מצפור יעקב</name>
+    <description>מקטע 16 · תצפית · כ-90 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-purple</styleUrl>
+    <Point><coordinates>34.956370,32.574949</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Viewpoint</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>מצפור חוטם</name>
+    <description>מקטע 16 · תצפית נוף יפה למישור החוף הצפוני ברמת הנדיב — תצפית · כ-20 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-purple</styleUrl>
+    <Point><coordinates>34.934735,32.539314</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Viewpoint</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>תצפית מורן ורדי</name>
+    <description>מקטע 16 · תצפית · כ-10 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-purple</styleUrl>
+    <Point><coordinates>34.935908,32.535479</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Viewpoint</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>מצפה עילם</name>
+    <description>מקטע 16 · מצפה לזכר עילם דרמון מבנימינה שנפטר. מצפה מרשים שמשקיף על המחצבה — תצפית · כ-60 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-purple</styleUrl>
+    <Point><coordinates>34.940173,32.531656</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Viewpoint</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>תצפית תחנות הכח אורות רבין</name>
+    <description>מקטע 17 · תצפית · כ-250 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-purple</styleUrl>
+    <Point><coordinates>34.897346,32.464636</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Viewpoint</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>גבעת השלום</name>
+    <description>מקטע 18 · נקודת תצפית אל אגמון פולג והסביבה. פריחה מהממת בחורף. — תצפית · כ-290 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-purple</styleUrl>
+    <Point><coordinates>34.844109,32.255546</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Viewpoint</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>מצפה רועי נגרי</name>
+    <description>מקטע 19 · תצפית · כ-80 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-purple</styleUrl>
+    <Point><coordinates>34.818222,32.224360</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Viewpoint</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>תצפית מזרחית</name>
+    <description>מקטע 19 · תצפית מזרחה אל מחוץ לשמורה — תצפית · כ-60 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-purple</styleUrl>
+    <Point><coordinates>34.819687,32.223229</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Viewpoint</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>מצפור חוף השרון</name>
+    <description>מקטע 19 · תצפית יפה לים מעל הצוק. דק מזמין ישיבה במקום. — תצפית · כ-220 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-purple</styleUrl>
+    <Point><coordinates>34.816098,32.218660</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Viewpoint</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>מצפור הצוק</name>
+    <description>מקטע 19 · תצפית מערבה לים התיכון. ביום בהיר ניתן לראות עד מעבר לאופק! — תצפית · כ-10 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-purple</styleUrl>
+    <Point><coordinates>34.787004,32.130758</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Viewpoint</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>TV lookout</name>
+    <description>מקטע 19 · תצפית · כ-10 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-purple</styleUrl>
+    <Point><coordinates>34.785275,32.126264</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Viewpoint</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>גבעת הספלולים</name>
+    <description>מקטע 21 · תצפית · כ-10 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-purple</styleUrl>
+    <Point><coordinates>34.955327,31.993190</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Viewpoint</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>תל חדיד</name>
+    <description>מקטע 21 · תצפית תל חדיד ;Tel Hadid is located on an isolated hill, 147 metres (482 ft) above sea level south of a tributary of Naḥal Ayalon. It overlooks the central coastal plain of Israel, the Lydda Valley and the Tel Aviv metropolitan area. — תצפית · כ-0 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-purple</styleUrl>
+    <Point><coordinates>34.950830,31.964159</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Viewpoint</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>חורבת רגב</name>
+    <description>מקטע 22 · תצפית · כ-30 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-purple</styleUrl>
+    <Point><coordinates>34.955019,31.911751</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Viewpoint</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>מצפה חן</name>
+    <description>מקטע 22 · תצפית · כ-70 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-purple</styleUrl>
+    <Point><coordinates>34.953862,31.911609</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Viewpoint</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>מצפה משה שעיה</name>
+    <description>מקטע 22 · מצפור עם נוף נהדר בלב השדות ליד שעלבים — תצפית · כ-30 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-purple</styleUrl>
+    <Point><coordinates>34.969154,31.874908</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Viewpoint</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>מצפה לרכבת ולכביש 1</name>
+    <description>מקטע 22 · שמרו על המקום נקי! — תצפית · כ-80 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-purple</styleUrl>
+    <Point><coordinates>34.982427,31.864736</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Viewpoint</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>מצפה שער הגיא</name>
+    <description>מקטע 23 · Scenic point; Observatory — תצפית · כ-20 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-purple</styleUrl>
+    <Point><coordinates>35.018761,31.815043</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Viewpoint</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>תצפית על שער הגיא</name>
+    <description>מקטע 23 · תצפית על כביש 1 ממשלט 21, לא על שביל ישראל — תצפית · כ-80 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-purple</styleUrl>
+    <Point><coordinates>35.035759,31.803615</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Viewpoint</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>מצפור נחל כסלון</name>
+    <description>מקטע 23 · תצפית יפה על נחל כסלון — תצפית · כ-180 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-purple</styleUrl>
+    <Point><coordinates>35.030120,31.775478</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Viewpoint</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>פינת עופר</name>
+    <description>מקטע 24 · תצפית · כ-0 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-purple</styleUrl>
+    <Point><coordinates>35.128161,31.773115</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Viewpoint</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>פשוט מקום</name>
+    <description>מקטע 24 · נקודת תצפית על הרי ירושלים בפארק בגין, שהונגשה לקהל המטיילים. עיגול בטון דקורטיבי מעוטר בציטוטים של הוגי דעות, המשמש למנוחה, ליוגה ולהשראה בטבע — תצפית · כ-20 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-purple</styleUrl>
+    <Point><coordinates>35.110568,31.731502</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Viewpoint</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>תל עזקה (פארק בריטניה)</name>
+    <description>מקטע 25 · תצפית מדהימה על עמק האלה (זירת קרב דוד וגוליית) וחניון לילה נוח בחלק התחתון.</description>
+    <styleUrl>#placemark-purple</styleUrl>
+    <Point><coordinates>34.935500,31.700000</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Viewpoint</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>תל שקלון</name>
+    <description>מקטע 26 · תצפית · כ-10 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-purple</styleUrl>
+    <Point><coordinates>34.934856,31.685878</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Viewpoint</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>מצפה משואה</name>
+    <description>מקטע 26 · תצפית · כ-20 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-purple</styleUrl>
+    <Point><coordinates>34.922649,31.667303</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Viewpoint</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>תל גודד</name>
+    <description>מקטע 26 · הנקודה הגבוהה ביותר בפארק בריטניה מעניקה תצפית מרהיבה על מרחבי הפארק עטורי החורש, על שפלת יהודה והרי חברון. התצפית מערבה מעניקה מבט על מרחבי מישור החוף. יש המזהים את התל עם מורשת גת המקראית, עירו של מיכה הנביא. — תצפית · כ-10 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-purple</styleUrl>
+    <Point><coordinates>34.909769,31.633577</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Viewpoint</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>תל קשת</name>
+    <description>מקטע 28 · תצפית · כ-140 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-purple</styleUrl>
+    <Point><coordinates>34.762893,31.540688</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Viewpoint</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>תל נגילה</name>
+    <description>מקטע 28 · בפסגה - גזע האשל שפעם סימן את התל לנוסעים על כביש 40, ושולחן פיקניק גדול — תצפית · כ-30 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-purple</styleUrl>
+    <Point><coordinates>34.757274,31.502512</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Viewpoint</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>גבעת געת</name>
+    <description>מקטע 29 · תצפית 360 יפיפיה — תצפית · כ-0 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-purple</styleUrl>
+    <Point><coordinates>34.857298,31.393758</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Viewpoint</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>הר הקרמבו</name>
+    <description>מקטע 30 · הר הקרמבו קיבל את שמו בשל צורתו הדומה לקרמבו שמשכו מהאדמה, ממוקם ליד שביל ישראל. השם נקבע ע״י תום רוטשטיין ז״ל שנפל ב6/6/25 בעזה ואהב את המקום. — תצפית · כ-190 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-purple</styleUrl>
+    <Point><coordinates>35.027603,31.343309</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Viewpoint</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>הר חירן</name>
+    <description>מקטע 30 · תצפית · כ-0 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-purple</styleUrl>
+    <Point><coordinates>34.981666,31.343015</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Viewpoint</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>רחבת מאורו אוסטרליץ</name>
+    <description>מקטע 30 · רחבה עם רשימות של תורמים לקק״ל. יש תצפית ליער שחלקה מוסתרת בעצים. — תצפית · כ-10 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-purple</styleUrl>
+    <Point><coordinates>35.032978,31.337981</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Viewpoint</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>הר עמשא</name>
+    <description>מקטע 31 · תצפית · כ-0 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-purple</styleUrl>
+    <Point><coordinates>35.096784,31.330998</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Viewpoint</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>תצפית צפון מזרחית</name>
+    <description>מקטע 32 · תצפית · כ-200 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-purple</styleUrl>
+    <Point><coordinates>35.271259,31.306174</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Viewpoint</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>תצפית אברהם</name>
+    <description>מקטע 32 · תצפית · כ-250 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-purple</styleUrl>
+    <Point><coordinates>35.270815,31.303931</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Viewpoint</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>תצפית מצפור</name>
+    <description>מקטע 32 · תצפית · כ-110 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-purple</styleUrl>
+    <Point><coordinates>35.269315,31.303566</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Viewpoint</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>תצפית דרומית (ליאור)</name>
+    <description>מקטע 32 · תצפית · כ-290 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-purple</styleUrl>
+    <Point><coordinates>35.271199,31.303244</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Viewpoint</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>מצפה חסד</name>
+    <description>מקטע 32 · תצפית · כ-240 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-purple</styleUrl>
+    <Point><coordinates>35.207584,31.266133</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Viewpoint</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>מצפור איתמר אליה</name>
+    <description>מקטע 33 · מצפור על נחל צאלים לזכר איתמר אליה. — תצפית · כ-180 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-purple</styleUrl>
+    <Point><coordinates>35.289688,31.331748</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Viewpoint</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>נקודת הפריצה</name>
+    <description>מקטע 34 · תצפית · כ-180 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-purple</styleUrl>
+    <Point><coordinates>35.352602,31.316425</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Viewpoint</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>המצודה הדרומית</name>
+    <description>מקטע 34 · אתגר מצדה — תצפית · כ-160 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-purple</styleUrl>
+    <Point><coordinates>35.352602,31.312580</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Viewpoint</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>מצפה צורים</name>
+    <description>מקטע 36 · תצפית · כ-10 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-purple</styleUrl>
+    <Point><coordinates>35.311550,31.020916</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Viewpoint</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>ראש מעלה חצרה</name>
+    <description>מקטע 37 · ראש מעלה חצרה — תצפית · כ-20 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-purple</styleUrl>
+    <Point><coordinates>35.213933,30.995206</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Viewpoint</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>מעלה עלי (תצפית המכתש הקטן)</name>
+    <description>מקטע 37 · תצפית בלתי נשכחת מגובה שפת המכתש הקטן אל החולות הצבעוניים.</description>
+    <styleUrl>#placemark-purple</styleUrl>
+    <Point><coordinates>35.175500,30.946500</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Viewpoint</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>ראש מעלה עלי</name>
+    <description>מקטע 37 · תצפית למכתש הקטן — תצפית · כ-10 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-purple</styleUrl>
+    <Point><coordinates>35.159337,30.945846</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Viewpoint</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>הסנפיר הקטן</name>
+    <description>מקטע 38 · שיא הגובה של מסלול הסנפיר הקטן עם תצפית נרחבת למכתש. — תצפית · כ-30 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-purple</styleUrl>
+    <Point><coordinates>35.026218,30.946711</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Viewpoint</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>הסנפיר הגדול</name>
+    <description>מקטע 38 · תצפית למכתש — תצפית · כ-0 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-purple</styleUrl>
+    <Point><coordinates>35.028774,30.945672</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Viewpoint</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>תצפית מפל ימין</name>
+    <description>מקטע 38 · תצפית מעל המפל הגדול של נחל ימין, על מצוקי המפל ניתן לראות נשרים ורחמים — תצפית · כ-240 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-purple</styleUrl>
+    <Point><coordinates>35.076311,30.936057</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Viewpoint</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>ראש מעלה ימין</name>
+    <description>מקטע 38 · ראש מעלה ימין — תצפית · כ-0 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-purple</styleUrl>
+    <Point><coordinates>35.078737,30.932768</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Viewpoint</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>כרבולת</name>
+    <description>מקטע 39 · תצפית · כ-100 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-purple</styleUrl>
+    <Point><coordinates>34.980063,30.906653</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Viewpoint</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>חוד עקב</name>
+    <description>מקטע 41 · אחת הכיפות המפורסמות ביותר בארץ בזכות השביל הלבן העולה אל פיסגתה. הכיפה הפכה להיות אחד הסמלים של שדה בוקר בפרט ובקעת צין בכלל. — תצפית · כ-110 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-purple</styleUrl>
+    <Point><coordinates>34.825062,30.828920</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Viewpoint</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>מצפור גבעת געש</name>
+    <description>מקטע 42 · מצפה בנוי עם לוחות הסבר שצופה על גבעת געש ועל החלק המרכזי של המכתש. — תצפית · כ-70 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-purple</styleUrl>
+    <Point><coordinates>34.873564,30.663844</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Viewpoint</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>מצפור ברק ועמיחי</name>
+    <description>מקטע 43 · נקודת תצפית על שפת מכתש רמון, שהוקמה בשנת 2021 להנצחתם של האחים ברק איטקיס ועמיחי איטקיס, בני מושב שדה ורבורג שבשרון, שנפלו בעת שירותם בצה"ל. ברק שירת כקצין בחיל הים ונפל ב-8 בפברואר 1998 בגיל 20. עמיחי שירת כטייס קרב בחיל האוויר ונפל ב-10 בנובמבר 2010 יח — תצפית · כ-50 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-purple</styleUrl>
+    <Point><coordinates>34.807607,30.609446</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Viewpoint</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>המרפסת התלויה</name>
+    <description>מקטע 43 · תצפית · כ-0 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-purple</styleUrl>
+    <Point><coordinates>34.804417,30.606266</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Viewpoint</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>הר גמל</name>
+    <description>מקטע 43 · הר בצורת גמל המשקיף על מכתש רמון. — תצפית · כ-30 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-purple</styleUrl>
+    <Point><coordinates>34.796620,30.602882</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Viewpoint</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>מצפה עשהאל</name>
+    <description>מקטע 43 · מצפה בבית ספר שדה לזכר עשהאל בן דוד. — תצפית · כ-10 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-purple</styleUrl>
+    <Point><coordinates>34.790837,30.601591</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Viewpoint</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>שן רמון</name>
+    <description>מקטע 43 · תצפית · כ-10 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-purple</styleUrl>
+    <Point><coordinates>34.854424,30.572151</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Viewpoint</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>תצפית נהדרת 360 על המכתש</name>
+    <description>מקטע 44 · בעליה לשיא גובה, מעט מעל המסלול המסומן — תצפית · כ-20 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-purple</styleUrl>
+    <Point><coordinates>34.926513,30.593240</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Viewpoint</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>סדקים</name>
+    <description>מקטע 45 · תצפית · כ-170 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-purple</styleUrl>
+    <Point><coordinates>35.118814,30.622197</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Viewpoint</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>סדקים</name>
+    <description>מקטע 45 · סדקי אשבורן — תצפית · כ-50 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-purple</styleUrl>
+    <Point><coordinates>35.124449,30.619142</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Viewpoint</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>מצפה עמרם</name>
+    <description>מקטע 54 · תצפית · כ-250 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-purple</styleUrl>
+    <Point><coordinates>34.926643,29.654000</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Viewpoint</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>מצפה נחל גשרון</name>
+    <description>מקטע 56 · תצפית · כ-40 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-purple</styleUrl>
+    <Point><coordinates>34.876987,29.577481</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Viewpoint</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>הר יואש והר צפחות</name>
+    <description>מקטע 56 · תצפית ארבע מדינות מרהיבה (ישראל, מצרים, ירדן וערב הסעודית) מעל מפרץ אילת.</description>
+    <styleUrl>#placemark-purple</styleUrl>
+    <Point><coordinates>34.902500,29.556500</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Viewpoint</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>צוקי גשרון</name>
+    <description>מקטע 56 · צוקים תלולים מעל נחל גשרון. התמונה: קער רחבעם. מבט מזרחה מנקודת התצפית. — תצפית · כ-10 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-purple</styleUrl>
+    <Point><coordinates>34.886707,29.544483</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Viewpoint</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>צוק שלו</name>
+    <description>מקטע 56 · תצפית · כ-0 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-purple</styleUrl>
+    <Point><coordinates>34.891755,29.530136</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Viewpoint</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>ראש מעלה בולבוסים</name>
+    <description>מקטע 56 · כשסיני היתה בידי ישראל, ירד מכאן מעלה לנחל גשרון — תצפית · כ-10 מ' מהשביל. מקור: OpenStreetMap, לא נבדק בשטח.</description>
+    <styleUrl>#placemark-purple</styleUrl>
+    <Point><coordinates>34.895615,29.528980</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Viewpoint</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+</Document>
+</kml>

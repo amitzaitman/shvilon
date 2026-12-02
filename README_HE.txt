@@ -10,8 +10,8 @@
 - חיבור ל-Organic Maps: פתיחת כל מקטע או נקודה באפליקציה, וייבוא המסלול אליה.
 
 Organic Maps
-- gpx/shvilon-all.kml  – כל 56 המקטעים כמסלולים + נקודות העניין המובנות (קובץ אחד לייבוא).
-- gpx/shvilon-all.gpx  – אותו תוכן בפורמט GPX.
+- gpx/shvilon-trail.kml – 56 המקטעים כמסלולים.
+- gpx/shvilon-water.kml, -springs, -camps, -supply, -views, -sites – נקודות לפי סוג; כל קובץ נכנס כרשימה נפרדת בצבע משלה.
 - gpx/shvilon-NN.gpx   – מקטע בודד.
 המפות עצמן (אופליין) נמצאות ב-Organic Maps: מתקינים, מורידים את מפת ישראל, ומייבאים את הקובץ.
 

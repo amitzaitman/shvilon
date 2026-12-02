@@ -1,0 +1,133 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+<Document>
+  <name>שבילון · אתרים</name>
+  <description>13 נקודות לאורך שביל ישראל. נתונים: © תורמי OpenStreetMap (ODbL). לא נבדק בשטח.</description>
+  <visibility>1</visibility>
+  <Style id="placemark-brown">
+    <IconStyle>
+      <color>FF334680</color>
+      <Icon>
+        <href>https://omaps.app/placemarks/placemark-brown.png</href>
+      </Icon>
+    </IconStyle>
+  </Style>
+  <Placemark>
+    <name>תל דן – בית אוסישקין</name>
+    <description>מקטע 2 · נקודת ההתחלה הוותיקה של שביל ישראל בקיבוץ דן (במפות כאן מקטע 1 מתחיל בקופות החרמון). מים זורמים, שירותים וצל מלא.</description>
+    <styleUrl>#placemark-brown</styleUrl>
+    <Point><coordinates>35.652000,33.249000</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Sights</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>טחנת הנזירים (נחל ציפורי)</name>
+    <description>מקטע 13 · מבנה טחנת קמח עתיק מרשים על גדת נחל ציפורי הזורם.</description>
+    <styleUrl>#placemark-brown</styleUrl>
+    <Point><coordinates>35.149500,32.765200</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Sights</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>גשר הצבים (נחל אלכסנדר)</name>
+    <description>מקטע 17 · אתר תצפית על צבי הים הרכים של נחל אלכסנדר, ברזיות מים ושולחנות פיקניק.</description>
+    <styleUrl>#placemark-brown</styleUrl>
+    <Point><coordinates>34.882500,32.391000</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Sights</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>גן לאומי אפולוניה (תל ארשף)</name>
+    <description>מקטע 19 · מבצר צלבני על מצוק הכורכר מעל הים התיכון. תצפית שקיעה אדירה.</description>
+    <styleUrl>#placemark-brown</styleUrl>
+    <Point><coordinates>34.806500,32.195200</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Sights</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>מגדל צדק (מגדל אפק)</name>
+    <description>מקטע 21 · מצודה מרשימה מעל ראש העין ובריכת החורף המשוקמת. ברז מים ומרכז מבקרים.</description>
+    <styleUrl>#placemark-brown</styleUrl>
+    <Point><coordinates>34.956500,32.081500</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Sights</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>מערות בית גוברין (מערת הפעמון)</name>
+    <description>מקטע 27 · מתחם מערות חצובות אדיר בגיר הרך. מים ושירותים בכניסה לגן הלאומי.</description>
+    <styleUrl>#placemark-brown</styleUrl>
+    <Point><coordinates>34.896500,31.601500</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Sights</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>תל לכיש</name>
+    <description>מקטע 27 · עיר מבוצרת מקראית מרשימה עם שערים עתיקים ותצפית לשפלת יהודה.</description>
+    <styleUrl>#placemark-brown</styleUrl>
+    <Point><coordinates>34.849000,31.565000</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Sights</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>תל ערד</name>
+    <description>מקטע 31 · גן לאומי עם עיר כנענית ומצודה יהודאית, חאן כנעני ללינה וברזי מים.</description>
+    <styleUrl>#placemark-brown</styleUrl>
+    <Point><coordinates>35.125000,31.281000</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Sights</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>החולות הצבעוניים (המכתש הגדול)</name>
+    <description>מקטע 38 · חניון יום ולילה במרכז המכתש הגדול עם אבן חול צבעונית.</description>
+    <styleUrl>#placemark-brown</styleUrl>
+    <Point><coordinates>35.016500,30.946000</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Sights</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>עין סהרונים ופרסת נקרות</name>
+    <description>מקטע 44 · נביעה מליחה קלה, חאן נבטי עתיק ומעוק פרסת נקרות המרשים.</description>
+    <styleUrl>#placemark-brown</styleUrl>
+    <Point><coordinates>34.936500,30.599000</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Sights</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>קניון נחל ברק</name>
+    <description>מקטע 47 · מעוק קניוני מסעיר עם סולמות ויתדות, ובחורף גם גבי מים.</description>
+    <styleUrl>#placemark-brown</styleUrl>
+    <Point><coordinates>35.099000,30.408500</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Sights</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>קניון שחורת</name>
+    <description>מקטע 54 · קניון גרניט שחור ודרמטי בהרי אילת עם חניון לילה בפתחו (ללא מים).</description>
+    <styleUrl>#placemark-brown</styleUrl>
+    <Point><coordinates>34.950500,29.644500</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Sights</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+  <Placemark>
+    <name>בית ספר שדה אילת – סיום שביל ישראל</name>
+    <description>מקטע 56 · הנקודה הדרומית ביותר של שביל ישראל על שפת ים סוף! מים, צל וחגיגת סיום.</description>
+    <styleUrl>#placemark-brown</styleUrl>
+    <Point><coordinates>34.922500,29.514500</coordinates></Point>
+    <ExtendedData xmlns:mwm="https://omaps.app">
+      <mwm:icon>Sights</mwm:icon>
+    </ExtendedData>
+  </Placemark>
+</Document>
+</kml>

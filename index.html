@@ -336,10 +336,12 @@
           <div><strong>המפות עצמן ב-Organic Maps</strong> – חינם, אופליין, על בסיס OpenStreetMap. שבילון נותן את 56 המקטעים, המסלול ונקודות העניין.</div>
           <ol style="margin:8px 0 0;padding-inline-start:18px;font-size:12px;color:#cbd5e1;line-height:1.6;">
             <li>התקן Organic Maps והורד בה את מפת ישראל.</li>
-            <li>לחץ "כל השביל" ובחר לפתוח / לייבא ב-Organic Maps.</li>
+            <li>לחץ על שכבה למטה ובחר לפתוח / לייבא ב-Organic Maps. כל שכבה נכנסת כרשימה נפרדת בצבע משלה, שאפשר להדליק ולכבות.</li>
           </ol>
           <div class="maps-summary-actions">
-            <button class="btn btn-amber btn-sm" onclick="sendFileToApp('gpx/shvilon-all.kml','shvilon-all.kml','application/vnd.google-earth.kml+xml')">📲 כל השביל ל-Organic Maps</button>
+            <span class="om-layers" style="display:contents;"></span>
+          </div>
+          <div class="maps-summary-actions">
             <button class="btn btn-primary btn-sm" onclick="openNearestSectionMap()">🎯 מקטע קרוב</button>
             <a class="btn btn-sm" href="https://omaps.app/get" target="_blank" rel="noopener">התקנת Organic Maps</a>
           </div>
@@ -450,11 +452,10 @@
 
         <div class="tool-card">
           <h3>📲 Organic Maps</h3>
-          <p>קובץ אחד עם 56 המקטעים כמסלולים ועם כל נקודות העניין המובנות. אחרי הייבוא הכול זמין ב-Organic Maps בלי קליטה.</p>
+          <p>כל שכבה היא רשימה נפרדת ב-Organic Maps, בצבע משלה, שאפשר להדליק ולכבות. אחרי הייבוא הכול זמין שם בלי קליטה.</p>
           <div style="display:flex;gap:6px;flex-wrap:wrap;">
-            <button class="btn btn-amber" onclick="sendFileToApp('gpx/shvilon-all.kml','shvilon-all.kml','application/vnd.google-earth.kml+xml')">📲 כל השביל (KML)</button>
-            <button class="btn" onclick="sendFileToApp('gpx/shvilon-all.gpx','shvilon-all.gpx','application/gpx+xml')">כל השביל (GPX)</button>
-            <button class="btn" onclick="sendMyPoisToApp()">כל הנקודות (GPX)</button>
+            <span class="om-layers" style="display:contents;"></span>
+            <button class="btn btn-sm" onclick="sendMyPoisToApp()">⭐ הנקודות האישיות שלי</button>
             <a class="btn" href="https://omaps.app/get" target="_blank" rel="noopener">התקנה</a>
           </div>
         </div>
@@ -763,6 +764,7 @@
 
       if (window.L) initMap();
       renderMapsGrid();
+      renderOmLayers();
       renderPoiList();
       if (map) renderPoiMarkers();
       refreshOfflineStats();
@@ -1507,8 +1509,8 @@
     /* =========================================================================
        9. OFFLINE PRE-CACHE & STATS
        ========================================================================= */
-    function poisGpxText() {
-      const wpts = POIS.map(p => `  <wpt lat="${p.lat}" lon="${p.lng}"><name>${escapeXml(p.name)}</name><desc>${escapeXml(p.description || '')}</desc></wpt>`).join('\n');
+    function poisGpxText(list) {
+      const wpts = (list || POIS).map(p => `  <wpt lat="${p.lat}" lon="${p.lng}"><name>${escapeXml(p.name)}</name><desc>${escapeXml(p.description || '')}</desc></wpt>`).join('\n');
       return `<?xml version="1.0" encoding="UTF-8"?>\n<gpx version="1.1" creator="Shvilon" xmlns="http://www.topografix.com/GPX/1/1">\n${wpts}\n</gpx>`;
     }
     // Hand a file to another app (Organic Maps): share sheet where supported, plain download otherwise.
@@ -1537,7 +1539,17 @@
       }
     }
     function sendMyPoisToApp() {
-      shareOrDownload(new Blob([poisGpxText()], { type: 'application/gpx+xml' }), 'shvilon_pois.gpx', 'application/gpx+xml');
+      const mine = POIS.filter(p => p.source !== 'osm' && p.source !== 'built-in');
+      if (!mine.length) { showToast('אין עדיין נקודות אישיות או מיובאות.'); return; }
+      shareOrDownload(new Blob([poisGpxText(mine)], { type: 'application/gpx+xml' }), 'shvilon_my_points.gpx', 'application/gpx+xml');
+    }
+    function renderOmLayers() {
+      const layers = Array.isArray(window.SHVIL_LAYERS) ? window.SHVIL_LAYERS : [];
+      const html = layers.map(l => {
+        const fname = l.file.split('/').pop();
+        return `<button class="btn ${l.id === 'trail' ? 'btn-amber' : ''} btn-sm" onclick="sendFileToApp('${l.file}','${fname}','application/vnd.google-earth.kml+xml')">${l.emoji} ${l.name} (${l.count})</button>`;
+      }).join('');
+      document.querySelectorAll('.om-layers').forEach(el => { el.innerHTML = html; });
     }
 
     async function refreshOfflineStats() {
