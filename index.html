@@ -1,0 +1,1607 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <meta name="theme-color" content="#0f766e" />
+  <title>שביל אופליין v2 – מפות שטח, עמוד ענן ו-56 מפות שביל ישראל</title>
+  <link rel="manifest" href="./manifest.webmanifest" />
+  <link rel="apple-touch-icon" href="./icons/icon-180.png" />
+  <link rel="icon" href="./icons/icon-192.png" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="mobile-web-app-capable" content="yes" />
+  <!-- Local-first Leaflet CSS with automatic CDN fallback -->
+  <link rel="stylesheet" href="./vendor/leaflet/leaflet.css" onerror="this.onerror=null;this.href='https://unpkg.com/leaflet@1.9.4/dist/leaflet.css';" />
+  <style>
+    :root {
+      --bg: #0b1220;
+      --panel: #111a2e;
+      --panel-2: #18233b;
+      --border: #253452;
+      --text: #f1f5f9;
+      --muted: #94a3b8;
+      --accent: #14b8a6;
+      --accent-dark: #0f766e;
+      --amber: #f59e0b;
+      --blue: #38bdf8;
+      --red: #ef4444;
+      --green: #22c55e;
+      --radius: 12px;
+      --sidebar-w: 400px;
+    }
+    * { box-sizing: border-box; }
+    html, body {
+      margin: 0; padding: 0; height: 100%; width: 100%;
+      font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Heebo", Arial, sans-serif;
+      background: var(--bg); color: var(--text); overflow: hidden;
+    }
+
+    .app-shell { display: flex; height: 100vh; width: 100vw; position: relative; }
+    .sidebar {
+      width: var(--sidebar-w); min-width: var(--sidebar-w);
+      height: 100%; background: var(--panel); border-left: 1px solid var(--border);
+      display: flex; flex-direction: column; z-index: 900;
+      transition: transform 0.25s ease;
+    }
+    .map-stage { flex: 1; position: relative; height: 100%; background: #0f172a; }
+    #map { width: 100%; height: 100%; z-index: 1; }
+
+    .brand-bar {
+      padding: 12px 14px; border-bottom: 1px solid var(--border);
+      display: flex; align-items: center; justify-content: space-between; gap: 8px;
+      background: linear-gradient(135deg, #0f172a 0%, #112a33 100%);
+    }
+    .brand-title { display: flex; align-items: center; gap: 10px; }
+    .brand-logo {
+      width: 36px; height: 36px; border-radius: 10px;
+      background: linear-gradient(135deg, var(--accent), #0284c7);
+      display: grid; place-items: center; font-size: 19px; flex-shrink: 0;
+      box-shadow: 0 4px 12px rgba(20,184,166,0.3);
+    }
+    .brand-title h1 { margin: 0; font-size: 16px; font-weight: 800; letter-spacing: -0.2px; }
+    .brand-title small { display: block; font-size: 11px; color: var(--muted); }
+    .status-pill {
+      font-size: 11px; font-weight: 700; padding: 4px 9px; border-radius: 999px;
+      background: rgba(34,197,94,0.16); color: #86efac; border: 1px solid rgba(34,197,94,0.35);
+      white-space: nowrap;
+    }
+    .status-pill.offline {
+      background: rgba(245,158,11,0.18); color: #fcd34d; border-color: rgba(245,158,11,0.4);
+    }
+
+    .tabs {
+      display: grid; grid-template-columns: repeat(3, 1fr);
+      border-bottom: 1px solid var(--border); background: #0e1628;
+    }
+    .tab-btn {
+      border: none; background: transparent; color: var(--muted);
+      padding: 11px 6px; font-size: 13px; font-weight: 700; cursor: pointer;
+      border-bottom: 2px solid transparent; transition: all 0.15s;
+    }
+    .tab-btn:hover { color: var(--text); background: rgba(255,255,255,0.03); }
+    .tab-btn.active {
+      color: var(--accent); border-bottom-color: var(--accent);
+      background: rgba(20,184,166,0.08);
+    }
+
+    .tab-body { flex: 1; overflow-y: auto; padding: 12px; display: none; }
+    .tab-body.active { display: block; }
+    .tab-body::-webkit-scrollbar { width: 6px; }
+    .tab-body::-webkit-scrollbar-thumb { background: #2d3e61; border-radius: 999px; }
+
+    .search-row { display: flex; gap: 6px; margin-bottom: 10px; }
+    .input, select, textarea {
+      width: 100%; background: var(--panel-2); color: var(--text);
+      border: 1px solid var(--border); border-radius: 9px;
+      padding: 8px 11px; font-size: 13px; font-family: inherit; outline: none;
+    }
+    .input:focus, select:focus, textarea:focus { border-color: var(--accent); }
+
+    .chips { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 9px; }
+    .chip {
+      border: 1px solid var(--border); background: var(--panel-2); color: var(--muted);
+      padding: 5px 10px; border-radius: 999px; font-size: 11.5px; font-weight: 600;
+      cursor: pointer; transition: all 0.15s;
+    }
+    .chip.active {
+      background: rgba(20,184,166,0.2); color: #5eead4; border-color: var(--accent);
+    }
+
+    .btn {
+      display: inline-flex; align-items: center; justify-content: center; gap: 6px;
+      border: 1px solid var(--border); background: var(--panel-2); color: var(--text);
+      padding: 8px 12px; border-radius: 9px; font-size: 12.5px; font-weight: 700;
+      cursor: pointer; transition: all 0.15s; font-family: inherit; text-decoration: none;
+    }
+    .btn:hover { background: #223150; border-color: #3a517d; }
+    .btn-primary { background: var(--accent-dark); border-color: var(--accent); color: #fff; }
+    .btn-primary:hover { background: #0d9488; }
+    .btn-amber { background: rgba(245,158,11,0.18); border-color: rgba(245,158,11,0.5); color: #fcd34d; }
+    .btn-amber:hover { background: rgba(245,158,11,0.28); }
+    .btn-danger { background: rgba(239,68,68,0.16); border-color: rgba(239,68,68,0.45); color: #fca5a5; }
+    .btn-sm { padding: 5px 9px; font-size: 11.5px; }
+    .btn-block { width: 100%; }
+
+    .maps-summary {
+      background: rgba(20,184,166,0.09); border: 1px solid rgba(20,184,166,0.28);
+      border-radius: var(--radius); padding: 10px 12px; margin-bottom: 10px;
+      font-size: 12px; line-height: 1.5;
+    }
+    .maps-summary-actions { display: flex; gap: 6px; margin-top: 8px; flex-wrap: wrap; }
+    .maps-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 9px; }
+    .map-card {
+      background: var(--panel-2); border: 1px solid var(--border);
+      border-radius: 10px; overflow: hidden; cursor: pointer;
+      transition: transform 0.15s, border-color 0.15s; display: flex; flex-direction: column;
+    }
+    .map-card:hover { transform: translateY(-2px); border-color: var(--accent); }
+    .map-thumb-wrap {
+      position: relative; width: 100%; aspect-ratio: 4 / 3; background: #0b1220; overflow: hidden;
+    }
+    .map-thumb-wrap img { width: 100%; height: 100%; object-fit: cover; display: block; }
+    .map-sec-badge {
+      position: absolute; top: 6px; right: 6px;
+      background: rgba(15,23,42,0.88); color: #5eead4; border: 1px solid rgba(20,184,166,0.6);
+      font-size: 11px; font-weight: 800; padding: 2px 7px; border-radius: 999px;
+    }
+    .map-reg-badge {
+      position: absolute; bottom: 5px; left: 5px;
+      background: rgba(15,23,42,0.8); color: #e2e8f0; font-size: 10px; padding: 2px 6px; border-radius: 6px;
+    }
+    .map-card-info { padding: 7px 8px; }
+    .map-card-title {
+      font-size: 11.5px; font-weight: 700; line-height: 1.35; color: var(--text);
+      display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden;
+    }
+
+    .poi-list { display: flex; flex-direction: column; gap: 8px; }
+    .poi-card {
+      background: var(--panel-2); border: 1px solid var(--border);
+      border-radius: 10px; padding: 10px 11px; cursor: pointer;
+      transition: border-color 0.15s, background 0.15s;
+    }
+    .poi-card:hover { border-color: var(--accent); background: #1d2b48; }
+    .poi-head { display: flex; align-items: flex-start; justify-content: space-between; gap: 8px; }
+    .poi-name { font-size: 13.5px; font-weight: 800; }
+    .poi-cat {
+      font-size: 11px; padding: 2px 7px; border-radius: 999px; white-space: nowrap;
+      background: rgba(56,189,248,0.15); color: #7dd3fc;
+    }
+    .src-badge {
+      font-size: 10.5px; padding: 1px 6px; border-radius: 6px; font-weight: 700;
+      background: rgba(245,158,11,0.18); color: #fcd34d;
+    }
+    .poi-meta {
+      display: flex; flex-wrap: wrap; gap: 6px; margin-top: 5px; font-size: 11px; color: var(--muted);
+    }
+    .poi-desc { margin-top: 6px; font-size: 12px; color: #cbd5e1; line-height: 1.45; }
+    .poi-actions { display: flex; gap: 6px; margin-top: 8px; flex-wrap: wrap; }
+
+    .tool-card {
+      background: var(--panel-2); border: 1px solid var(--border);
+      border-radius: var(--radius); padding: 12px; margin-bottom: 10px;
+    }
+    .tool-card h3 { margin: 0 0 6px 0; font-size: 13.5px; display: flex; align-items: center; gap: 6px; }
+    .tool-card p { margin: 0 0 9px 0; font-size: 12px; color: var(--muted); line-height: 1.5; }
+    .progress-bar {
+      width: 100%; height: 8px; background: #0b1220; border-radius: 999px;
+      overflow: hidden; margin-top: 8px; display: none;
+    }
+    .progress-fill {
+      height: 100%; width: 0%; background: linear-gradient(90deg, var(--accent), #38bdf8);
+      transition: width 0.2s;
+    }
+
+    .map-top-bar {
+      position: absolute; top: 12px; left: 12px; right: 12px; z-index: 600;
+      display: flex; align-items: center; justify-content: space-between;
+      pointer-events: none; gap: 8px; flex-wrap: wrap;
+    }
+    .map-control-group {
+      display: flex; gap: 6px; pointer-events: auto; flex-wrap: wrap; align-items: center;
+      background: rgba(17,26,46,0.92); backdrop-filter: blur(8px);
+      padding: 6px; border-radius: 12px; border: 1px solid var(--border);
+      box-shadow: 0 6px 20px rgba(0,0,0,0.35);
+    }
+    .layer-select {
+      background: #0f172a; color: var(--text); border: 1px solid var(--border);
+      border-radius: 8px; padding: 6px 10px; font-size: 12.5px; font-weight: 700;
+      cursor: pointer; font-family: inherit;
+    }
+    .mobile-menu-btn { display: none; }
+
+    .map-bottom-hud {
+      position: absolute; bottom: 16px; left: 14px; z-index: 600;
+      background: rgba(15,23,42,0.92); backdrop-filter: blur(8px);
+      border: 1px solid var(--border); border-radius: 10px;
+      padding: 7px 12px; font-size: 11.5px; color: #cbd5e1;
+      display: flex; align-items: center; gap: 11px; flex-wrap: wrap;
+      box-shadow: 0 4px 16px rgba(0,0,0,0.35);
+    }
+    .mode-banner {
+      position: absolute; top: 68px; left: 50%; transform: translateX(-50%); z-index: 650;
+      background: rgba(15,118,110,0.96); color: #fff; border: 1px solid #5eead4;
+      padding: 8px 16px; border-radius: 999px; font-size: 13px; font-weight: 700;
+      display: none; align-items: center; gap: 10px; box-shadow: 0 8px 24px rgba(0,0,0,0.4);
+    }
+
+    .viewer-modal {
+      position: fixed; inset: 0; z-index: 2000; background: rgba(5,10,20,0.97);
+      display: none; flex-direction: column;
+    }
+    .viewer-modal.open { display: flex; }
+    .viewer-header {
+      padding: 10px 14px; background: #0f172a; border-bottom: 1px solid var(--border);
+      display: flex; align-items: center; justify-content: space-between; gap: 10px; flex-wrap: wrap;
+    }
+    .viewer-title { font-size: 14.5px; font-weight: 800; }
+    .viewer-title span { color: var(--accent); margin-left: 6px; }
+    .viewer-tools { display: flex; align-items: center; gap: 6px; flex-wrap: wrap; }
+    .viewer-canvas {
+      flex: 1; position: relative; overflow: hidden; background: #070c17;
+      cursor: grab; touch-action: none; display: flex; align-items: center; justify-content: center;
+    }
+    .viewer-canvas:active { cursor: grabbing; }
+    .viewer-img {
+      max-width: none; max-height: none; user-select: none; -webkit-user-drag: none;
+      transform-origin: center center; will-change: transform;
+      box-shadow: 0 12px 45px rgba(0,0,0,0.7);
+    }
+    .viewer-footer {
+      padding: 8px 14px; background: #0f172a; border-top: 1px solid var(--border);
+      display: flex; align-items: center; justify-content: space-between; gap: 10px;
+      font-size: 12px; color: var(--muted); flex-wrap: wrap;
+    }
+
+    .dialog-backdrop {
+      position: fixed; inset: 0; z-index: 2100; background: rgba(0,0,0,0.7);
+      display: none; align-items: center; justify-content: center; padding: 16px;
+    }
+    .dialog-backdrop.open { display: flex; }
+    .dialog-box {
+      width: 100%; max-width: 440px; background: var(--panel);
+      border: 1px solid var(--border); border-radius: 14px; padding: 16px;
+      box-shadow: 0 20px 50px rgba(0,0,0,0.6);
+    }
+    .dialog-box h3 { margin: 0 0 12px 0; font-size: 16px; }
+    .field { margin-bottom: 10px; }
+    .field label { display: block; font-size: 12px; color: var(--muted); margin-bottom: 4px; font-weight: 600; }
+    .dialog-actions { display: flex; justify-content: flex-end; gap: 8px; margin-top: 14px; }
+
+    .toast {
+      position: fixed; bottom: 22px; left: 50%; transform: translateX(-50%);
+      z-index: 3000; background: #0f172a; color: #f8fafc;
+      border: 1px solid var(--accent); padding: 10px 18px; border-radius: 999px;
+      font-size: 13px; font-weight: 700; box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+      opacity: 0; pointer-events: none; transition: opacity 0.25s;
+    }
+    .toast.show { opacity: 1; }
+
+    .sec-pin {
+      background: #0f172a; color: #f8fafc; border: 2px solid #f59e0b;
+      border-radius: 999px; font-size: 10.5px; font-weight: 800;
+      display: grid; place-items: center; box-shadow: 0 2px 8px rgba(0,0,0,0.5);
+    }
+    .poi-pin {
+      border-radius: 50%; border: 2px solid #fff; display: grid; place-items: center;
+      font-size: 13px; box-shadow: 0 3px 10px rgba(0,0,0,0.45);
+    }
+    .leaflet-popup-content-wrapper {
+      background: #111a2e; color: #f1f5f9; border: 1px solid #334155; border-radius: 12px;
+      direction: rtl; text-align: right;
+    }
+    .leaflet-popup-tip { background: #111a2e; }
+    .leaflet-popup-content { margin: 11px 13px; font-family: inherit; }
+
+    @media (max-width: 860px) {
+      .sidebar {
+        position: fixed; top: 0; right: 0; bottom: 0; width: 88vw; max-width: 395px; min-width: 0;
+        transform: translateX(100%); box-shadow: -10px 0 35px rgba(0,0,0,0.6);
+      }
+      .sidebar.open { transform: translateX(0); }
+      .mobile-menu-btn { display: inline-flex; }
+    }
+  </style>
+</head>
+<body>
+  <div class="app-shell">
+    <!-- Sidebar -->
+    <aside class="sidebar open" id="sidebar">
+      <div class="brand-bar">
+        <div class="brand-title">
+          <div class="brand-logo">🧭</div>
+          <div>
+            <h1>שביל אופליין <span style="font-size:11px;color:#5eead4;">v2</span></h1>
+            <small>56 מפות שביל • עמוד ענן • OSM • רשת ישראל</small>
+          </div>
+        </div>
+        <div style="display:flex;align-items:center;gap:6px;">
+          <span class="status-pill" id="netStatus">מחובר</span>
+          <button class="btn btn-sm mobile-menu-btn" onclick="toggleSidebar(false)">✕</button>
+        </div>
+      </div>
+
+      <nav class="tabs">
+        <button class="tab-btn active" data-tab="maps" onclick="switchTab('maps')">🗺️ מפות (56)</button>
+        <button class="tab-btn" data-tab="pois" onclick="switchTab('pois')">📍 נקודות (<span id="poiCountBadge">0</span>)</button>
+        <button class="tab-btn" data-tab="tools" onclick="switchTab('tools')">⚙️ אופליין וסנכרון</button>
+      </nav>
+
+      <!-- TAB 1: Built-in 56 Israel Trail Maps -->
+      <section class="tab-body active" id="tab-maps">
+        <div class="maps-summary">
+          <div><strong>כל 56 מפות שביל ישראל מובנות בפנים</strong> (איכות גבוהה + סימונים וקטוריים, ללא צורך בהעלאה).</div>
+          <div class="maps-summary-actions">
+            <button class="btn btn-primary btn-sm" onclick="openNearestSectionMap()">🎯 מפת מקטע קרובה</button>
+            <button class="btn btn-amber btn-sm" onclick="precacheAllMaps()">📥 נעילת 56 מפות לאופליין</button>
+          </div>
+          <div class="progress-bar" id="cacheProgressBar"><div class="progress-fill" id="cacheProgressFill"></div></div>
+          <div id="cacheProgressText" style="font-size:11px;color:#94a3b8;margin-top:4px;display:none;"></div>
+        </div>
+
+        <div class="search-row">
+          <input class="input" id="mapSearchInput" placeholder="חפש מקטע (1–56) או שם מקום (מירון, רמון, תמנע)..." oninput="renderMapsGrid()" />
+        </div>
+
+        <div class="chips" id="regionChips">
+          <button class="chip active" data-region="all" onclick="setRegionFilter('all')">הכל (56)</button>
+          <button class="chip" data-region="צפון" onclick="setRegionFilter('צפון')">צפון</button>
+          <button class="chip" data-region="כרמל ושרון" onclick="setRegionFilter('כרמל ושרון')">כרמל ושרון</button>
+          <button class="chip" data-region="מרכז וירושלים" onclick="setRegionFilter('מרכז וירושלים')">מרכז וירושלים</button>
+          <button class="chip" data-region="נגב" onclick="setRegionFilter('נגב')">נגב</button>
+          <button class="chip" data-region="הרי אילת" onclick="setRegionFilter('הרי אילת')">הרי אילת</button>
+        </div>
+
+        <div class="maps-grid" id="mapsGrid"></div>
+      </section>
+
+      <!-- TAB 2: Offline POIs (Amud Anan + OSM + Built-in + Custom) -->
+      <section class="tab-body" id="tab-pois">
+        <div class="search-row">
+          <input class="input" id="poiSearchInput" placeholder="חפש נקודה, עמוד ענן, מעיין, נ.צ. או הערה..." oninput="renderPoiList()" />
+          <button class="btn btn-primary btn-sm" onclick="startAddPoiMode()" title="הוסף נקודה אישית על המפה">➕ נקודה</button>
+        </div>
+
+        <div class="chips" id="poiSourceChips">
+          <button class="chip active" data-src="all" onclick="setPoiSource('all')">כל המקורות</button>
+          <button class="chip" data-src="amudanan" onclick="setPoiSource('amudanan')">☁️ עמוד ענן</button>
+          <button class="chip" data-src="osm" onclick="setPoiSource('osm')">🌍 OSM</button>
+          <button class="chip" data-src="built-in" onclick="setPoiSource('built-in')">🥾 שביל ישראל</button>
+          <button class="chip" data-src="user" onclick="setPoiSource('user')">⭐ אישי</button>
+        </div>
+
+        <div class="chips" id="poiCatChips">
+          <button class="chip active" data-cat="all" onclick="setPoiCat('all')">הכל</button>
+          <button class="chip" data-cat="spring" onclick="setPoiCat('spring')">💧 מעיינות</button>
+          <button class="chip" data-cat="camp" onclick="setPoiCat('camp')">⛺ חניונים</button>
+          <button class="chip" data-cat="viewpoint" onclick="setPoiCat('viewpoint')">⛰️ תצפיות</button>
+          <button class="chip" data-cat="site" onclick="setPoiCat('site')">🏛️ אתרים</button>
+          <button class="chip" data-cat="supply" onclick="setPoiCat('supply')">🛒 הצטיידות</button>
+          <button class="chip" id="chipWaterOnly" onclick="toggleWaterFilter()">🚰 מים בלבד</button>
+          <button class="chip" id="chipVisitedOnly" onclick="toggleVisitedFilter()">✅ ביקרתי</button>
+        </div>
+
+        <div class="poi-list" id="poiList"></div>
+      </section>
+
+      <!-- TAB 3: Offline Area Tiles, Coordinate Jump, OSM/Amud Anan Sync & GPX -->
+      <section class="tab-body" id="tab-tools">
+        <div class="tool-card">
+          <h3>🎯 קפיצה לפי נ.צ. (רשת ישראל ITM או WGS84)</h3>
+          <p>הקלד נ.צ. ברשת ישראל החדשה (למשל <code>220334 630626</code>) או קואורדינטות GPS (למשל <code>31.768, 35.213</code>).</p>
+          <div class="search-row" style="margin-bottom:0;">
+            <input class="input" id="coordJumpInput" placeholder="220334 630626 או 31.768, 35.213" />
+            <button class="btn btn-primary btn-sm" onclick="jumpToCoordinate()">קפוץ</button>
+          </div>
+        </div>
+
+        <div class="tool-card">
+          <h3>🗺️ הורדת אריחי מפה לאזור הנוכחי (לאופליין בנייד)</h3>
+          <p>מוריד ושומר בזיכרון הדפדפן את כל אריחי המפה הפתוחה של האזור המוצג כרגע על המסך, כדי שתוכל לנווט ללא קליטה גם על מפת ה-OSM/Israel Hiking.</p>
+          <div style="display:flex;gap:6px;align-items:center;margin-bottom:8px;">
+            <label style="font-size:12px;color:var(--muted);white-space:nowrap;">טווח זום:</label>
+            <select id="tileZoomRange" style="padding:6px 8px;">
+              <option value="10-13">זום 10–13 (אזורי – קל ומהיר)</option>
+              <option value="11-14" selected>זום 11–14 (פירוט שטח מומלץ)</option>
+              <option value="12-15">זום 12–15 (תקריב שבילים – לאזור קטן)</option>
+            </select>
+          </div>
+          <div style="display:flex;gap:6px;">
+            <button class="btn btn-primary" style="flex:1;" id="btnDownloadTiles" onclick="downloadVisibleTilesOffline()">⬇️ הורד אזור נוכחי לאופליין</button>
+            <button class="btn btn-danger btn-sm" id="btnStopTiles" style="display:none;" onclick="abortTileDownload=true">עצור</button>
+          </div>
+          <div class="progress-bar" id="tileProgressBar"><div class="progress-fill" id="tileProgressFill"></div></div>
+          <div id="tileProgressText" style="font-size:11px;color:#94a3b8;margin-top:4px;display:none;"></div>
+        </div>
+
+        <div class="tool-card">
+          <h3>🌍 שליפת נקודות מ-OpenStreetMap לאזור המפה</h3>
+          <p>שולף מעיינות, ברזיות, חניוני לילה, תצפיות, מערות ופסגות באזור המסך ושומר ב-IndexedDB לאופליין.</p>
+          <button class="btn btn-primary btn-block" id="btnFetchOsm" onclick="fetchOsmPoisInView()">⬇️ שלוף נקודות OSM באזור המפה</button>
+        </div>
+
+        <div class="tool-card">
+          <h3>☁️ ייבוא נקודות עמוד ענן (KML / GPX / JSON) וגיבוי</h3>
+          <p>תומך בייבוא קבצי KML (פורמט היצוא של עמוד ענן), GPX ו-GeoJSON אל מאגר האופליין. לסנכרון אוטומטי רחב מעמוד ענן ו-OSM, הרץ במחשב את <code>sync_windows.bat</code> או <code>sync_offline_data.py</code>.</p>
+          <input type="file" id="poiImportInput" accept=".kml,.gpx,.geojson,.json" style="display:none" onchange="handlePoiFileImport(event)" />
+          <div style="display:flex;gap:6px;flex-wrap:wrap;">
+            <button class="btn btn-amber" onclick="document.getElementById('poiImportInput').click()">📂 ייבוא KML / GPX / JSON</button>
+            <button class="btn" onclick="exportPoisJson()">📤 גיבוי JSON</button>
+            <button class="btn" onclick="exportPoisGpx()">📤 ייצוא GPX</button>
+          </div>
+        </div>
+
+        <div class="tool-card">
+          <h3>📡 הקלטת מסלול GPS וייצוא GPX</h3>
+          <div id="trackStats" style="font-size:12px;color:#5eead4;margin-bottom:8px;font-weight:700;">לא מוקלט מסלול כרגע</div>
+          <div style="display:flex;gap:6px;flex-wrap:wrap;">
+            <button class="btn btn-primary" id="btnRecordTrack" onclick="toggleTrackRecording()">⏺️ התחל הקלטה</button>
+            <button class="btn" onclick="exportRecordedGpx()">💾 ייצוא GPX</button>
+            <button class="btn btn-danger btn-sm" onclick="clearRecordedTrack()">🗑️ נקה</button>
+          </div>
+        </div>
+
+        <div class="tool-card">
+          <h3>📦 מצב אחסון אופליין</h3>
+          <p id="offlineStatsText">בודק מצב Cache מקומי...</p>
+          <div style="display:flex;gap:6px;flex-wrap:wrap;">
+            <button class="btn btn-amber btn-sm" onclick="precacheAllMaps()">📥 נעל 56 מפות</button>
+            <button class="btn btn-sm" onclick="refreshOfflineStats()">🔄 רענן</button>
+          </div>
+        </div>
+      </section>
+    </aside>
+
+    <!-- Map Area -->
+    <main class="map-stage">
+      <div class="map-top-bar">
+        <div class="map-control-group">
+          <button class="btn btn-primary btn-sm mobile-menu-btn" onclick="toggleSidebar(true)">☰ תפריט ומפות</button>
+          <select class="layer-select" id="baseLayerSelect" onchange="changeBaseLayer(this.value)">
+            <option value="ihm">🥾 Israel Hiking Map (עברית)</option>
+            <option value="topo">🏔️ OpenTopoMap (טופוגרפי)</option>
+            <option value="osm">🗺️ OpenStreetMap</option>
+            <option value="sat">🛰️ תצלום לוויין</option>
+            <option value="local_ihm">💾 אריחים מקומיים (tiles/ihm)</option>
+          </select>
+          <button class="btn btn-sm" id="btnToggleTrail" onclick="toggleTrailLayer()" style="border-color:var(--amber);color:#fcd34d;">🟠 שביל</button>
+          <button class="btn btn-sm" id="btnTogglePois" onclick="togglePoiLayer()" style="border-color:var(--accent);color:#5eead4;">📍 נקודות</button>
+        </div>
+
+        <div class="map-control-group">
+          <button class="btn btn-sm" onclick="locateUser()" title="מיקום GPS חי">📍 GPS</button>
+          <button class="btn btn-sm" onclick="openNearestSectionMap()" title="פתח את מפת המקטע הקרובה">🗺️ מפת מקטע קרובה</button>
+          <button class="btn btn-sm" id="btnMeasure" onclick="toggleMeasureMode()" title="מדידת מרחק">📏 מרחק</button>
+          <button class="btn btn-sm" onclick="startAddPoiMode()" title="הוסף נקודה על המפה">➕ נקודה</button>
+        </div>
+      </div>
+
+      <div class="mode-banner" id="modeBanner">
+        <span id="modeBannerText"></span>
+        <button class="btn btn-sm" onclick="cancelActiveMode()" style="background:#0f172a;border-color:#fff;">סיום</button>
+      </div>
+
+      <div id="map"></div>
+
+      <div class="map-bottom-hud" id="mapHud">
+        <span id="hudItm" style="color:#fcd34d;font-weight:700;">נ.צ. ישראל (ITM): —</span>
+        <span id="hudCoords">WGS84: 31.5500, 35.0500</span>
+        <span id="hudNearest">מקטע קרוב: —</span>
+        <span id="hudMeasure" style="display:none;color:#5eead4;font-weight:700;"></span>
+      </div>
+    </main>
+  </div>
+
+  <!-- Fullscreen Interactive Viewer for the 56 Bundled Maps -->
+  <div class="viewer-modal" id="viewerModal">
+    <div class="viewer-header">
+      <div class="viewer-title">
+        <span id="viewerSecNum">מקטע 1</span>
+        <strong id="viewerSecTitle"></strong>
+      </div>
+      <div class="viewer-tools">
+        <button class="btn btn-sm" onclick="viewerStep(-1)">➡️ קודם</button>
+        <button class="btn btn-sm" onclick="viewerStep(1)">הבא ⬅️</button>
+        <button class="btn btn-sm" onclick="viewerZoom(1.3)">➕</button>
+        <button class="btn btn-sm" onclick="viewerZoom(1/1.3)">➖</button>
+        <button class="btn btn-sm" onclick="viewerRotate()">🔄 סובב</button>
+        <button class="btn btn-sm" onclick="viewerReset()">⛶ התאם</button>
+        <button class="btn btn-primary btn-sm" onclick="jumpToSectionOnMap()">📍 למפה</button>
+        <button class="btn btn-danger btn-sm" onclick="closeViewer()">✕ סגור</button>
+      </div>
+    </div>
+    <div class="viewer-canvas" id="viewerCanvas">
+      <img id="viewerImg" class="viewer-img" alt="מפת מקטע שביל ישראל" />
+    </div>
+    <div class="viewer-footer">
+      <span>גלגלת / צביטה לזום • גרירה להזזה • לחיצה כפולה להגדלה</span>
+      <span id="viewerZoomLabel">100%</span>
+    </div>
+  </div>
+
+  <!-- Add / Edit POI Dialog -->
+  <div class="dialog-backdrop" id="poiDialog">
+    <div class="dialog-box">
+      <h3 id="poiDialogTitle">הוספת נקודת עניין לאופליין</h3>
+      <input type="hidden" id="editPoiId" />
+      <div class="field">
+        <label>שם הנקודה</label>
+        <input class="input" id="poiNameInput" placeholder="למשל: עין שוקו / חניון לילה..." />
+      </div>
+      <div class="field" style="display:grid;grid-template-columns:1fr 1fr;gap:8px;">
+        <div>
+          <label>קטגוריה</label>
+          <select id="poiCatInput">
+            <option value="spring">💧 מעיין / מים</option>
+            <option value="camp">⛺ חניון לילה</option>
+            <option value="viewpoint">⛰️ תצפית</option>
+            <option value="site">🏛️ אתר / עתיקות</option>
+            <option value="supply">🛒 הצטיידות</option>
+            <option value="custom">⭐ נקודה אישית</option>
+          </select>
+        </div>
+        <div>
+          <label>מאפיינים</label>
+          <div style="display:flex;gap:10px;padding-top:8px;font-size:12.5px;">
+            <label style="display:inline-flex;align-items:center;gap:4px;margin:0;color:var(--text);">
+              <input type="checkbox" id="poiWaterInput" /> 💧 מים
+            </label>
+            <label style="display:inline-flex;align-items:center;gap:4px;margin:0;color:var(--text);">
+              <input type="checkbox" id="poiShadeInput" /> 🌳 צל
+            </label>
+          </div>
+        </div>
+      </div>
+      <div class="field" style="display:grid;grid-template-columns:1fr 1fr;gap:8px;">
+        <div>
+          <label>קו רוחב (Lat)</label>
+          <input class="input" id="poiLatInput" type="number" step="0.00001" />
+        </div>
+        <div>
+          <label>קו אורך (Lng)</label>
+          <input class="input" id="poiLngInput" type="number" step="0.00001" />
+        </div>
+      </div>
+      <div class="field">
+        <label>תיאור והערות שטח</label>
+        <textarea id="poiDescInput" rows="3" placeholder="מצב המים, גישה, הערות עמוד ענן..."></textarea>
+      </div>
+      <div class="dialog-actions">
+        <button class="btn" onclick="closePoiDialog()">ביטול</button>
+        <button class="btn btn-primary" onclick="savePoiFromDialog()">💾 שמור לאופליין</button>
+      </div>
+    </div>
+  </div>
+
+  <div class="toast" id="toast"></div>
+
+  <!-- Pre-bundled offline data -->
+  <script src="./app_data.js"></script>
+  <!-- Local-first Leaflet JS with automatic CDN fallback -->
+  <script>
+    (function loadLeaflet() {
+      function boot() { if (window.startShvilApp) window.startShvilApp(); }
+      const s = document.createElement('script');
+      s.src = './vendor/leaflet/leaflet.js';
+      s.onload = boot;
+      s.onerror = function() {
+        const cdn = document.createElement('script');
+        cdn.src = 'https://unpkg.com/leaflet@1.9.4/dist/leaflet.js';
+        cdn.crossOrigin = '';
+        cdn.onload = boot;
+        cdn.onerror = function() {
+          document.getElementById('map').innerHTML =
+            '<div style="padding:32px;text-align:center;color:#fcd34d;"><h3>אין חיבור אינטרנט וספריית Leaflet טרם הורדה מקומית</h3><p>ניתן עדיין לפתוח ולנווט בכל 56 מפות שביל ישראל ונקודות העניין בתפריט הצד. להורדת Leaflet מקומית לעבודה מנותקת לחלוטין, הרץ פעם אחת את <code>sync_windows.bat</code> או <code>python sync_offline_data.py --vendor</code>.</p></div>';
+          boot();
+        };
+        document.head.appendChild(cdn);
+      };
+      document.head.appendChild(s);
+    })();
+  </script>
+
+  <script>
+    /* =========================================================================
+       1. ACCURATE WGS84 <-> ITM (NEW ISRAEL GRID - EPSG:2039) CONVERTER
+       ========================================================================= */
+    function wgs84ToItm(latDeg, lonDeg) {
+      const a = 6378137.0, f = 1 / 298.257222101, e2 = 2 * f - f * f;
+      const lat = latDeg * Math.PI / 180, lon = lonDeg * Math.PI / 180;
+      const N = a / Math.sqrt(1 - e2 * Math.sin(lat) ** 2);
+      const X = N * Math.cos(lat) * Math.cos(lon);
+      const Y = N * Math.cos(lat) * Math.sin(lon);
+      const Z = N * (1 - e2) * Math.sin(lat);
+
+      const dx = 24.0024, dy = 17.1032, dz = 17.8444;
+      const rx = (0.33077 / 3600) * Math.PI / 180;
+      const ry = (1.85269 / 3600) * Math.PI / 180;
+      const rz = (-1.66969 / 3600) * Math.PI / 180;
+      const s = 1 - 5.4248e-6;
+      const X2 = dx + s * (X - rz * Y + ry * Z);
+      const Y2 = dy + s * (rz * X + Y - rx * Z);
+      const Z2 = dz + s * (-ry * X + rx * Y + Z);
+
+      const p = Math.hypot(X2, Y2);
+      const lon2 = Math.atan2(Y2, X2);
+      let lat2 = Math.atan2(Z2, p * (1 - e2));
+      for (let i = 0; i < 5; i++) {
+        const N2 = a / Math.sqrt(1 - e2 * Math.sin(lat2) ** 2);
+        lat2 = Math.atan2(Z2 + e2 * N2 * Math.sin(lat2), p);
+      }
+
+      const lat0 = 31.73439361111111 * Math.PI / 180;
+      const lon0 = 35.20451694444444 * Math.PI / 180;
+      const k0 = 1.0000067, FE = 219529.584, FN = 626907.390, ep2 = e2 / (1 - e2);
+      const Mfunc = (phi) => a * (
+        (1 - e2/4 - 3*e2**2/64 - 5*e2**3/256) * phi
+        - (3*e2/8 + 3*e2**2/32 + 45*e2**3/1024) * Math.sin(2*phi)
+        + (15*e2**2/256 + 45*e2**3/1024) * Math.sin(4*phi)
+        - (35*e2**3/3072) * Math.sin(6*phi)
+      );
+      const Ntm = a / Math.sqrt(1 - e2 * Math.sin(lat2) ** 2);
+      const T = Math.tan(lat2) ** 2, C = ep2 * Math.cos(lat2) ** 2;
+      const A = Math.cos(lat2) * (lon2 - lon0);
+      const E = FE + k0 * Ntm * (A + (1 - T + C)*A**3/6 + (5 - 18*T + T**2 + 72*C - 58*ep2)*A**5/120);
+      const Nout = FN + k0 * (Mfunc(lat2) - Mfunc(lat0) + Ntm * Math.tan(lat2) * (
+        A**2/2 + (5 - T + 9*C + 4*C**2)*A**4/24 + (61 - 58*T + T**2 + 600*C - 330*ep2)*A**6/720
+      ));
+      return { e: Math.round(E), n: Math.round(Nout) };
+    }
+
+    function itmToWgs84(E, N) {
+      // Fast Newton refinement using wgs84ToItm (~0.1m precision)
+      let lat = 31.73439 + (N - 626907.39) / 110900;
+      let lng = 35.20452 + (E - 219529.58) / (111320 * Math.cos(lat * Math.PI / 180));
+      for (let i = 0; i < 6; i++) {
+        const cur = wgs84ToItm(lat, lng);
+        lat += (N - cur.n) / 110900;
+        lng += (E - cur.e) / (111320 * Math.cos(lat * Math.PI / 180));
+      }
+      return { lat, lng };
+    }
+
+    /* =========================================================================
+       2. STATE & INDEXEDDB
+       ========================================================================= */
+    const CAT_META = {
+      spring:    { label: 'מעיין / מים', icon: '💧', color: '#0284c7' },
+      camp:      { label: 'חניון לילה',  icon: '⛺', color: '#16a34a' },
+      viewpoint: { label: 'תצפית',       icon: '⛰️', color: '#9333ea' },
+      site:      { label: 'אתר',         icon: '🏛️', color: '#d97706' },
+      supply:    { label: 'הצטיידות',    icon: '🛒', color: '#e11d48' },
+      custom:    { label: 'אישי',        icon: '⭐', color: '#14b8a6' },
+    };
+    const SRC_LABELS = {
+      amudanan: '☁️ עמוד ענן',
+      osm: '🌍 OSM',
+      'built-in': '🥾 שביל',
+      user: '⭐ אישי',
+      import: '📂 מיובא',
+    };
+
+    let MAPS = Array.isArray(window.SHVIL_MAPS) ? window.SHVIL_MAPS : [];
+    let POIS = [];
+    let db = null;
+
+    let activeRegion = 'all';
+    let activePoiCat = 'all';
+    let activePoiSource = 'all';
+    let waterOnly = false;
+    let visitedOnly = false;
+
+    let map = null, baseLayers = {}, currentBaseLayer = null, currentBaseKey = 'ihm';
+    let trailLayerGroup, poiLayerGroup, measureLayerGroup, trackLayerGroup;
+    let showTrail = true, showPois = true;
+
+    let userLatLng = null, userMarker = null, userAccuracyCircle = null, watchId = null;
+    let activeMode = null, measurePoints = [];
+    let isRecording = false, recordedCoords = [], recordStartTime = null, recordTimer = null;
+    let abortTileDownload = false;
+
+    function openDb() {
+      return new Promise((resolve, reject) => {
+        const req = indexedDB.open('ShvilOfflineDB_v2', 1);
+        req.onupgradeneeded = (e) => {
+          const d = e.target.result;
+          if (!d.objectStoreNames.contains('pois')) d.createObjectStore('pois', { keyPath: 'id' });
+        };
+        req.onsuccess = () => resolve(req.result);
+        req.onerror = () => reject(req.error);
+      });
+    }
+    const dbGetAllPois = () => new Promise((res, rej) => {
+      const r = db.transaction('pois', 'readonly').objectStore('pois').getAll();
+      r.onsuccess = () => res(r.result || []); r.onerror = () => rej(r.error);
+    });
+    const dbPutPoi = (poi) => new Promise((res, rej) => {
+      const tx = db.transaction('pois', 'readwrite'); tx.objectStore('pois').put(poi);
+      tx.oncomplete = () => res(); tx.onerror = () => rej(tx.error);
+    });
+    const dbPutManyPois = (items) => new Promise((res, rej) => {
+      const tx = db.transaction('pois', 'readwrite'); const st = tx.objectStore('pois');
+      items.forEach(i => st.put(i)); tx.oncomplete = () => res(); tx.onerror = () => rej(tx.error);
+    });
+    const dbDeletePoi = (id) => new Promise((res, rej) => {
+      const tx = db.transaction('pois', 'readwrite'); tx.objectStore('pois').delete(id);
+      tx.oncomplete = () => res(); tx.onerror = () => rej(tx.error);
+    });
+
+    /* =========================================================================
+       3. BOOTSTRAP
+       ========================================================================= */
+    window.startShvilApp = async function initApp() {
+      updateNetStatus();
+      window.addEventListener('online', updateNetStatus);
+      window.addEventListener('offline', updateNetStatus);
+
+      if ('serviceWorker' in navigator && location.protocol.startsWith('http')) {
+        navigator.serviceWorker.register('./sw.js').catch(() => {});
+      }
+      if (!MAPS.length) {
+        try { MAPS = await (await fetch('./maps_manifest.json')).json(); } catch {}
+      }
+
+      // Sync pre-bundled POIs (including any newly synced Amud Anan / OSM points from sync_offline_data.py)
+      let seed = Array.isArray(window.SHVIL_POIS) ? window.SHVIL_POIS : [];
+      if (!seed.length) { try { seed = await (await fetch('./pois.json')).json(); } catch {} }
+
+      try {
+        db = await openDb();
+        const stored = await dbGetAllPois();
+        const byId = new Map(stored.map(p => [p.id, p]));
+        const newFromSeed = [];
+        for (const sp of seed) {
+          if (!byId.has(sp.id)) {
+            const enriched = { visited: false, note: '', source: 'built-in', ...sp };
+            byId.set(enriched.id, enriched);
+            newFromSeed.push(enriched);
+          }
+        }
+        if (newFromSeed.length) await dbPutManyPois(newFromSeed);
+        POIS = Array.from(byId.values());
+      } catch {
+        POIS = seed.map(p => ({ visited: false, note: '', source: 'built-in', ...p }));
+      }
+
+      if (window.L) initMap();
+      renderMapsGrid();
+      renderPoiList();
+      if (map) renderPoiMarkers();
+      refreshOfflineStats();
+      initViewerGestures();
+    };
+
+    function updateNetStatus() {
+      const el = document.getElementById('netStatus');
+      el.textContent = navigator.onLine ? 'מחובר' : 'מצב אופליין';
+      el.classList.toggle('offline', !navigator.onLine);
+    }
+
+    /* =========================================================================
+       4. MAP & LAYERS
+       ========================================================================= */
+    const TILE_URLS = {
+      ihm: 'https://israelhiking.osm.org.il/Hebrew/Tiles/{z}/{x}/{y}.png',
+      topo: 'https://a.tile.opentopomap.org/{z}/{x}/{y}.png',
+      osm: 'https://tile.openstreetmap.org/{z}/{x}/{y}.png',
+      sat: 'https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/{z}/{y}/{x}',
+      local_ihm: './tiles/ihm/{z}/{x}/{y}.png',
+    };
+
+    function initMap() {
+      map = L.map('map', { center: [31.55, 35.05], zoom: 8, zoomControl: false });
+      L.control.zoom({ position: 'bottomright' }).addTo(map);
+      L.control.scale({ metric: true, imperial: false, position: 'bottomright' }).addTo(map);
+
+      baseLayers = {
+        ihm: L.tileLayer(TILE_URLS.ihm, { maxZoom: 16, attribution: '© Israel Hiking Map & OSM' }),
+        topo: L.tileLayer('https://{s}.tile.opentopomap.org/{z}/{x}/{y}.png', { maxZoom: 17, attribution: '© OpenTopoMap' }),
+        osm: L.tileLayer(TILE_URLS.osm, { maxZoom: 19, attribution: '© OpenStreetMap' }),
+        sat: L.tileLayer(TILE_URLS.sat, { maxZoom: 18, attribution: '© Esri Imagery' }),
+        local_ihm: L.tileLayer(TILE_URLS.local_ihm, { maxZoom: 16, attribution: 'Local Offline Tiles' }),
+      };
+      currentBaseLayer = baseLayers.ihm.addTo(map);
+
+      trailLayerGroup = L.layerGroup().addTo(map);
+      poiLayerGroup = L.layerGroup().addTo(map);
+      measureLayerGroup = L.layerGroup().addTo(map);
+      trackLayerGroup = L.layerGroup().addTo(map);
+
+      drawTrailSectionsOnMap();
+      map.on('moveend', updateHud);
+      map.on('mousemove', (e) => updateCoordsHud(e.latlng.lat, e.latlng.lng));
+      map.on('click', handleMapClick);
+      updateHud();
+    }
+
+    function changeBaseLayer(key) {
+      if (!map) return;
+      currentBaseKey = key;
+      if (currentBaseLayer) map.removeLayer(currentBaseLayer);
+      currentBaseLayer = baseLayers[key].addTo(map);
+    }
+
+    function drawTrailSectionsOnMap() {
+      trailLayerGroup.clearLayers();
+      if (!MAPS.length) return;
+      const coords = MAPS.map(m => [m.lat, m.lng]);
+      L.polyline(coords, { color: '#ffffff', weight: 5, opacity: 0.7 }).addTo(trailLayerGroup);
+      L.polyline(coords, { color: '#f97316', weight: 3, opacity: 0.95, dashArray: '8, 6' }).addTo(trailLayerGroup);
+
+      MAPS.forEach(sec => {
+        const icon = L.divIcon({
+          className: '',
+          html: `<div class="sec-pin" style="width:24px;height:24px;">${sec.section}</div>`,
+          iconSize: [24, 24], iconAnchor: [12, 12]
+        });
+        const marker = L.marker([sec.lat, sec.lng], { icon }).addTo(trailLayerGroup);
+        marker.bindPopup(`
+          <div style="min-width:205px;">
+            <div style="font-size:11px;color:#5eead4;font-weight:700;">שביל ישראל • ${sec.region}</div>
+            <div style="font-size:14px;font-weight:800;margin:3px 0 6px;">מקטע ${sec.section}: ${sec.title}</div>
+            <img src="./${sec.thumb}" style="width:100%;border-radius:8px;margin-bottom:8px;cursor:pointer;border:1px solid #334155;" onclick="openViewer(${sec.section})" />
+            <button class="btn btn-primary btn-sm btn-block" onclick="openViewer(${sec.section})">🗺️ פתח מפת מקטע ${sec.section}</button>
+          </div>
+        `);
+      });
+    }
+
+    function toggleTrailLayer() {
+      if (!map) return;
+      showTrail = !showTrail;
+      document.getElementById('btnToggleTrail').style.opacity = showTrail ? '1' : '0.45';
+      showTrail ? trailLayerGroup.addTo(map) : map.removeLayer(trailLayerGroup);
+    }
+
+    function togglePoiLayer() {
+      if (!map) return;
+      showPois = !showPois;
+      document.getElementById('btnTogglePois').style.opacity = showPois ? '1' : '0.45';
+      showPois ? poiLayerGroup.addTo(map) : map.removeLayer(poiLayerGroup);
+    }
+
+    function updateCoordsHud(lat, lng) {
+      const itm = wgs84ToItm(lat, lng);
+      document.getElementById('hudItm').textContent = `נ.צ. ישראל (ITM): ${itm.e} / ${itm.n}`;
+      document.getElementById('hudCoords').textContent = `WGS84: ${lat.toFixed(4)}, ${lng.toFixed(4)}`;
+    }
+
+    function updateHud() {
+      if (!map) return;
+      const c = map.getCenter();
+      updateCoordsHud(c.lat, c.lng);
+      const nearest = findNearestSection(c.lat, c.lng);
+      if (nearest) {
+        document.getElementById('hudNearest').innerHTML =
+          `מקטע קרוב: <a href="#" onclick="openViewer(${nearest.section});return false;" style="color:#5eead4;font-weight:700;text-decoration:none;">#${nearest.section} (${nearest.title})</a>`;
+      }
+    }
+
+    function jumpToCoordinate() {
+      const raw = (document.getElementById('coordJumpInput').value || '').trim();
+      const nums = raw.match(/-?\d+(\.\d+)?/g);
+      if (!nums || nums.length < 2) { showToast('הזן שני מספרים (למשל 220334 630626 או 31.768, 35.213)'); return; }
+      const a = parseFloat(nums[0]), b = parseFloat(nums[1]);
+      let lat, lng;
+      if (a > 100000 && b > 100000) {
+        // ITM E / N (handle reversed order N / E gracefully too)
+        const e = a < b ? a : b;
+        const n = a < b ? b : a;
+        const res = itmToWgs84(e, n);
+        lat = res.lat; lng = res.lng;
+      } else {
+        lat = a; lng = b;
+      }
+      if (!map) return;
+      map.setView([lat, lng], 14);
+      L.popup().setLatLng([lat, lng]).setContent(`<strong>נ.צ. שנבחר</strong><br/>ITM: ${wgs84ToItm(lat, lng).e} / ${wgs84ToItm(lat, lng).n}<br/>WGS84: ${lat.toFixed(5)}, ${lng.toFixed(5)}`).openOn(map);
+      toggleSidebar(false);
+    }
+
+    /* =========================================================================
+       5. BUILT-IN 56 MAPS GRID & VIEWER
+       ========================================================================= */
+    function setRegionFilter(region) {
+      activeRegion = region;
+      document.querySelectorAll('#regionChips .chip').forEach(c => c.classList.toggle('active', c.dataset.region === region));
+      renderMapsGrid();
+    }
+
+    function renderMapsGrid() {
+      const q = (document.getElementById('mapSearchInput').value || '').trim().toLowerCase();
+      const filtered = MAPS.filter(m => {
+        if (activeRegion !== 'all' && m.region !== activeRegion) return false;
+        if (!q) return true;
+        return String(m.section) === q || `מקטע ${m.section}`.includes(q) ||
+               m.title.toLowerCase().includes(q) || m.region.toLowerCase().includes(q);
+      });
+      const grid = document.getElementById('mapsGrid');
+      if (!filtered.length) {
+        grid.innerHTML = `<div style="grid-column:1/-1;text-align:center;color:var(--muted);padding:24px;font-size:13px;">לא נמצאו מקטעים תואמים.</div>`;
+        return;
+      }
+      grid.innerHTML = filtered.map(m => `
+        <div class="map-card" onclick="openViewer(${m.section})">
+          <div class="map-thumb-wrap">
+            <img src="./${m.thumb}" alt="מפת מקטע ${m.section}" loading="lazy" />
+            <span class="map-sec-badge">#${m.section}</span>
+            <span class="map-reg-badge">${m.region}</span>
+          </div>
+          <div class="map-card-info"><div class="map-card-title">${m.title}${m.length_km ? ` · ${m.length_km} ק"מ` : ''}</div></div>
+        </div>
+      `).join('');
+    }
+
+    function haversineKm(lat1, lng1, lat2, lng2) {
+      const R = 6371, dLat = (lat2 - lat1) * Math.PI / 180, dLng = (lng2 - lng1) * Math.PI / 180;
+      const a = Math.sin(dLat/2)**2 + Math.cos(lat1*Math.PI/180)*Math.cos(lat2*Math.PI/180)*Math.sin(dLng/2)**2;
+      return R * 2 * Math.atan2(Math.sqrt(a), Math.sqrt(1 - a));
+    }
+
+    function findNearestSection(lat, lng) {
+      if (!MAPS.length) return null;
+      let best = MAPS[0], bestDist = Infinity;
+      for (const m of MAPS) {
+        const d = haversineKm(lat, lng, m.lat, m.lng);
+        if (d < bestDist) { bestDist = d; best = m; }
+      }
+      return best;
+    }
+
+    function openNearestSectionMap() {
+      const ref = userLatLng ? { lat: userLatLng.lat, lng: userLatLng.lng } : (map ? map.getCenter() : { lat: 31.55, lng: 35.05 });
+      const nearest = findNearestSection(ref.lat, ref.lng);
+      if (!nearest) return;
+      showToast(`נפתחה מפת מקטע ${nearest.section} (${nearest.title})`);
+      openViewer(nearest.section);
+    }
+
+    let viewerCurrentSec = 1, vScale = 1, vBaseScale = 1, vTx = 0, vTy = 0, vRot = 0;
+
+    function openViewer(secNum) {
+      const sec = MAPS.find(m => m.section === Number(secNum));
+      if (!sec) return;
+      viewerCurrentSec = sec.section;
+      document.getElementById('viewerSecNum').textContent = `מקטע ${sec.section} / ${MAPS.length}`;
+      document.getElementById('viewerSecTitle').textContent = `${sec.title} (${sec.region})`;
+      document.getElementById('viewerModal').classList.add('open');
+      const img = document.getElementById('viewerImg');
+      vRot = 0;
+      img.onload = () => viewerReset();
+      img.src = `./${sec.full}`;
+      if (img.complete && img.naturalWidth) viewerReset();
+    }
+
+    function closeViewer() { document.getElementById('viewerModal').classList.remove('open'); }
+    function viewerStep(d) { const n = viewerCurrentSec + d; if (n >= 1 && n <= MAPS.length) openViewer(n); }
+    function jumpToSectionOnMap() {
+      const sec = MAPS.find(m => m.section === viewerCurrentSec);
+      closeViewer();
+      if (sec && map) { map.setView([sec.lat, sec.lng], 13); toggleSidebar(false); }
+    }
+    function viewerReset() {
+      const canvas = document.getElementById('viewerCanvas'), img = document.getElementById('viewerImg');
+      if (!img.naturalWidth) return;
+      const cw = canvas.clientWidth - 20, ch = canvas.clientHeight - 20;
+      const iw = (vRot % 180 === 0) ? img.naturalWidth : img.naturalHeight;
+      const ih = (vRot % 180 === 0) ? img.naturalHeight : img.naturalWidth;
+      vBaseScale = Math.min(cw / iw, ch / ih, 1);
+      vScale = vBaseScale; vTx = 0; vTy = 0;
+      applyViewerTransform();
+    }
+    function viewerZoom(f) { vScale = Math.max(vBaseScale * 0.5, Math.min(vScale * f, 4.5)); applyViewerTransform(); }
+    function viewerRotate() { vRot = (vRot + 90) % 360; viewerReset(); }
+    function applyViewerTransform() {
+      document.getElementById('viewerImg').style.transform = `translate(${vTx}px, ${vTy}px) scale(${vScale}) rotate(${vRot}deg)`;
+      document.getElementById('viewerZoomLabel').textContent = `${Math.round((vScale / (vBaseScale || 1)) * 100)}%`;
+    }
+
+    function initViewerGestures() {
+      const canvas = document.getElementById('viewerCanvas');
+      let dragging = false, sx = 0, sy = 0, pinchDist = 0, pinchScale = 1;
+      canvas.addEventListener('wheel', (e) => { e.preventDefault(); viewerZoom(e.deltaY < 0 ? 1.18 : 1/1.18); }, { passive: false });
+      canvas.addEventListener('dblclick', () => vScale > vBaseScale * 1.4 ? viewerReset() : viewerZoom(2.1));
+      canvas.addEventListener('mousedown', (e) => { dragging = true; sx = e.clientX - vTx; sy = e.clientY - vTy; });
+      window.addEventListener('mousemove', (e) => { if (!dragging) return; vTx = e.clientX - sx; vTy = e.clientY - sy; applyViewerTransform(); });
+      window.addEventListener('mouseup', () => dragging = false);
+      canvas.addEventListener('touchstart', (e) => {
+        if (e.touches.length === 1) { dragging = true; sx = e.touches[0].clientX - vTx; sy = e.touches[0].clientY - vTy; }
+        else if (e.touches.length === 2) {
+          dragging = false;
+          pinchDist = Math.hypot(e.touches[0].clientX - e.touches[1].clientX, e.touches[0].clientY - e.touches[1].clientY);
+          pinchScale = vScale;
+        }
+      }, { passive: true });
+      canvas.addEventListener('touchmove', (e) => {
+        if (e.touches.length === 1 && dragging) { vTx = e.touches[0].clientX - sx; vTy = e.touches[0].clientY - sy; applyViewerTransform(); }
+        else if (e.touches.length === 2 && pinchDist > 0) {
+          e.preventDefault();
+          const d = Math.hypot(e.touches[0].clientX - e.touches[1].clientX, e.touches[0].clientY - e.touches[1].clientY);
+          vScale = Math.max(vBaseScale * 0.5, Math.min(pinchScale * (d / pinchDist), 4.5));
+          applyViewerTransform();
+        }
+      }, { passive: false });
+      canvas.addEventListener('touchend', () => { dragging = false; pinchDist = 0; });
+      window.addEventListener('keydown', (e) => {
+        if (!document.getElementById('viewerModal').classList.contains('open')) return;
+        if (e.key === 'Escape') closeViewer();
+        if (e.key === 'ArrowLeft') viewerStep(1);
+        if (e.key === 'ArrowRight') viewerStep(-1);
+      });
+    }
+
+    /* =========================================================================
+       6. POIS: FILTERING (INCLUDING AMUD ANAN), MARKERS & CRUD
+       ========================================================================= */
+    function setPoiSource(src) {
+      activePoiSource = src;
+      document.querySelectorAll('#poiSourceChips .chip').forEach(c => c.classList.toggle('active', c.dataset.src === src));
+      renderPoiList(); if (map) renderPoiMarkers();
+    }
+    function setPoiCat(cat) {
+      activePoiCat = cat;
+      document.querySelectorAll('#poiCatChips .chip[data-cat]').forEach(c => c.classList.toggle('active', c.dataset.cat === cat));
+      renderPoiList(); if (map) renderPoiMarkers();
+    }
+    function toggleWaterFilter() {
+      waterOnly = !waterOnly;
+      document.getElementById('chipWaterOnly').classList.toggle('active', waterOnly);
+      renderPoiList(); if (map) renderPoiMarkers();
+    }
+    function toggleVisitedFilter() {
+      visitedOnly = !visitedOnly;
+      document.getElementById('chipVisitedOnly').classList.toggle('active', visitedOnly);
+      renderPoiList(); if (map) renderPoiMarkers();
+    }
+
+    function getFilteredPois() {
+      const q = (document.getElementById('poiSearchInput').value || '').trim().toLowerCase();
+      return POIS.filter(p => {
+        if (activePoiSource !== 'all') {
+          if (activePoiSource === 'user') { if (p.source !== 'user' && p.source !== 'import') return false; }
+          else if (p.source !== activePoiSource) return false;
+        }
+        if (activePoiCat !== 'all' && p.category !== activePoiCat) return false;
+        if (waterOnly && !p.water) return false;
+        if (visitedOnly && !p.visited) return false;
+        if (!q) return true;
+        return (p.name || '').toLowerCase().includes(q) ||
+               (p.description || '').toLowerCase().includes(q) ||
+               (p.note || '').toLowerCase().includes(q) ||
+               String(p.itm_e || '').includes(q) || String(p.itm_n || '').includes(q);
+      });
+    }
+
+    function renderPoiList() {
+      document.getElementById('poiCountBadge').textContent = POIS.length;
+      const items = getFilteredPois();
+      const el = document.getElementById('poiList');
+      if (!items.length) {
+        el.innerHTML = `<div style="text-align:center;color:var(--muted);padding:24px;font-size:13px;">לא נמצאו נקודות בסינון הנוכחי.</div>`;
+        return;
+      }
+      // Cap DOM list to 250 items for snappy performance if user syncs thousands of points
+      const slice = items.slice(0, 250);
+      const moreNote = items.length > 250
+        ? `<div style="text-align:center;font-size:11.5px;color:#fcd34d;padding:8px;">מוצגות 250 מתוך ${items.length} נקודות – צמצם בעזרת החיפוש או הסינון.</div>` : '';
+
+      el.innerHTML = slice.map(p => {
+        const meta = CAT_META[p.category] || CAT_META.custom;
+        const sec = p.section || findNearestSection(p.lat, p.lng)?.section;
+        const itm = p.itm_e ? { e: p.itm_e, n: p.itm_n } : wgs84ToItm(p.lat, p.lng);
+        const aaLink = p.url && p.url.includes('amudanan')
+          ? p.url : `https://amudanan.co.il/#!P${p.lat.toFixed(5)}-${p.lng.toFixed(5)}`;
+        return `
+          <div class="poi-card" onclick="focusPoi('${p.id}')">
+            <div class="poi-head">
+              <div class="poi-name">${p.visited ? '✅ ' : ''}${escapeHtml(p.name)}</div>
+              <span class="poi-cat">${meta.icon} ${meta.label}</span>
+            </div>
+            <div class="poi-meta">
+              <span class="src-badge">${SRC_LABELS[p.source] || p.source}</span>
+              ${p.water ? '<span>💧 מים</span>' : ''}
+              ${p.shade ? '<span>🌳 צל</span>' : ''}
+              ${sec ? `<span>🗺️ מקטע ${sec}</span>` : ''}
+              <span>נ.צ. ${itm.e}/${itm.n}</span>
+            </div>
+            ${p.description ? `<div class="poi-desc">${escapeHtml(p.description)}</div>` : ''}
+            ${p.note ? `<div class="poi-desc" style="color:#fcd34d;">📝 ${escapeHtml(p.note)}</div>` : ''}
+            <div class="poi-actions" onclick="event.stopPropagation()">
+              ${sec ? `<button class="btn btn-sm" onclick="openViewer(${sec})">🗺️ מקטע ${sec}</button>` : ''}
+              <a class="btn btn-sm" href="${aaLink}" target="_blank" rel="noopener">☁️ עמוד ענן</a>
+              <button class="btn btn-sm" onclick="togglePoiVisited('${p.id}')">${p.visited ? 'בטל' : '✅'}</button>
+              <button class="btn btn-sm" onclick="openEditPoiDialog('${p.id}')">✏️</button>
+              ${p.source !== 'built-in' ? `<button class="btn btn-danger btn-sm" onclick="deletePoi('${p.id}')">🗑️</button>` : ''}
+            </div>
+          </div>
+        `;
+      }).join('') + moreNote;
+    }
+
+    function renderPoiMarkers() {
+      if (!map) return;
+      poiLayerGroup.clearLayers();
+      const items = getFilteredPois().slice(0, 600);
+      items.forEach(p => {
+        const meta = CAT_META[p.category] || CAT_META.custom;
+        const sec = p.section || findNearestSection(p.lat, p.lng)?.section;
+        const itm = p.itm_e ? { e: p.itm_e, n: p.itm_n } : wgs84ToItm(p.lat, p.lng);
+        const aaLink = p.url && p.url.includes('amudanan')
+          ? p.url : `https://amudanan.co.il/#!P${p.lat.toFixed(5)}-${p.lng.toFixed(5)}`;
+        const icon = L.divIcon({
+          className: '',
+          html: `<div class="poi-pin" style="width:28px;height:28px;background:${meta.color};">${meta.icon}</div>`,
+          iconSize: [28, 28], iconAnchor: [14, 14]
+        });
+        const m = L.marker([p.lat, p.lng], { icon }).addTo(poiLayerGroup);
+        m.bindPopup(`
+          <div style="min-width:215px;">
+            <div style="font-size:11px;color:#5eead4;font-weight:700;">${meta.icon} ${meta.label} • ${SRC_LABELS[p.source] || ''}</div>
+            <div style="font-size:14.5px;font-weight:800;margin:3px 0 4px;">${escapeHtml(p.name)}</div>
+            <div style="font-size:11px;color:#fcd34d;margin-bottom:5px;">נ.צ. ישראל: ${itm.e} / ${itm.n}</div>
+            <div style="font-size:12px;color:#cbd5e1;line-height:1.45;margin-bottom:8px;">${escapeHtml(p.description || '')}</div>
+            <div style="display:flex;gap:6px;flex-wrap:wrap;">
+              ${sec ? `<button class="btn btn-primary btn-sm" onclick="openViewer(${sec})">🗺️ מקטע ${sec}</button>` : ''}
+              <a class="btn btn-sm" href="${aaLink}" target="_blank" rel="noopener">☁️ עמוד ענן</a>
+              <button class="btn btn-sm" onclick="openEditPoiDialog('${p.id}')">✏️ ערוך</button>
+            </div>
+          </div>
+        `);
+      });
+    }
+
+    function focusPoi(id) {
+      const p = POIS.find(x => x.id === id);
+      if (!p || !map) return;
+      map.setView([p.lat, p.lng], 14);
+      toggleSidebar(false);
+    }
+
+    async function togglePoiVisited(id) {
+      const p = POIS.find(x => x.id === id);
+      if (!p) return;
+      p.visited = !p.visited;
+      if (db) await dbPutPoi(p);
+      renderPoiList();
+    }
+
+    async function deletePoi(id) {
+      POIS = POIS.filter(x => x.id !== id);
+      if (db) await dbDeletePoi(id);
+      renderPoiList(); if (map) renderPoiMarkers();
+      showToast('הנקודה נמחקה');
+    }
+
+    function startAddPoiMode() {
+      cancelActiveMode();
+      activeMode = 'add-poi';
+      document.getElementById('modeBannerText').textContent = 'לחץ על כל מקום במפה להוספת נקודת עניין באופליין';
+      document.getElementById('modeBanner').style.display = 'flex';
+      toggleSidebar(false);
+    }
+
+    function openAddPoiDialog(lat, lng) {
+      document.getElementById('poiDialogTitle').textContent = 'הוספת נקודת עניין לאופליין';
+      document.getElementById('editPoiId').value = '';
+      document.getElementById('poiNameInput').value = '';
+      document.getElementById('poiCatInput').value = 'custom';
+      document.getElementById('poiWaterInput').checked = false;
+      document.getElementById('poiShadeInput').checked = false;
+      document.getElementById('poiLatInput').value = lat.toFixed(5);
+      document.getElementById('poiLngInput').value = lng.toFixed(5);
+      document.getElementById('poiDescInput').value = '';
+      document.getElementById('poiDialog').classList.add('open');
+    }
+
+    function openEditPoiDialog(id) {
+      const p = POIS.find(x => x.id === id);
+      if (!p) return;
+      document.getElementById('poiDialogTitle').textContent = 'עריכת נקודת עניין';
+      document.getElementById('editPoiId').value = p.id;
+      document.getElementById('poiNameInput').value = p.name || '';
+      document.getElementById('poiCatInput').value = p.category || 'custom';
+      document.getElementById('poiWaterInput').checked = !!p.water;
+      document.getElementById('poiShadeInput').checked = !!p.shade;
+      document.getElementById('poiLatInput').value = Number(p.lat).toFixed(5);
+      document.getElementById('poiLngInput').value = Number(p.lng).toFixed(5);
+      document.getElementById('poiDescInput').value = p.description || '';
+      document.getElementById('poiDialog').classList.add('open');
+    }
+
+    function closePoiDialog() { document.getElementById('poiDialog').classList.remove('open'); }
+
+    async function savePoiFromDialog() {
+      const id = document.getElementById('editPoiId').value || ('user_' + Date.now());
+      const name = document.getElementById('poiNameInput').value.trim();
+      const lat = parseFloat(document.getElementById('poiLatInput').value);
+      const lng = parseFloat(document.getElementById('poiLngInput').value);
+      if (!name || isNaN(lat) || isNaN(lng)) { showToast('נא למלא שם וקואורדינטות תקינות'); return; }
+      const existing = POIS.find(x => x.id === id);
+      const itm = wgs84ToItm(lat, lng);
+      const obj = {
+        ...(existing || {}), id, name,
+        category: document.getElementById('poiCatInput').value,
+        water: document.getElementById('poiWaterInput').checked,
+        shade: document.getElementById('poiShadeInput').checked,
+        lat, lng, itm_e: itm.e, itm_n: itm.n,
+        section: existing?.section || findNearestSection(lat, lng)?.section || 1,
+        description: document.getElementById('poiDescInput').value.trim(),
+        source: existing?.source || 'user'
+      };
+      if (existing) Object.assign(existing, obj);
+      else POIS.unshift(obj);
+      if (db) await dbPutPoi(obj);
+      closePoiDialog();
+      renderPoiList(); if (map) renderPoiMarkers();
+      showToast('הנקודה נשמרה במאגר האופליין');
+    }
+
+    /* =========================================================================
+       7. IN-BROWSER OFFLINE REGION TILE DOWNLOADER
+       ========================================================================= */
+    function deg2tile(latDeg, lonDeg, zoom) {
+      const latRad = latDeg * Math.PI / 180;
+      const n = Math.pow(2, zoom);
+      const x = Math.floor((lonDeg + 180) / 360 * n);
+      const y = Math.floor((1 - Math.log(Math.tan(latRad) + 1 / Math.cos(latRad)) / Math.PI) / 2 * n);
+      return { x, y };
+    }
+
+    async function downloadVisibleTilesOffline() {
+      if (!map) return;
+      if (!('caches' in window) || !location.protocol.startsWith('http')) {
+        showToast('הורדת אריחים ל-Cache בדפדפן דורשת הפעלה דרך http/https (run_windows.bat או GitHub Pages)');
+        return;
+      }
+      if (!navigator.onLine) { showToast('נדרש חיבור אינטרנט כדי להוריד אריחים לפני היציאה לשטח'); return; }
+
+      const tpl = TILE_URLS[currentBaseKey === 'local_ihm' ? 'ihm' : currentBaseKey];
+      const [zMin, zMax] = document.getElementById('tileZoomRange').value.split('-').map(Number);
+      const b = map.getBounds();
+      const urls = [];
+      for (let z = zMin; z <= zMax; z++) {
+        const p0 = deg2tile(b.getNorth(), b.getWest(), z);
+        const p1 = deg2tile(b.getSouth(), b.getEast(), z);
+        for (let x = Math.min(p0.x, p1.x); x <= Math.max(p0.x, p1.x); x++) {
+          for (let y = Math.min(p0.y, p1.y); y <= Math.max(p0.y, p1.y); y++) {
+            urls.push(tpl.replace('{z}', z).replace('{x}', x).replace('{y}', y));
+          }
+        }
+      }
+      if (urls.length > 1200) {
+        showToast(`האזור גדול מדי (${urls.length} אריחים). התקרב קצת במפה או בחר טווח זום קטן יותר.`);
+        return;
+      }
+
+      abortTileDownload = false;
+      const bar = document.getElementById('tileProgressBar');
+      const fill = document.getElementById('tileProgressFill');
+      const txt = document.getElementById('tileProgressText');
+      const btn = document.getElementById('btnDownloadTiles');
+      const stopBtn = document.getElementById('btnStopTiles');
+      bar.style.display = 'block'; txt.style.display = 'block';
+      btn.disabled = true; stopBtn.style.display = 'inline-flex';
+
+      const cache = await caches.open('shvil-tiles-v3');
+      let done = 0, saved = 0;
+      for (const u of urls) {
+        if (abortTileDownload) break;
+        const hit = await cache.match(u);
+        if (!hit) {
+          try {
+            const resp = await fetch(u, { mode: 'no-cors' });
+            await cache.put(u, resp);
+            saved++;
+          } catch {}
+          await new Promise(r => setTimeout(r, 45));
+        }
+        done++;
+        fill.style.width = `${Math.round((done / urls.length) * 100)}%`;
+        txt.textContent = `מוריד אריחי מפה לאופליין: ${done} / ${urls.length} (חדשים: ${saved})`;
+      }
+      btn.disabled = false; stopBtn.style.display = 'none';
+      showToast(abortTileDownload ? 'הורדת האריחים הופסקה' : `נשמרו ${done} אריחי מפה באופליין!`);
+      refreshOfflineStats();
+    }
+
+    /* =========================================================================
+       8. MEASURE, GPS, TRACK RECORDING, OSM & KML/GPX/JSON IMPORT
+       ========================================================================= */
+    function handleMapClick(e) {
+      if (activeMode === 'add-poi') { cancelActiveMode(); openAddPoiDialog(e.latlng.lat, e.latlng.lng); }
+      else if (activeMode === 'measure') { measurePoints.push(e.latlng); drawMeasurement(); }
+    }
+
+    function toggleMeasureMode() {
+      if (activeMode === 'measure') { cancelActiveMode(); return; }
+      cancelActiveMode();
+      activeMode = 'measure'; measurePoints = []; measureLayerGroup.clearLayers();
+      document.getElementById('modeBannerText').textContent = 'לחץ על נקודות לאורך השביל למדידת מרחק';
+      document.getElementById('modeBanner').style.display = 'flex';
+      document.getElementById('hudMeasure').style.display = 'inline';
+      document.getElementById('hudMeasure').textContent = 'מרחק: 0 מ\'';
+    }
+
+    function drawMeasurement() {
+      measureLayerGroup.clearLayers();
+      let totalKm = 0;
+      measurePoints.forEach((pt, idx) => {
+        L.circleMarker(pt, { radius: 5, color: '#f59e0b', fillColor: '#fff', fillOpacity: 1 }).addTo(measureLayerGroup);
+        if (idx > 0) totalKm += haversineKm(measurePoints[idx-1].lat, measurePoints[idx-1].lng, pt.lat, pt.lng);
+      });
+      if (measurePoints.length > 1) L.polyline(measurePoints, { color: '#f59e0b', weight: 3.5, dashArray: '6,6' }).addTo(measureLayerGroup);
+      document.getElementById('hudMeasure').textContent = `מרחק: ${totalKm < 1 ? Math.round(totalKm*1000) + " מ'" : totalKm.toFixed(2) + ' ק"מ'}`;
+    }
+
+    function cancelActiveMode() {
+      activeMode = null;
+      document.getElementById('modeBanner').style.display = 'none';
+      measurePoints = [];
+      if (measureLayerGroup) measureLayerGroup.clearLayers();
+      document.getElementById('hudMeasure').style.display = 'none';
+    }
+
+    function locateUser() {
+      if (!navigator.geolocation) { showToast('הדפדפן אינו תומך ב-GPS'); return; }
+      showToast('מאתר מיקום GPS...');
+      if (watchId !== null) navigator.geolocation.clearWatch(watchId);
+      let centeredOnce = false;
+      watchId = navigator.geolocation.watchPosition(
+        (pos) => {
+          const { latitude, longitude, accuracy } = pos.coords;
+          userLatLng = { lat: latitude, lng: longitude };
+          if (map) {
+            const ll = L.latLng(latitude, longitude);
+            if (!userMarker) {
+              userMarker = L.circleMarker(ll, { radius: 8, color: '#fff', weight: 3, fillColor: '#38bdf8', fillOpacity: 1 }).addTo(map).bindPopup('המיקום שלך');
+              userAccuracyCircle = L.circle(ll, { radius: accuracy, color: '#38bdf8', weight: 1, fillOpacity: 0.12 }).addTo(map);
+            } else {
+              userMarker.setLatLng(ll); userAccuracyCircle.setLatLng(ll).setRadius(accuracy);
+            }
+            if (!centeredOnce) { map.setView(ll, 14); centeredOnce = true; }
+          }
+          if (isRecording) {
+            const last = recordedCoords[recordedCoords.length - 1];
+            if (!last || haversineKm(last.lat, last.lng, latitude, longitude) > 0.008) {
+              recordedCoords.push({ lat: latitude, lng: longitude, ele: pos.coords.altitude || 0, time: new Date().toISOString() });
+              drawRecordedTrack();
+            }
+          }
+        },
+        () => showToast('לא ניתן לקבל גישת GPS'),
+        { enableHighAccuracy: true, maximumAge: 5000, timeout: 15000 }
+      );
+    }
+
+    function toggleTrackRecording() {
+      const btn = document.getElementById('btnRecordTrack');
+      if (!isRecording) {
+        isRecording = true; recordStartTime = Date.now();
+        btn.textContent = '⏹️ עצור הקלטה'; btn.className = 'btn btn-danger';
+        locateUser(); recordTimer = setInterval(updateTrackStats, 1000); updateTrackStats();
+      } else {
+        isRecording = false; clearInterval(recordTimer);
+        btn.textContent = '⏺️ המשך הקלטה'; btn.className = 'btn btn-primary'; updateTrackStats();
+      }
+    }
+    function drawRecordedTrack() {
+      if (trackLayerGroup) {
+        trackLayerGroup.clearLayers();
+        if (recordedCoords.length > 1) L.polyline(recordedCoords.map(c => [c.lat, c.lng]), { color: '#ef4444', weight: 4 }).addTo(trackLayerGroup);
+      }
+      updateTrackStats();
+    }
+    function updateTrackStats() {
+      let dist = 0;
+      for (let i = 1; i < recordedCoords.length; i++) dist += haversineKm(recordedCoords[i-1].lat, recordedCoords[i-1].lng, recordedCoords[i].lat, recordedCoords[i].lng);
+      const mins = recordStartTime ? Math.floor((Date.now() - recordStartTime) / 60000) : 0;
+      document.getElementById('trackStats').textContent = `${isRecording ? '🔴 מקליט' : '⏸️ מושהה'} • ${recordedCoords.length} נקודות • ${dist.toFixed(2)} ק"מ • ${mins} דק'`;
+    }
+    function clearRecordedTrack() {
+      isRecording = false; clearInterval(recordTimer); recordedCoords = [];
+      if (trackLayerGroup) trackLayerGroup.clearLayers();
+      document.getElementById('btnRecordTrack').textContent = '⏺️ התחל הקלטה';
+      document.getElementById('btnRecordTrack').className = 'btn btn-primary';
+      document.getElementById('trackStats').textContent = 'לא מוקלט מסלול כרגע';
+    }
+    function exportRecordedGpx() {
+      if (!recordedCoords.length) { showToast('אין מסלול מוקלט לייצוא'); return; }
+      const pts = recordedCoords.map(c => `      <trkpt lat="${c.lat}" lon="${c.lng}"><ele>${c.ele}</ele><time>${c.time}</time></trkpt>`).join('\n');
+      downloadTextFile(`<?xml version="1.0" encoding="UTF-8"?>\n<gpx version="1.1" creator="ShvilOffline">\n  <trk><name>מסלול שטח</name><trkseg>\n${pts}\n  </trkseg></trk>\n</gpx>`, `shvil_track_${new Date().toISOString().slice(0,10)}.gpx`, 'application/gpx+xml');
+    }
+
+    async function fetchOsmPoisInView() {
+      if (!navigator.onLine) { showToast('נדרש חיבור אינטרנט לשליפה מ-OSM'); return; }
+      if (!map || map.getZoom() < 10) { showToast('התקרב במפה (זום 10 ומעלה) לפני השליפה'); return; }
+      const b = map.getBounds();
+      const bbox = `${b.getSouth()},${b.getWest()},${b.getNorth()},${b.getEast()}`;
+      const query = `[out:json][timeout:25];(node["natural"="spring"](${bbox});node["amenity"="drinking_water"](${bbox});node["tourism"="camp_site"](${bbox});node["tourism"="viewpoint"](${bbox});node["historic"="archaeological_site"](${bbox});node["natural"="peak"](${bbox}););out body 120;`;
+      const btn = document.getElementById('btnFetchOsm');
+      btn.disabled = true; btn.textContent = '⏳ שולף מ-OpenStreetMap...';
+      try {
+        const resp = await fetch('https://overpass-api.de/api/interpreter', { method: 'POST', body: 'data=' + encodeURIComponent(query) });
+        const data = await resp.json();
+        const added = [];
+        for (const el of (data.elements || [])) {
+          const tags = el.tags || {};
+          const name = tags['name:he'] || tags.name || tags['name:en'];
+          if (!name) continue;
+          const id = `osm_${el.id}`;
+          if (POIS.some(p => p.id === id)) continue;
+          let category = 'site', water = false;
+          if (tags.natural === 'spring' || tags.amenity === 'drinking_water') { category = 'spring'; water = true; }
+          else if (tags.tourism === 'camp_site') category = 'camp';
+          else if (tags.tourism === 'viewpoint' || tags.natural === 'peak') category = 'viewpoint';
+          const itm = wgs84ToItm(el.lat, el.lon);
+          const item = {
+            id, name, category, water, shade: false, lat: el.lat, lng: el.lon, itm_e: itm.e, itm_n: itm.n,
+            section: findNearestSection(el.lat, el.lon)?.section || 1,
+            description: tags['description:he'] || tags.description || 'נשלף מ-OpenStreetMap לאופליין',
+            visited: false, note: '', source: 'osm'
+          };
+          added.push(item); POIS.push(item);
+        }
+        if (added.length && db) await dbPutManyPois(added);
+        renderPoiList(); renderPoiMarkers();
+        showToast(added.length ? `נוספו ${added.length} נקודות מ-OSM לאופליין!` : 'לא נמצאו נקודות חדשות באזור');
+      } catch { showToast('שגיאה בגישה ל-Overpass – נסה שוב'); }
+      finally { btn.disabled = false; btn.textContent = '⬇️ שלוף נקודות OSM באזור המפה'; }
+    }
+
+    async function handlePoiFileImport(event) {
+      const file = event.target.files[0];
+      if (!file) return;
+      try {
+        const text = await file.text();
+        const lname = file.name.toLowerCase();
+        const imported = [];
+        const isAmud = lname.includes('amudanan') || text.includes('עמוד ענן') || text.includes('amudanan.co.il');
+
+        if (lname.endsWith('.kml')) {
+          const xml = new DOMParser().parseFromString(text, 'text/xml');
+          xml.querySelectorAll('Placemark').forEach((pm, idx) => {
+            const coordEl = pm.querySelector('coordinates');
+            if (!coordEl) return;
+            const parts = coordEl.textContent.trim().split(/\s+/)[0].split(',');
+            if (parts.length < 2) return;
+            const lng = parseFloat(parts[0]), lat = parseFloat(parts[1]);
+            if (isNaN(lat) || isNaN(lng)) return;
+            const name = pm.querySelector('name')?.textContent?.trim() || `נקודה ${idx+1}`;
+            const rawDesc = pm.querySelector('description')?.textContent || '';
+            const desc = rawDesc.replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' ').trim();
+            const itm = wgs84ToItm(lat, lng);
+            imported.push({
+              id: `kml_${Date.now()}_${idx}`, name, description: desc,
+              lat, lng, itm_e: itm.e, itm_n: itm.n,
+              category: /מעיין|עין |גב |מפל/.test(name+desc) ? 'spring' : (/חניון|לינה/.test(name+desc) ? 'camp' : (/מצפה|תצפית/.test(name+desc) ? 'viewpoint' : 'site')),
+              water: /מים|מעיין|עין |גב |ברז/.test(name+desc), shade: /צל|יער|חורש/.test(name+desc),
+              section: findNearestSection(lat, lng)?.section || 1,
+              visited: false, note: '', source: isAmud ? 'amudanan' : 'import',
+              url: isAmud ? `https://amudanan.co.il/w/${encodeURIComponent(name)}` : ''
+            });
+          });
+        } else if (lname.endsWith('.gpx')) {
+          const xml = new DOMParser().parseFromString(text, 'text/xml');
+          xml.querySelectorAll('wpt').forEach((w, idx) => {
+            const lat = parseFloat(w.getAttribute('lat')), lng = parseFloat(w.getAttribute('lon'));
+            if (isNaN(lat) || isNaN(lng)) return;
+            const name = w.querySelector('name')?.textContent?.trim() || `נקודה ${idx+1}`;
+            const desc = w.querySelector('desc, cmt')?.textContent?.trim() || '';
+            const itm = wgs84ToItm(lat, lng);
+            imported.push({
+              id: `gpx_${Date.now()}_${idx}`, name, description: desc, lat, lng, itm_e: itm.e, itm_n: itm.n,
+              category: 'custom', water: /מים|מעיין|גב|ברז/.test(name+desc), shade: false,
+              section: findNearestSection(lat, lng)?.section || 1,
+              visited: false, note: '', source: isAmud ? 'amudanan' : 'import'
+            });
+          });
+        } else {
+          const json = JSON.parse(text);
+          const list = Array.isArray(json) ? json : (json.features || json.pois || []);
+          list.forEach((item, idx) => {
+            const lat = item.lat ?? item.geometry?.coordinates?.[1];
+            const lng = item.lng ?? item.lon ?? item.geometry?.coordinates?.[0];
+            if (typeof lat !== 'number' || typeof lng !== 'number') return;
+            const props = item.properties || item;
+            const itm = wgs84ToItm(lat, lng);
+            imported.push({
+              id: props.id || `imp_${Date.now()}_${idx}`,
+              name: props.name || props.title || `נקודה ${idx+1}`,
+              description: props.description || props.desc || '',
+              category: CAT_META[props.category] ? props.category : 'custom',
+              water: !!props.water, shade: !!props.shade, lat, lng, itm_e: itm.e, itm_n: itm.n,
+              section: props.section || findNearestSection(lat, lng)?.section || 1,
+              visited: !!props.visited, note: props.note || '', source: props.source || (isAmud ? 'amudanan' : 'import')
+            });
+          });
+        }
+        if (!imported.length) { showToast('לא זוהו נקודות תקינות בקובץ'); return; }
+        imported.forEach(p => { if (!POIS.some(x => x.id === p.id)) POIS.unshift(p); });
+        if (db) await dbPutManyPois(imported);
+        renderPoiList(); if (map) renderPoiMarkers();
+        showToast(`יובאו ${imported.length} נקודות ונשמרו באופליין!`);
+      } catch { showToast('שגיאה בקריאת הקובץ'); }
+      finally { event.target.value = ''; }
+    }
+
+    function exportPoisJson() { downloadTextFile(JSON.stringify(POIS, null, 2), 'shvil_pois_backup.json', 'application/json'); }
+    function exportPoisGpx() {
+      const wpts = POIS.map(p => `  <wpt lat="${p.lat}" lon="${p.lng}"><name>${escapeXml(p.name)}</name><desc>${escapeXml(p.description || '')}</desc></wpt>`).join('\n');
+      downloadTextFile(`<?xml version="1.0" encoding="UTF-8"?>\n<gpx version="1.1" creator="ShvilOffline">\n${wpts}\n</gpx>`, 'shvil_pois_offline.gpx', 'application/gpx+xml');
+    }
+
+    /* =========================================================================
+       9. OFFLINE PRE-CACHE & STATS
+       ========================================================================= */
+    async function precacheAllMaps() {
+      if (!('caches' in window) || !location.protocol.startsWith('http')) {
+        showToast('בהפעלה ישירה מתיקייה (file://) כל 56 המפות כבר זמינות מהדיסק באופליין!');
+        return;
+      }
+      const bar = document.getElementById('cacheProgressBar');
+      const fill = document.getElementById('cacheProgressFill');
+      const txt = document.getElementById('cacheProgressText');
+      bar.style.display = 'block'; txt.style.display = 'block';
+      const cache = await caches.open('shvil-maps-56-v3');
+      let done = 0;
+      for (const m of MAPS) {
+        for (const u of [`./${m.full}`, `./${m.thumb}`]) {
+          if (!(await cache.match(u))) {
+            try { const r = await fetch(u); if (r.ok) await cache.put(u, r); } catch {}
+          }
+        }
+        done++;
+        fill.style.width = `${Math.round((done / MAPS.length) * 100)}%`;
+        txt.textContent = `שומר מפות בזיכרון האופליין: ${done} / ${MAPS.length}`;
+      }
+      showToast('כל 56 המפות נעולות בזיכרון הדפדפן לאופליין!');
+      refreshOfflineStats();
+    }
+
+    async function refreshOfflineStats() {
+      const el = document.getElementById('offlineStatsText');
+      const aaCount = POIS.filter(p => p.source === 'amudanan').length;
+      const osmCount = POIS.filter(p => p.source === 'osm').length;
+      if (!('caches' in window) || !location.protocol.startsWith('http')) {
+        el.innerHTML = `הפעלה ישירה מהדיסק: <strong>56/56 מפות</strong> • נקודות: <strong>${POIS.length}</strong> (עמוד ענן: ${aaCount}, OSM: ${osmCount})`;
+        return;
+      }
+      try {
+        const mc = await caches.open('shvil-maps-56-v3');
+        const fullCount = (await mc.keys()).filter(r => r.url.includes('/maps/full/')).length;
+        const tc = await caches.open('shvil-tiles-v3');
+        const tileCount = (await tc.keys()).length;
+        el.innerHTML = `מפות שביל ב-Cache: <strong>${fullCount} / 56</strong><br/>אריחי מפה באופליין: <strong>${tileCount}</strong><br/>נקודות ב-IndexedDB: <strong>${POIS.length}</strong> (עמוד ענן: ${aaCount} • OSM: ${osmCount})`;
+      } catch {
+        el.textContent = `${POIS.length} נקודות שמורות מקומית.`;
+      }
+    }
+
+    /* =========================================================================
+       10. UI HELPERS
+       ========================================================================= */
+    function switchTab(name) {
+      document.querySelectorAll('.tab-btn').forEach(b => b.classList.toggle('active', b.dataset.tab === name));
+      document.querySelectorAll('.tab-body').forEach(b => b.classList.toggle('active', b.id === `tab-${name}`));
+      if (name === 'tools') refreshOfflineStats();
+    }
+    function toggleSidebar(force) {
+      const sb = document.getElementById('sidebar');
+      sb.classList.toggle('open', typeof force === 'boolean' ? force : !sb.classList.contains('open'));
+    }
+    let toastTimer;
+    function showToast(msg) {
+      const t = document.getElementById('toast');
+      t.textContent = msg; t.classList.add('show');
+      clearTimeout(toastTimer); toastTimer = setTimeout(() => t.classList.remove('show'), 3300);
+    }
+    function downloadTextFile(content, filename, mime) {
+      const blob = new Blob([content], { type: mime });
+      const a = document.createElement('a'); a.href = URL.createObjectURL(blob); a.download = filename; a.click();
+      setTimeout(() => URL.revokeObjectURL(a.href), 1500);
+    }
+    function escapeHtml(s) { return String(s).replace(/[&<>"']/g, m => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[m])); }
+    function escapeXml(s) { return String(s).replace(/[<>&'"]/g, m => ({'<':'&lt;','>':'&gt;','&':'&amp;',"'":'&apos;','"':'&quot;'}[m])); }
+  </script>
+</body>
+</html>

@@ -1,0 +1,1346 @@
+[
+  {
+    "section": 1,
+    "title": "קופות חרמון ← מעיינות בניאס",
+    "region": "צפון",
+    "lat": 33.26044,
+    "lng": 35.72438,
+    "full": "maps/full/1.webp",
+    "thumb": "maps/thumb/1.webp",
+    "width": 1871,
+    "height": 1323,
+    "full_size": 534376,
+    "thumb_size": 24994,
+    "length_km": 12,
+    "bounds": [
+      [
+        33.22289,
+        35.66049
+      ],
+      [
+        33.29797,
+        35.78834
+      ]
+    ]
+  },
+  {
+    "section": 2,
+    "title": "מעיינות בניאס ← תל חי",
+    "region": "צפון",
+    "lat": 33.21511,
+    "lng": 35.63321,
+    "full": "maps/full/2.webp",
+    "thumb": "maps/thumb/2.webp",
+    "width": 1871,
+    "height": 1323,
+    "full_size": 378756,
+    "thumb_size": 24912,
+    "length_km": 26,
+    "bounds": [
+      [
+        33.17276,
+        35.56144
+      ],
+      [
+        33.25742,
+        35.70505
+      ]
+    ]
+  },
+  {
+    "section": 3,
+    "title": "תל חי ← מצודת כ\"ח",
+    "region": "צפון",
+    "lat": 33.17619,
+    "lng": 35.56049,
+    "full": "maps/full/3.webp",
+    "thumb": "maps/thumb/3.webp",
+    "width": 1323,
+    "height": 1871,
+    "full_size": 310164,
+    "thumb_size": 11398,
+    "length_km": 21,
+    "bounds": [
+      [
+        33.10272,
+        35.49832
+      ],
+      [
+        33.24963,
+        35.62276
+      ]
+    ]
+  },
+  {
+    "section": 4,
+    "title": "מצודת כ\"ח ← דישון",
+    "region": "צפון",
+    "lat": 33.08432,
+    "lng": 35.54496,
+    "full": "maps/full/4.webp",
+    "thumb": "maps/thumb/4.webp",
+    "width": 1323,
+    "height": 1871,
+    "full_size": 350642,
+    "thumb_size": 11162,
+    "length_km": 14,
+    "bounds": [
+      [
+        33.04023,
+        35.5077
+      ],
+      [
+        33.1284,
+        35.58226
+      ]
+    ]
+  },
+  {
+    "section": 5,
+    "title": "דישון ← ברעם",
+    "region": "צפון",
+    "lat": 33.06536,
+    "lng": 35.48175,
+    "full": "maps/full/5.webp",
+    "thumb": "maps/thumb/5.webp",
+    "width": 1871,
+    "height": 1323,
+    "full_size": 446752,
+    "thumb_size": 23118,
+    "length_km": 10,
+    "bounds": [
+      [
+        33.0276,
+        35.41814
+      ],
+      [
+        33.10309,
+        35.54542
+      ]
+    ]
+  },
+  {
+    "section": 6,
+    "title": "ברעם ← מירון",
+    "region": "צפון",
+    "lat": 33.01359,
+    "lng": 35.41795,
+    "full": "maps/full/6.webp",
+    "thumb": "maps/thumb/6.webp",
+    "width": 1323,
+    "height": 1871,
+    "full_size": 503894,
+    "thumb_size": 12678,
+    "length_km": 19,
+    "bounds": [
+      [
+        32.96278,
+        35.37516
+      ],
+      [
+        33.06438,
+        35.46079
+      ]
+    ]
+  },
+  {
+    "section": 7,
+    "title": "מירון ← כביש 85",
+    "region": "צפון",
+    "lat": 32.94516,
+    "lng": 35.46807,
+    "full": "maps/full/7.webp",
+    "thumb": "maps/thumb/7.webp",
+    "width": 1323,
+    "height": 1871,
+    "full_size": 477472,
+    "thumb_size": 12250,
+    "length_km": 12,
+    "bounds": [
+      [
+        32.89837,
+        35.42867
+      ],
+      [
+        32.99193,
+        35.5075
+      ]
+    ]
+  },
+  {
+    "section": 8,
+    "title": "כביש 85 ← מגדל",
+    "region": "צפון",
+    "lat": 32.87317,
+    "lng": 35.49842,
+    "full": "maps/full/8.webp",
+    "thumb": "maps/thumb/8.webp",
+    "width": 1323,
+    "height": 1871,
+    "full_size": 324946,
+    "thumb_size": 11112,
+    "length_km": 11,
+    "bounds": [
+      [
+        32.82638,
+        35.45902
+      ],
+      [
+        32.91994,
+        35.53786
+      ]
+    ]
+  },
+  {
+    "section": 9,
+    "title": "מגדל ← חוות כינרת",
+    "region": "צפון",
+    "lat": 32.77979,
+    "lng": 35.52581,
+    "full": "maps/full/9.webp",
+    "thumb": "maps/thumb/9.webp",
+    "width": 1323,
+    "height": 1871,
+    "full_size": 326258,
+    "thumb_size": 11182,
+    "length_km": 23,
+    "bounds": [
+      [
+        32.71031,
+        35.46731
+      ],
+      [
+        32.84925,
+        35.58441
+      ]
+    ]
+  },
+  {
+    "section": 10,
+    "title": "חוות כינרת ← כפר קיש",
+    "region": "צפון",
+    "lat": 32.68523,
+    "lng": 35.50892,
+    "full": "maps/full/10.webp",
+    "thumb": "maps/thumb/10.webp",
+    "width": 1871,
+    "height": 1323,
+    "full_size": 447582,
+    "thumb_size": 25144,
+    "length_km": 23,
+    "bounds": [
+      [
+        32.63338,
+        35.42191
+      ],
+      [
+        32.73703,
+        35.59603
+      ]
+    ]
+  },
+  {
+    "section": 11,
+    "title": "כפר קיש ← נוף הגליל",
+    "region": "צפון",
+    "lat": 32.69217,
+    "lng": 35.3895,
+    "full": "maps/full/11.webp",
+    "thumb": "maps/thumb/11.webp",
+    "width": 1871,
+    "height": 1323,
+    "full_size": 368762,
+    "thumb_size": 22316,
+    "length_km": 24,
+    "bounds": [
+      [
+        32.64967,
+        35.31827
+      ],
+      [
+        32.73463,
+        35.46079
+      ]
+    ]
+  },
+  {
+    "section": 12,
+    "title": "נוף הגליל ← אלון הגליל",
+    "region": "צפון",
+    "lat": 32.73981,
+    "lng": 35.28653,
+    "full": "maps/full/12.webp",
+    "thumb": "maps/thumb/12.webp",
+    "width": 1871,
+    "height": 1323,
+    "full_size": 486174,
+    "thumb_size": 26826,
+    "length_km": 14,
+    "bounds": [
+      [
+        32.69257,
+        35.20756
+      ],
+      [
+        32.787,
+        35.36558
+      ]
+    ]
+  },
+  {
+    "section": 13,
+    "title": "אלון הגליל ← יגור",
+    "region": "צפון",
+    "lat": 32.75764,
+    "lng": 35.15297,
+    "full": "maps/full/13.webp",
+    "thumb": "maps/thumb/13.webp",
+    "width": 1871,
+    "height": 1323,
+    "full_size": 506398,
+    "thumb_size": 28780,
+    "length_km": 24,
+    "bounds": [
+      [
+        32.70085,
+        35.05828
+      ],
+      [
+        32.81435,
+        35.24778
+      ]
+    ]
+  },
+  {
+    "section": 14,
+    "title": "יגור ← נחל אורן",
+    "region": "כרמל ושרון",
+    "lat": 32.72804,
+    "lng": 35.02521,
+    "full": "maps/full/14.webp",
+    "thumb": "maps/thumb/14.webp",
+    "width": 1871,
+    "height": 1323,
+    "full_size": 504454,
+    "thumb_size": 26430,
+    "length_km": 17,
+    "bounds": [
+      [
+        32.68817,
+        34.9589
+      ],
+      [
+        32.76787,
+        35.09158
+      ]
+    ]
+  },
+  {
+    "section": 15,
+    "title": "נחל אורן ← כרם מהר\"ל",
+    "region": "כרמל ושרון",
+    "lat": 32.67686,
+    "lng": 34.96482,
+    "full": "maps/full/15.webp",
+    "thumb": "maps/thumb/15.webp",
+    "width": 1323,
+    "height": 1871,
+    "full_size": 342572,
+    "thumb_size": 11138,
+    "length_km": 14,
+    "bounds": [
+      [
+        32.62995,
+        34.92585
+      ],
+      [
+        32.72375,
+        35.00383
+      ]
+    ]
+  },
+  {
+    "section": 16,
+    "title": "כרם מהר\"ל ← בית חנניה",
+    "region": "כרמל ושרון",
+    "lat": 32.58404,
+    "lng": 34.95085,
+    "full": "maps/full/16.webp",
+    "thumb": "maps/thumb/16.webp",
+    "width": 1323,
+    "height": 1871,
+    "full_size": 442938,
+    "thumb_size": 13464,
+    "length_km": 22,
+    "bounds": [
+      [
+        32.51703,
+        34.89533
+      ],
+      [
+        32.65103,
+        35.00645
+      ]
+    ]
+  },
+  {
+    "section": 17,
+    "title": "בית חנניה ← בית ינאי",
+    "region": "כרמל ושרון",
+    "lat": 32.46281,
+    "lng": 34.88769,
+    "full": "maps/full/17.webp",
+    "thumb": "maps/thumb/17.webp",
+    "width": 1323,
+    "height": 1871,
+    "full_size": 288360,
+    "thumb_size": 11432,
+    "length_km": 29,
+    "bounds": [
+      [
+        32.37288,
+        34.81322
+      ],
+      [
+        32.55269,
+        34.96229
+      ]
+    ]
+  },
+  {
+    "section": 18,
+    "title": "בית ינאי ← יקום",
+    "region": "כרמל ושרון",
+    "lat": 32.32289,
+    "lng": 34.86288,
+    "full": "maps/full/18.webp",
+    "thumb": "maps/thumb/18.webp",
+    "width": 1323,
+    "height": 1871,
+    "full_size": 316494,
+    "thumb_size": 12218,
+    "length_km": 22,
+    "bounds": [
+      [
+        32.23296,
+        34.78855
+      ],
+      [
+        32.41278,
+        34.93734
+      ]
+    ]
+  },
+  {
+    "section": 19,
+    "title": "יקום ← תל אביב",
+    "region": "כרמל ושרון",
+    "lat": 32.17506,
+    "lng": 34.81646,
+    "full": "maps/full/19.webp",
+    "thumb": "maps/thumb/19.webp",
+    "width": 1323,
+    "height": 1871,
+    "full_size": 321222,
+    "thumb_size": 11954,
+    "length_km": 21,
+    "bounds": [
+      [
+        32.08509,
+        34.7423
+      ],
+      [
+        32.26498,
+        34.89076
+      ]
+    ]
+  },
+  {
+    "section": 20,
+    "title": "תל אביב ← תל אפק",
+    "region": "מרכז וירושלים",
+    "lat": 32.10756,
+    "lng": 34.85604,
+    "full": "maps/full/20.webp",
+    "thumb": "maps/thumb/20.webp",
+    "width": 1871,
+    "height": 1323,
+    "full_size": 446946,
+    "thumb_size": 28792,
+    "length_km": 27,
+    "bounds": [
+      [
+        32.05043,
+        34.7619
+      ],
+      [
+        32.16461,
+        34.9503
+      ]
+    ]
+  },
+  {
+    "section": 21,
+    "title": "תל אפק ← מצפה מודיעין",
+    "region": "מרכז וירושלים",
+    "lat": 32.02926,
+    "lng": 34.93922,
+    "full": "maps/full/21.webp",
+    "thumb": "maps/thumb/21.webp",
+    "width": 1323,
+    "height": 1871,
+    "full_size": 481168,
+    "thumb_size": 15208,
+    "length_km": 25,
+    "bounds": [
+      [
+        31.93533,
+        34.86177
+      ],
+      [
+        32.12316,
+        35.01681
+      ]
+    ]
+  },
+  {
+    "section": 22,
+    "title": "מצפה מודיעין ← לטרון",
+    "region": "מרכז וירושלים",
+    "lat": 31.89383,
+    "lng": 34.95294,
+    "full": "maps/full/22.webp",
+    "thumb": "maps/thumb/22.webp",
+    "width": 1323,
+    "height": 1871,
+    "full_size": 459822,
+    "thumb_size": 13662,
+    "length_km": 18,
+    "bounds": [
+      [
+        31.82003,
+        34.89218
+      ],
+      [
+        31.96759,
+        35.01379
+      ]
+    ]
+  },
+  {
+    "section": 23,
+    "title": "לטרון ← צובה",
+    "region": "מרכז וירושלים",
+    "lat": 31.80749,
+    "lng": 35.0483,
+    "full": "maps/full/23.webp",
+    "thumb": "maps/thumb/23.webp",
+    "width": 1871,
+    "height": 1323,
+    "full_size": 574320,
+    "thumb_size": 27314,
+    "length_km": 27,
+    "bounds": [
+      [
+        31.75531,
+        34.96227
+      ],
+      [
+        31.8596,
+        35.13443
+      ]
+    ]
+  },
+  {
+    "section": 24,
+    "title": "צובה ← צור הדסה",
+    "region": "מרכז וירושלים",
+    "lat": 31.75447,
+    "lng": 35.1241,
+    "full": "maps/full/24.webp",
+    "thumb": "maps/thumb/24.webp",
+    "width": 1871,
+    "height": 1323,
+    "full_size": 602640,
+    "thumb_size": 28930,
+    "length_km": 26,
+    "bounds": [
+      [
+        31.7118,
+        35.05371
+      ],
+      [
+        31.79711,
+        35.19456
+      ]
+    ]
+  },
+  {
+    "section": 25,
+    "title": "צור הדסה ← צומת האלה",
+    "region": "מרכז וירושלים",
+    "lat": 31.70648,
+    "lng": 35.01707,
+    "full": "maps/full/25.webp",
+    "thumb": "maps/thumb/25.webp",
+    "width": 1871,
+    "height": 1323,
+    "full_size": 549066,
+    "thumb_size": 27722,
+    "length_km": 23,
+    "bounds": [
+      [
+        31.65424,
+        34.93111
+      ],
+      [
+        31.75866,
+        35.10313
+      ]
+    ]
+  },
+  {
+    "section": 26,
+    "title": "צומת האלה ← בית גוברין",
+    "region": "מרכז וירושלים",
+    "lat": 31.65186,
+    "lng": 34.9165,
+    "full": "maps/full/26.webp",
+    "thumb": "maps/thumb/26.webp",
+    "width": 1323,
+    "height": 1871,
+    "full_size": 492654,
+    "thumb_size": 11754,
+    "length_km": 16,
+    "bounds": [
+      [
+        31.59146,
+        34.86692
+      ],
+      [
+        31.71224,
+        34.96614
+      ]
+    ]
+  },
+  {
+    "section": 27,
+    "title": "בית גוברין ← תל קשת",
+    "region": "מרכז וירושלים",
+    "lat": 31.56841,
+    "lng": 34.82953,
+    "full": "maps/full/27.webp",
+    "thumb": "maps/thumb/27.webp",
+    "width": 1871,
+    "height": 1323,
+    "full_size": 423554,
+    "thumb_size": 26476,
+    "length_km": 21,
+    "bounds": [
+      [
+        31.51604,
+        34.74392
+      ],
+      [
+        31.62072,
+        34.91524
+      ]
+    ]
+  },
+  {
+    "section": 28,
+    "title": "תל קשת ← דביר",
+    "region": "נגב",
+    "lat": 31.47613,
+    "lng": 34.78731,
+    "full": "maps/full/28.webp",
+    "thumb": "maps/thumb/28.webp",
+    "width": 1323,
+    "height": 1871,
+    "full_size": 425274,
+    "thumb_size": 12478,
+    "length_km": 26,
+    "bounds": [
+      [
+        31.39553,
+        34.72144
+      ],
+      [
+        31.5567,
+        34.85329
+      ]
+    ]
+  },
+  {
+    "section": 29,
+    "title": "דביר ← מיתר",
+    "region": "נגב",
+    "lat": 31.37523,
+    "lng": 34.88297,
+    "full": "maps/full/29.webp",
+    "thumb": "maps/thumb/29.webp",
+    "width": 1871,
+    "height": 1323,
+    "full_size": 468226,
+    "thumb_size": 23940,
+    "length_km": 16,
+    "bounds": [
+      [
+        31.32772,
+        34.80521
+      ],
+      [
+        31.4227,
+        34.9608
+      ]
+    ]
+  },
+  {
+    "section": 30,
+    "title": "מיתר ← הר עמשא",
+    "region": "נגב",
+    "lat": 31.34912,
+    "lng": 35.01501,
+    "full": "maps/full/30.webp",
+    "thumb": "maps/thumb/30.webp",
+    "width": 1871,
+    "height": 1323,
+    "full_size": 500880,
+    "thumb_size": 24136,
+    "length_km": 22,
+    "bounds": [
+      [
+        31.28743,
+        34.91386
+      ],
+      [
+        31.41074,
+        35.11629
+      ]
+    ]
+  },
+  {
+    "section": 31,
+    "title": "הר עמשא ← ערד",
+    "region": "נגב",
+    "lat": 31.29839,
+    "lng": 35.14484,
+    "full": "maps/full/31.webp",
+    "thumb": "maps/thumb/31.webp",
+    "width": 1871,
+    "height": 1323,
+    "full_size": 402456,
+    "thumb_size": 22112,
+    "length_km": 22,
+    "bounds": [
+      [
+        31.24155,
+        35.05144
+      ],
+      [
+        31.35516,
+        35.23835
+      ]
+    ]
+  },
+  {
+    "section": 32,
+    "title": "ערד ← חניון בריכת צפירה",
+    "region": "נגב",
+    "lat": 31.29524,
+    "lng": 35.23817,
+    "full": "maps/full/32.webp",
+    "thumb": "maps/thumb/32.webp",
+    "width": 1323,
+    "height": 1871,
+    "full_size": 434848,
+    "thumb_size": 11322,
+    "length_km": 16,
+    "bounds": [
+      [
+        31.23496,
+        35.18856
+      ],
+      [
+        31.3555,
+        35.28784
+      ]
+    ]
+  },
+  {
+    "section": 33,
+    "title": "חניון בריכת צפירה ← מצדה",
+    "region": "נגב",
+    "lat": 31.33245,
+    "lng": 35.31776,
+    "full": "maps/full/33.webp",
+    "thumb": "maps/thumb/33.webp",
+    "width": 1871,
+    "height": 1323,
+    "full_size": 428804,
+    "thumb_size": 22922,
+    "length_km": 11,
+    "bounds": [
+      [
+        31.29463,
+        35.25538
+      ],
+      [
+        31.37023,
+        35.38018
+      ]
+    ]
+  },
+  {
+    "section": 34,
+    "title": "מצדה ← מלונות עין בוקק",
+    "region": "נגב",
+    "lat": 31.25813,
+    "lng": 35.34921,
+    "full": "maps/full/34.webp",
+    "thumb": "maps/thumb/34.webp",
+    "width": 1323,
+    "height": 1871,
+    "full_size": 363346,
+    "thumb_size": 11216,
+    "length_km": 15,
+    "bounds": [
+      [
+        31.1845,
+        35.28864
+      ],
+      [
+        31.33173,
+        35.40986
+      ]
+    ]
+  },
+  {
+    "section": 35,
+    "title": "מלונות עין בוקק ← מישור עמיעז",
+    "region": "נגב",
+    "lat": 31.13843,
+    "lng": 35.35786,
+    "full": "maps/full/35.webp",
+    "thumb": "maps/thumb/35.webp",
+    "width": 1323,
+    "height": 1871,
+    "full_size": 391578,
+    "thumb_size": 12186,
+    "length_km": 21,
+    "bounds": [
+      [
+        31.05816,
+        35.29177
+      ],
+      [
+        31.21867,
+        35.42406
+      ]
+    ]
+  },
+  {
+    "section": 36,
+    "title": "מישור עמיעז ← נחל תמר",
+    "region": "נגב",
+    "lat": 31.03621,
+    "lng": 35.31047,
+    "full": "maps/full/36.webp",
+    "thumb": "maps/thumb/36.webp",
+    "width": 1323,
+    "height": 1871,
+    "full_size": 450538,
+    "thumb_size": 12230,
+    "length_km": 20,
+    "bounds": [
+      [
+        30.96926,
+        35.25542
+      ],
+      [
+        31.10313,
+        35.36561
+      ]
+    ]
+  },
+  {
+    "section": 37,
+    "title": "נחל תמר ← נחל עקרבים",
+    "region": "נגב",
+    "lat": 30.97288,
+    "lng": 35.20792,
+    "full": "maps/full/37.webp",
+    "thumb": "maps/thumb/37.webp",
+    "width": 1871,
+    "height": 1323,
+    "full_size": 448510,
+    "thumb_size": 22186,
+    "length_km": 25,
+    "bounds": [
+      [
+        30.92081,
+        35.12257
+      ],
+      [
+        31.0249,
+        35.29337
+      ]
+    ]
+  },
+  {
+    "section": 38,
+    "title": "נחל עקרבים ← אורון",
+    "region": "נגב",
+    "lat": 30.93001,
+    "lng": 35.08139,
+    "full": "maps/full/38.webp",
+    "thumb": "maps/thumb/38.webp",
+    "width": 1871,
+    "height": 1323,
+    "full_size": 410918,
+    "thumb_size": 22132,
+    "length_km": 20,
+    "bounds": [
+      [
+        30.8826,
+        35.00389
+      ],
+      [
+        30.97737,
+        35.15896
+      ]
+    ]
+  },
+  {
+    "section": 39,
+    "title": "אורון ← נחל עפרן",
+    "region": "נגב",
+    "lat": 30.88063,
+    "lng": 34.96804,
+    "full": "maps/full/39.webp",
+    "thumb": "maps/thumb/39.webp",
+    "width": 1871,
+    "height": 1323,
+    "full_size": 379372,
+    "thumb_size": 22670,
+    "length_km": 19,
+    "bounds": [
+      [
+        30.82835,
+        34.88286
+      ],
+      [
+        30.93285,
+        35.0533
+      ]
+    ]
+  },
+  {
+    "section": 40,
+    "title": "נחל עפרן ← חוד עקב",
+    "region": "נגב",
+    "lat": 30.84352,
+    "lng": 34.87218,
+    "full": "maps/full/40.webp",
+    "thumb": "maps/thumb/40.webp",
+    "width": 1871,
+    "height": 1323,
+    "full_size": 353688,
+    "thumb_size": 23062,
+    "length_km": 12,
+    "bounds": [
+      [
+        30.80073,
+        34.80257
+      ],
+      [
+        30.88628,
+        34.94186
+      ]
+    ]
+  },
+  {
+    "section": 41,
+    "title": "חוד עקב ← נחל חווה",
+    "region": "נגב",
+    "lat": 30.78308,
+    "lng": 34.85122,
+    "full": "maps/full/41.webp",
+    "thumb": "maps/thumb/41.webp",
+    "width": 1323,
+    "height": 1871,
+    "full_size": 386408,
+    "thumb_size": 11756,
+    "length_km": 23,
+    "bounds": [
+      [
+        30.70924,
+        34.79121
+      ],
+      [
+        30.8569,
+        34.91132
+      ]
+    ]
+  },
+  {
+    "section": 42,
+    "title": "נחל חווה ← מצפה רמון",
+    "region": "נגב",
+    "lat": 30.69317,
+    "lng": 34.88569,
+    "full": "maps/full/42.webp",
+    "thumb": "maps/thumb/42.webp",
+    "width": 1323,
+    "height": 1871,
+    "full_size": 344938,
+    "thumb_size": 10684,
+    "length_km": 27,
+    "bounds": [
+      [
+        30.62605,
+        34.83107
+      ],
+      [
+        30.76026,
+        34.94038
+      ]
+    ]
+  },
+  {
+    "section": 43,
+    "title": "מצפה רמון ← נחל גוונים",
+    "region": "נגב",
+    "lat": 30.6059,
+    "lng": 34.8544,
+    "full": "maps/full/43.webp",
+    "thumb": "maps/thumb/43.webp",
+    "width": 1871,
+    "height": 1323,
+    "full_size": 383470,
+    "thumb_size": 24492,
+    "length_km": 22,
+    "bounds": [
+      [
+        30.5536,
+        34.76951
+      ],
+      [
+        30.65815,
+        34.93938
+      ]
+    ]
+  },
+  {
+    "section": 44,
+    "title": "נחל גוונים ← גב חולית",
+    "region": "נגב",
+    "lat": 30.61318,
+    "lng": 34.98332,
+    "full": "maps/full/44.webp",
+    "thumb": "maps/thumb/44.webp",
+    "width": 1871,
+    "height": 1323,
+    "full_size": 383398,
+    "thumb_size": 21164,
+    "length_km": 18,
+    "bounds": [
+      [
+        30.56095,
+        34.89839
+      ],
+      [
+        30.66536,
+        35.06835
+      ]
+    ]
+  },
+  {
+    "section": 45,
+    "title": "גב חולית ← ספיר",
+    "region": "נגב",
+    "lat": 30.6272,
+    "lng": 35.11524,
+    "full": "maps/full/45.webp",
+    "thumb": "maps/thumb/45.webp",
+    "width": 1871,
+    "height": 1323,
+    "full_size": 392448,
+    "thumb_size": 20572,
+    "length_km": 19,
+    "bounds": [
+      [
+        30.57508,
+        35.03019
+      ],
+      [
+        30.67927,
+        35.20038
+      ]
+    ]
+  },
+  {
+    "section": 46,
+    "title": "ספיר ← צוקים",
+    "region": "נגב",
+    "lat": 30.55254,
+    "lng": 35.15628,
+    "full": "maps/full/46.webp",
+    "thumb": "maps/thumb/46.webp",
+    "width": 1323,
+    "height": 1871,
+    "full_size": 347742,
+    "thumb_size": 11404,
+    "length_km": 14,
+    "bounds": [
+      [
+        30.47891,
+        35.09636
+      ],
+      [
+        30.62614,
+        35.2163
+      ]
+    ]
+  },
+  {
+    "section": 47,
+    "title": "צוקים ← נחל ברק",
+    "region": "נגב",
+    "lat": 30.44368,
+    "lng": 35.12524,
+    "full": "maps/full/47.webp",
+    "thumb": "maps/thumb/47.webp",
+    "width": 1323,
+    "height": 1871,
+    "full_size": 339790,
+    "thumb_size": 11164,
+    "length_km": 17,
+    "bounds": [
+      [
+        30.36996,
+        35.06522
+      ],
+      [
+        30.51737,
+        35.18534
+      ]
+    ]
+  },
+  {
+    "section": 48,
+    "title": "נחל ברק ← צומת ציחור",
+    "region": "נגב",
+    "lat": 30.32941,
+    "lng": 35.03954,
+    "full": "maps/full/48.webp",
+    "thumb": "maps/thumb/48.webp",
+    "width": 1323,
+    "height": 1871,
+    "full_size": 315618,
+    "thumb_size": 9994,
+    "length_km": 29,
+    "bounds": [
+      [
+        30.26235,
+        34.9851
+      ],
+      [
+        30.39645,
+        35.09405
+      ]
+    ]
+  },
+  {
+    "section": 49,
+    "title": "צומת ציחור ← צומת שיזפון",
+    "region": "נגב",
+    "lat": 30.16475,
+    "lng": 35.00325,
+    "full": "maps/full/49.webp",
+    "thumb": "maps/thumb/49.webp",
+    "width": 1323,
+    "height": 1871,
+    "full_size": 383920,
+    "thumb_size": 12116,
+    "length_km": 26,
+    "bounds": [
+      [
+        30.01717,
+        34.88388
+      ],
+      [
+        30.31221,
+        35.12298
+      ]
+    ]
+  },
+  {
+    "section": 50,
+    "title": "צומת שיזפון ← שחרות",
+    "region": "הרי אילת",
+    "lat": 29.97688,
+    "lng": 34.99039,
+    "full": "maps/full/50.webp",
+    "thumb": "maps/thumb/50.webp",
+    "width": 1323,
+    "height": 1871,
+    "full_size": 425022,
+    "thumb_size": 13192,
+    "length_km": 20,
+    "bounds": [
+      [
+        29.88967,
+        34.91989
+      ],
+      [
+        30.06404,
+        35.06102
+      ]
+    ]
+  },
+  {
+    "section": 51,
+    "title": "שחרות ← באר מילחן",
+    "region": "הרי אילת",
+    "lat": 29.87477,
+    "lng": 34.96222,
+    "full": "maps/full/51.webp",
+    "thumb": "maps/thumb/51.webp",
+    "width": 1323,
+    "height": 1871,
+    "full_size": 444712,
+    "thumb_size": 12466,
+    "length_km": 17,
+    "bounds": [
+      [
+        29.81438,
+        34.9135
+      ],
+      [
+        29.93513,
+        35.011
+      ]
+    ]
+  },
+  {
+    "section": 52,
+    "title": "באר מילחן ← תמנע",
+    "region": "הרי אילת",
+    "lat": 29.81058,
+    "lng": 34.95937,
+    "full": "maps/full/52.webp",
+    "thumb": "maps/thumb/52.webp",
+    "width": 1871,
+    "height": 1323,
+    "full_size": 433374,
+    "thumb_size": 23042,
+    "length_km": 12,
+    "bounds": [
+      [
+        29.77729,
+        34.90577
+      ],
+      [
+        29.84384,
+        35.01302
+      ]
+    ]
+  },
+  {
+    "section": 53,
+    "title": "תמנע ← באר אורה",
+    "region": "הרי אילת",
+    "lat": 29.74826,
+    "lng": 34.96546,
+    "full": "maps/full/53.webp",
+    "thumb": "maps/thumb/53.webp",
+    "width": 1323,
+    "height": 1871,
+    "full_size": 371698,
+    "thumb_size": 12022,
+    "length_km": 12,
+    "bounds": [
+      [
+        29.69459,
+        34.92212
+      ],
+      [
+        29.80191,
+        35.00886
+      ]
+    ]
+  },
+  {
+    "section": 54,
+    "title": "באר אורה ← קניון שחורת",
+    "region": "הרי אילת",
+    "lat": 29.66917,
+    "lng": 34.94927,
+    "full": "maps/full/54.webp",
+    "thumb": "maps/thumb/54.webp",
+    "width": 1323,
+    "height": 1871,
+    "full_size": 450320,
+    "thumb_size": 12322,
+    "length_km": 15,
+    "bounds": [
+      [
+        29.60879,
+        34.90068
+      ],
+      [
+        29.72954,
+        34.99791
+      ]
+    ]
+  },
+  {
+    "section": 55,
+    "title": "קניון שחורת ← הר יהורם",
+    "region": "הרי אילת",
+    "lat": 29.60693,
+    "lng": 34.91083,
+    "full": "maps/full/55.webp",
+    "thumb": "maps/thumb/55.webp",
+    "width": 1871,
+    "height": 1323,
+    "full_size": 402152,
+    "thumb_size": 21542,
+    "length_km": 11,
+    "bounds": [
+      [
+        29.57369,
+        34.85736
+      ],
+      [
+        29.64016,
+        34.96433
+      ]
+    ]
+  },
+  {
+    "section": 56,
+    "title": "הר יהורם ← אילת",
+    "region": "הרי אילת",
+    "lat": 29.54933,
+    "lng": 34.90131,
+    "full": "maps/full/56.webp",
+    "thumb": "maps/thumb/56.webp",
+    "width": 1323,
+    "height": 1871,
+    "full_size": 441664,
+    "thumb_size": 11374,
+    "length_km": 14,
+    "bounds": [
+      [
+        29.49838,
+        34.86043
+      ],
+      [
+        29.60028,
+        34.94223
+      ]
+    ]
+  }
+]
