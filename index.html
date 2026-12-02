@@ -454,7 +454,7 @@
           <div style="display:flex;gap:6px;flex-wrap:wrap;">
             <button class="btn btn-amber" onclick="sendFileToApp('gpx/shvilon-all.kml','shvilon-all.kml','application/vnd.google-earth.kml+xml')">📲 כל השביל (KML)</button>
             <button class="btn" onclick="sendFileToApp('gpx/shvilon-all.gpx','shvilon-all.gpx','application/gpx+xml')">כל השביל (GPX)</button>
-            <button class="btn" onclick="sendMyPoisToApp()">הנקודות שלי (GPX)</button>
+            <button class="btn" onclick="sendMyPoisToApp()">כל הנקודות (GPX)</button>
             <a class="btn" href="https://omaps.app/get" target="_blank" rel="noopener">התקנה</a>
           </div>
         </div>
@@ -1087,7 +1087,7 @@
     function renderPoiMarkers() {
       if (!map) return;
       poiLayerGroup.clearLayers();
-      const items = getFilteredPois().slice(0, 600);
+      const items = getFilteredPois().slice(0, 1500);
       items.forEach(p => {
         const meta = CAT_META[p.category] || CAT_META.custom;
         const sec = p.section || findNearestSection(p.lat, p.lng)?.section;
